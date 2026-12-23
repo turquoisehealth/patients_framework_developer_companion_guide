@@ -1,0 +1,88 @@
+{
+  "id": "R0090",
+  "version": "2.0",
+  "title": "Myocardial perfusion imaging (MPI)",
+  "patient_description": "A myocardial perfusion imaging (MPI) test is a nuclear medicine scan that shows how well blood flows to your heart muscle. Your doctor may order it to look for blocked heart arteries, explain chest pain or shortness of breath, or check your heart after a procedure. A nuclear medicine technologist injects a small amount of radioactive tracer through an IV, and a special camera takes pictures of your heart at rest and after exercise or a medicine that mimics exercise. The full test typically takes three to four hours, including waiting time. A cardiologist or radiologist reviews the images to help guide your care.",
+  "physician_description": "This package covers a nuclear medicine heart scan (myocardial perfusion imaging) that shows blood flow to the heart muscle at rest and under stress. Contents include the full service, both technical and professional components, plus the radiotracer where applicable. Newer specialty tracers with separate Medicare payment may be billed separately.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5593",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3356.07,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 654.31
+  },
+  "anchor_codes": [
+    {
+      "code": "78451",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78452",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78454",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "78451",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial perfusion imaging, SPECT; Single study"
+    },
+    {
+      "code": "78452",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial perfusion imaging, tomographic (SPECT); Multiple studies, at rest and/or stress, including attenuation correction and ejection fraction"
+    },
+    {
+      "code": "78454",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial perfusion imaging, planar; Multiple studies"
+    },
+    {
+      "code": "A9500",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Technetium tc-99m sestamibi, diagnostic, per study dose"
+    },
+    {
+      "code": "A9502",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Technetium tc-99m tetrofosmin, diagnostic, per study dose"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

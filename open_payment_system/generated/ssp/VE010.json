@@ -1,0 +1,84 @@
+{
+  "id": "VE010",
+  "version": "2.0",
+  "title": "Eye exam",
+  "patient_description": "An eye exam is a check of how well you see and of the overall health of your eyes. Your optometrist or ophthalmologist tests your vision, measures whether you need glasses or contacts, checks eye pressure, and looks at the inside of your eyes for signs of conditions like glaucoma, cataracts, or diabetic eye disease. Your eye doctor may use drops to widen (dilate) your pupils for a better view. Most exams take about 30 to 60 minutes in the office. Regular exams can help find eye problems early, when they may be easier to treat.",
+  "physician_description": "This package covers an intermediate or comprehensive eye exam for a new or established patient. Contents include the full service, both technical and professional components.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Ophthalmology",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5012",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 255.0,
+    "facility_carveouts": null,
+    "professional": 168.4,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "92002",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92004",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92012",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92014",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "92002",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ophthalmological services: medical examination and evaluation with initiation of diagnostic and treatment program; Intermediate, new patient"
+    },
+    {
+      "code": "92004",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ophthalmological services: medical examination and evaluation with initiation of diagnostic and treatment program; Comprehensive, new patient, 1 or more visits"
+    },
+    {
+      "code": "92012",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ophthalmological services: medical examination and evaluation, with initiation or continuation of diagnostic and treatment program; Intermediate, established patient"
+    },
+    {
+      "code": "92014",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ophthalmological services: medical examination and evaluation, with initiation or continuation of diagnostic and treatment program; Comprehensive, established patient, 1 or more visits"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

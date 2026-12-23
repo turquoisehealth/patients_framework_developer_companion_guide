@@ -1,0 +1,80 @@
+{
+  "id": "BT010",
+  "version": "2.0",
+  "title": "Electroconvulsive therapy (ECT)",
+  "patient_description": "Electroconvulsive therapy (ECT) is a treatment in which your psychiatrist passes brief, controlled electrical pulses through your scalp to trigger a short seizure while you are asleep under anesthesia. It is often used for severe depression, bipolar disorder, or catatonia when medicines and therapy have not helped enough, or when symptoms need to improve quickly. Each session takes about 5 to 10 minutes of treatment time, with your anesthesia team monitoring you throughout. Treatments are usually given two or three times a week for a series of about 6 to 12 sessions. Many people notice their symptoms improve over the course of treatment.",
+  "physician_description": "This package covers an electroconvulsive therapy (ECT) session, a brief, controlled seizure triggered under anesthesia to treat severe depression and other conditions. Contents include all services provided during the visit: the professional and facility components and anesthesia.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Behavioral Health",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5724",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3320.41,
+    "facility_carveouts": null,
+    "professional": 269.32,
+    "anesthesia": 52.0,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "90870",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "90870",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Electroconvulsive therapy (includes necessary monitoring)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7593049466640635,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7288653023553008,
+      "description": "General"
+    },
+    {
+      "code": "J0330",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7814380291439627,
+      "description": "Injection, succinylcholine chloride, up to 20 MG"
+    },
+    {
+      "code": "00104",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for electroconvulsive therapy"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "KP160",
+  "version": "2.0",
+  "title": "Non-surgical knee fracture treatment",
+  "patient_description": "A non-surgical knee fracture treatment is care for a broken bone in or around your knee, such as the kneecap (patella) or the top of the shin bone, without an operation. It is used when the break is stable and the bone pieces haven't shifted much. Your orthopedic doctor examines your knee, reviews X-rays or a CT (computed tomography) scan, and places your leg in a brace, splint, or cast to keep the knee steady. Your care team explains how much weight to put on your leg and may provide crutches. Follow-up visits and X-rays check healing, and physical therapy helps restore motion.",
+  "physician_description": "This package covers nonsurgical treatment of a kneecap fracture or a fracture at the top of the shinbone. Contents include all services provided during the procedure: the professional and facility components.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1177.56,
+    "facility_carveouts": null,
+    "professional": 552.09,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "27520",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "27520",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of patellar fracture, non-manipulated"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Outpatient clinic visit to evaluate and treat patient"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "KP140",
+  "version": "2.0",
+  "title": "Non-surgical hip fracture treatment",
+  "patient_description": "A non-surgical hip fracture treatment is care for a broken hip that is managed without an operation. Most hip fractures are treated with surgery, but non-surgical care may be used for certain stable or partial breaks, or when surgery isn't safe because of other health conditions. Your orthopedic doctor examines your hip, reviews X-rays or an MRI (magnetic resonance imaging) scan, and creates a plan for pain control and protected movement. Physical therapists help you move safely, often with a walker or crutches. Your care team checks healing closely with follow-up visits and imaging.",
+  "physician_description": "This package covers nonsurgical treatment of a fracture of the upper thigh bone near the hip, without realigning the bone. Contents include all services provided during the procedure: the professional and facility components.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1308.0,
+    "facility_carveouts": null,
+    "professional": 623.01,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "27246",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "27246",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation of greater trochanteric fracture - no manipulation"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Outpatient clinic visit to evaluate and treat patient"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

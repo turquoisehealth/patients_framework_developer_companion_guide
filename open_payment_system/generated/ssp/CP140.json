@@ -1,0 +1,204 @@
+{
+  "id": "CP140",
+  "version": "2.0",
+  "title": "Vascular embolization",
+  "patient_description": "A vascular embolization is a minimally invasive procedure to block blood flow through a specific blood vessel. Your doctor may recommend it to stop bleeding, shrink a tumor or fibroid, or treat an abnormal vessel such as an aneurysm. An interventional radiologist guides a thin tube (catheter) through a small puncture in your groin or wrist to the target vessel, then releases tiny particles, coils, or other materials to close it. The procedure takes place in an imaging suite with numbing medicine and sedation. Your care team monitors you closely during and after the procedure.",
+  "physician_description": "This package covers blocking a blood vessel from inside with a catheter, for example to stop bleeding or shut off blood to a tumor. Contents include all services provided during the procedure: the professional and facility components, anesthesia, labs, and imaging. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5193",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 24645.15,
+    "facility_carveouts": 7497.82,
+    "professional": 3585.06,
+    "anesthesia": 261.12,
+    "lab_pathology": 4.98,
+    "radiology": 82.26
+  },
+  "anchor_codes": [
+    {
+      "code": "37241",
+      "code_type": "CPT"
+    },
+    {
+      "code": "37242",
+      "code_type": "CPT"
+    },
+    {
+      "code": "37243",
+      "code_type": "CPT"
+    },
+    {
+      "code": "37244",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "37241",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; Venous, other than hemorrhage (e.g., congenital or acquired venous malformations, venous and capillary hemangiomas, varices, varicoceles)"
+    },
+    {
+      "code": "37242",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; Arterial, other than hemorrhage or tumor (e.g., congenital or acquired arterial malformations, arteriovenous malformations, arteriovenous fistulas, aneurysms, pseudoaneurysms)"
+    },
+    {
+      "code": "37243",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; For tumors, organ ischemia, or infarction"
+    },
+    {
+      "code": "37244",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; For hemorrhage or vascular or lymphatic extravasation"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7955378486055776,
+      "description": "General"
+    },
+    {
+      "code": "36247",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Selective catheter placement, arterial system; Initial third order or more selective abdominal, pelvic, or lower extremity artery branch, within a vascular family"
+    },
+    {
+      "code": "76937",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6338645418326693,
+      "description": "Ultrasound guidance for vascular access requiring ultrasound evaluation of potential access sites, documentation of selected vessel patency, concurrent real-time ultrasound visualization of vascular needle entry, with permanent recording and reporting (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "85610",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8809561752988048,
+      "description": "Prothrombin time (pt)"
+    },
+    {
+      "code": "99152",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Initial 15 minutes of intraservice time, patient age 5 years or older"
+    },
+    {
+      "code": "C1760",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Closure device, vascular (implantable/insertable)"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    },
+    {
+      "code": "01930",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.872655,
+      "description": "Anesthesia for therapeutic interventional radiological procedures involving the venous/lymphatic system (not to include access to the central circulation); Not otherwise specified"
+    },
+    {
+      "code": "75774",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.525862,
+      "description": "Angiography, selective, each additional vessel studied after basic examination, radiological supervision and interpretation (list separately in addition to code for primary procedure)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

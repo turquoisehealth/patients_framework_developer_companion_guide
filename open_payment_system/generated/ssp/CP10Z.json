@@ -1,0 +1,121 @@
+{
+  "id": "CP10Z",
+  "version": "2.0",
+  "title": "Varicose vein treatment",
+  "patient_description": "A varicose vein treatment is an outpatient procedure to close off enlarged, twisted veins in your legs so blood reroutes through healthier veins. Your doctor may recommend it for leg aching, swelling, heaviness, or skin changes caused by veins that don't move blood well. A vein specialist performs it in a clinic, typically using numbing medicine and ultrasound guidance. The treatment usually takes under an hour, and you can typically walk right afterward. Most patients undergo vein ablation, but other types such as sclerotherapy may be performed, which could affect your total cost.",
+  "physician_description": "This package covers outpatient varicose vein treatment, closing leaky surface leg veins with heat or laser from inside the vein or with injections. Contents include all services provided during the procedure: the professional and facility components. Variants are based on treatment method (sclerotherapy injections or ablation).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5183",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 16789.63,
+    "facility_carveouts": null,
+    "professional": 1541.52,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "36471",
+      "code_type": "CPT"
+    },
+    {
+      "code": "36475",
+      "code_type": "CPT"
+    },
+    {
+      "code": "36478",
+      "code_type": "CPT"
+    },
+    {
+      "code": "36482",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "CP101",
+      "name": "Sclerotherapy",
+      "anchor_codes": [
+        {
+          "code": "36471",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "CP102",
+      "name": "Ablation",
+      "anchor_codes": [
+        {
+          "code": "36475",
+          "code_type": "CPT"
+        },
+        {
+          "code": "36478",
+          "code_type": "CPT"
+        },
+        {
+          "code": "36482",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "36471",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.49243379571248425,
+      "description": "Injection of sclerosant; Multiple incompetent veins (other than telangiectasia), same leg"
+    },
+    {
+      "code": "36475",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endovenous ablation therapy of incompetent vein, extremity, inclusive of all imaging guidance and monitoring, percutaneous, radiofrequency; First vein treated"
+    },
+    {
+      "code": "36478",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.49243379571248425,
+      "description": "Endovenous ablation therapy of incompetent vein, extremity, inclusive of all imaging guidance and monitoring, percutaneous, laser; First vein treated"
+    },
+    {
+      "code": "36482",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endovenous ablation therapy of incompetent vein, extremity, by transcatheter delivery of a chemical adhesive (e.g., cyanoacrylate) remote from the access site, inclusive of all imaging guidance and monitoring, percutaneous; First vein treated"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

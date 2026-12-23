@@ -1,0 +1,439 @@
+{
+  "id": "SP03Z",
+  "version": "2.0",
+  "title": "Hysterectomy",
+  "patient_description": "A hysterectomy is surgery to remove your uterus, and sometimes your cervix, ovaries, or fallopian tubes. Your gynecologist may recommend it for fibroids, heavy bleeding, endometriosis, pelvic pain, uterine prolapse (when the uterus drops into the vagina), or cancer when other treatments haven't helped. The surgery is done in an operating room under general anesthesia, and your care team closely monitors you during and after the procedure. Many people go home the same day or after one to two nights, and full recovery typically takes several weeks. Most patients undergo a laparoscopic hysterectomy, but other types such as a vaginal hysterectomy or an open abdominal hysterectomy may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers removal of the uterus (hysterectomy), most often laparoscopic, sometimes with removal of the tubes and ovaries. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. Variants are based on approach (vaginal, laparoscopic, or open abdominal).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gynecology",
+  "place_of_service": "outpatient",
+  "shoppability": 3.44,
+  "apc": "5362",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 35276.79,
+    "facility_carveouts": null,
+    "professional": 1809.48,
+    "anesthesia": 302.48,
+    "lab_pathology": 270.35,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "58150",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58260",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58262",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58263",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58270",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58291",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58541",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58542",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58544",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58550",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58552",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58554",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58570",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58571",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58572",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58573",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "SP031",
+      "name": "Vaginal",
+      "anchor_codes": [
+        {
+          "code": "58260",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58262",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58263",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58270",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58291",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "SP032",
+      "name": "Laparoscopic",
+      "anchor_codes": [
+        {
+          "code": "58541",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58542",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58544",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58550",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58552",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58554",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58570",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58571",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58572",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58573",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "SP033",
+      "name": "Open abdominal",
+      "anchor_codes": [
+        {
+          "code": "58150",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "58150",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open total abdominal hysterectomy (with/without tubes/ovaries)"
+    },
+    {
+      "code": "58260",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vaginal hysterectomy, for uterus 250 g or less"
+    },
+    {
+      "code": "58262",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open total abdominal hysterectomy (with/without tubes/ovaries); Abdominal supracervical hysterectomy; Vaginal hysterectomy variants (with/without oophorectomy, with colpo-urethropexy, with repair)"
+    },
+    {
+      "code": "58263",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open total abdominal hysterectomy (with/without tubes/ovaries); Abdominal supracervical hysterectomy; Vaginal hysterectomy variants (with/without oophorectomy, with colpo-urethropexy, with repair)"
+    },
+    {
+      "code": "58270",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vaginal hysterectomy variants (with/without oophorectomy, with colpo-urethropexy, with repair)"
+    },
+    {
+      "code": "58291",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vaginal hysterectomy, for uterus greater than 250 g; With removal of tube(s) and/or ovary(s)"
+    },
+    {
+      "code": "58541",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical, supracervical hysterectomy, for uterus 250 g or less"
+    },
+    {
+      "code": "58542",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Minimally-invasive laparoscopic supracervical hysterectomy for uterus 250g or less with salpingo-oophorectomy"
+    },
+    {
+      "code": "58544",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical, supracervical hysterectomy, for uterus greater than 250 g; With removal of tube(s) and/or ovary(s)"
+    },
+    {
+      "code": "58550",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical, with vaginal hysterectomy, for uterus 250 g or less"
+    },
+    {
+      "code": "58552",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Surgical laparoscopy with vaginal hysterectomy and ovarian/tubal removal for uterus under 250 g"
+    },
+    {
+      "code": "58554",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical, with vaginal hysterectomy, for uterus greater than 250 g; With removal of tube(s) and/or ovary(s)"
+    },
+    {
+      "code": "58570",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Minimally invasive surgery for uterus removal of 250g or less"
+    },
+    {
+      "code": "58571",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Minimally-invasive surgery with complete hysterectomy and removal of reproductive organs"
+    },
+    {
+      "code": "58572",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical, with total hysterectomy, for uterus greater than 250 g"
+    },
+    {
+      "code": "58573",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopic surgical total hysterectomy for uterus over 250g, with oophorectomy/salpingectomy"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "81025",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8522731935497108,
+      "description": "Urine pregnancy test, by visual color comparison"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9049074719954043,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9759960608920438,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00840",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.921527,
+      "description": "Anesthesia for intraperitoneal procedures in lower abdomen including laparoscopy; Not otherwise specified"
+    },
+    {
+      "code": "00944",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for vaginal procedures (including biopsy of labia, vagina, cervix or endometrium); Vaginal hysterectomy"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

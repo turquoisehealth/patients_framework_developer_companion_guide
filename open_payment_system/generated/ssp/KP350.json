@@ -1,0 +1,60 @@
+{
+  "id": "KP350",
+  "version": "2.0",
+  "title": "Trigger point injection",
+  "patient_description": "A trigger point injection is an office procedure to relieve pain from a trigger point, a tight, tender knot in a muscle that can cause pain in the area or elsewhere in your body. Your doctor may recommend it for muscle pain in your neck, shoulders, or back that hasn't improved with stretching, therapy, or medicine. Your doctor feels for the knot and uses a thin needle to inject a numbing medicine, sometimes with a steroid, directly into it. The visit typically takes 10 to 30 minutes, and you can usually return to normal activities the same day. The injection may help the muscle relax so you can take part in stretching and therapy.",
+  "physician_description": "This package covers injection of medicine into painful muscle knots, regardless of how many muscles are treated. Contents include all services provided during the procedure: the professional and facility components.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5441",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1271.78,
+    "facility_carveouts": null,
+    "professional": 90.43,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "20552",
+      "code_type": "CPT"
+    },
+    {
+      "code": "20553",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "20552",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s); Single or multiple trigger point(s), 1 or 2 muscle(s)"
+    },
+    {
+      "code": "20553",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s); 3 or more trigger points, 1 or more muscles"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

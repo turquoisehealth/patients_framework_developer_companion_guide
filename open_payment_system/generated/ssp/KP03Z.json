@@ -1,0 +1,139 @@
+{
+  "id": "KP03Z",
+  "version": "2.0",
+  "title": "Cervical disc replacement",
+  "patient_description": "A cervical disc replacement is surgery to remove a damaged disc in your neck and replace it with an artificial disc designed to keep movement at that level. It may be recommended for neck or arm pain, numbness, or weakness caused by a disc pressing on nerves, as an alternative to fusion for some people. A spine surgeon performs it through a small incision in the front of your neck under general anesthesia, using X-ray imaging to position the implant. Many people go home the same day or the next day. Most patients undergo a total disc replacement, but other types such as revision or removal of an existing artificial disc may be performed, which could affect your total cost.",
+  "physician_description": "This package covers replacement of a single damaged disc in the neck with an artificial disc, or revision or removal of an existing artificial disc. Contents include all services provided during the procedure: the professional and facility components and anesthesia. Variants are based on whether the procedure is a new disc replacement or a revision or removal.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.49,
+  "apc": "5116",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 45224.12,
+    "facility_carveouts": null,
+    "professional": 2932.44,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "22856",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP032",
+      "name": "Total",
+      "anchor_codes": [
+        {
+          "code": "22856",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "22856",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Total disc arthroplasty, anterior approach with discectomy; Single interspace, cervical"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8335435056746532,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8335435056746532,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8335435056746532,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8335435056746532,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8335435056746532,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8335435056746532,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

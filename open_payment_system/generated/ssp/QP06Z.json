@@ -1,0 +1,493 @@
+{
+  "id": "QP06Z",
+  "version": "2.0",
+  "title": "Surgical nasal repair",
+  "patient_description": "A surgical nasal repair is surgery to correct problems with the structures inside or outside your nose. An ear, nose, and throat (ENT) surgeon or facial plastic surgeon may recommend it for a crooked wall between your nostrils (deviated septum), enlarged tissue inside the nose (turbinates), a collapsing nasal valve, or changes to the shape of the nose. Most procedures are done through the nostrils under general anesthesia or sedation and typically take one to three hours. Most patients undergo septoplasty with turbinate reduction, but other types such as minor nasal procedures, rhinoplasty, or nasal valve and airway repair may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgery to repair the nose, most often straightening the nasal septum or reducing enlarged inner nasal tissue. Contents include all services provided during the procedure: the professional and facility components and anesthesia. Variants are based on the most extensive procedure performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ear, Nose & Throat",
+  "place_of_service": "outpatient",
+  "shoppability": 4.39,
+  "apc": "5164",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 18195.15,
+    "facility_carveouts": null,
+    "professional": 1011.02,
+    "anesthesia": 199.69,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "21210",
+      "code_type": "CPT"
+    },
+    {
+      "code": "21230",
+      "code_type": "CPT"
+    },
+    {
+      "code": "21235",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30130",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30140",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30400",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30420",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30450",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30460",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30462",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30465",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30468",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30520",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30540",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30560",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30600",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30801",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30802",
+      "code_type": "CPT"
+    },
+    {
+      "code": "30930",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "QP061",
+      "name": "Minor nasal procedures",
+      "anchor_codes": [
+        {
+          "code": "30560",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30801",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30802",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "QP062",
+      "name": "Septoplasty and turbinate removal",
+      "anchor_codes": [
+        {
+          "code": "30130",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30140",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30520",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30930",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "QP063",
+      "name": "Rhinoplasty",
+      "anchor_codes": [
+        {
+          "code": "21210",
+          "code_type": "CPT"
+        },
+        {
+          "code": "21230",
+          "code_type": "CPT"
+        },
+        {
+          "code": "21235",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30400",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30420",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30450",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30460",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30462",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "QP064",
+      "name": "Nasal valve and airway repair",
+      "anchor_codes": [
+        {
+          "code": "30465",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30468",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30540",
+          "code_type": "CPT"
+        },
+        {
+          "code": "30600",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "21210",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Graft, bone; Nasal, maxillary or malar areas (includes obtaining graft)"
+    },
+    {
+      "code": "21230",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Graft; Rib cartilage, autogenous, to face, chin, nose or ear (includes obtaining graft)"
+    },
+    {
+      "code": "21235",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Graft; Ear cartilage, autogenous, to nose or ear (includes obtaining graft)"
+    },
+    {
+      "code": "30130",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision inferior turbinate, partial or complete, any method"
+    },
+    {
+      "code": "30140",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Submucous resection inferior turbinate, partial or complete, any method"
+    },
+    {
+      "code": "30400",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rhinoplasty, primary; Lateral and alar cartilages and/or elevation of nasal tip"
+    },
+    {
+      "code": "30420",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rhinoplasty, primary; Including major septal repair"
+    },
+    {
+      "code": "30450",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rhinoplasty, secondary; Major revision (nasal tip work and osteotomies)"
+    },
+    {
+      "code": "30460",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rhinoplasty for nasal deformity secondary to congenital cleft lip and/or palate, including columellar lengthening; Tip only"
+    },
+    {
+      "code": "30462",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rhinoplasty for nasal deformity secondary to congenital cleft lip and/or palate, including columellar lengthening; Tip, septum, osteotomies"
+    },
+    {
+      "code": "30465",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of nasal vestibular stenosis (e.g., spreader grafting, lateral nasal wall reconstruction)"
+    },
+    {
+      "code": "30468",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of nasal valve collapse with subcutaneous/submucosal lateral wall implant(s)"
+    },
+    {
+      "code": "30520",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Septoplasty or submucous resection, with or without cartilage scoring, contouring or replacement with graft"
+    },
+    {
+      "code": "30540",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair choanal atresia; Intranasal"
+    },
+    {
+      "code": "30560",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lysis intranasal synechia"
+    },
+    {
+      "code": "30600",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair fistula; Oronasal"
+    },
+    {
+      "code": "30801",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ablation, soft tissue of inferior turbinates, unilateral or bilateral, any method (e.g., electrocautery, radiofrequency ablation, or tissue volume reduction); Superficial"
+    },
+    {
+      "code": "30802",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ablation, soft tissue of inferior turbinates, unilateral or bilateral, any method (e.g., electrocautery, radiofrequency ablation, or tissue volume reduction); Intramural (i.e., submucosal)"
+    },
+    {
+      "code": "30930",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fracture nasal inferior turbinate(s), therapeutic"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.943768968312315,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J3490",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Unclassified drugs"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9486512469603574,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00102",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.722222,
+      "description": "Anesthesia for procedures involving plastic repair of cleft lip"
+    },
+    {
+      "code": "00120",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on external, middle, and inner ear including biopsy; Not otherwise specified"
+    },
+    {
+      "code": "00160",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.992914,
+      "description": "Anesthesia for procedures on nose and accessory sinuses; Not otherwise specified"
+    },
+    {
+      "code": "00190",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on facial bones or skull; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

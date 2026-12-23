@@ -1,0 +1,121 @@
+{
+  "id": "R004Z",
+  "version": "2.0",
+  "title": "Heart CT and coronary CTA",
+  "patient_description": "A CT angiogram or heart CT scan is an imaging test that uses X-rays and a computer to create detailed pictures of your blood vessels or heart. Your doctor may order it to check for narrowed or blocked arteries, aneurysms (bulging vessels), or blood clots, to look at your heart's structure, or to measure calcium buildup in your heart arteries. A radiologic technologist positions you on the scanner table and, for most scans, places a small IV line in your arm to give contrast dye. The scan typically takes a few minutes, and a radiologist reviews the images for your doctor. Most patients undergo a non-cardiac CT angiogram, but other types such as a coronary or cardiac CT angiogram or a calcium score may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a heart CT scan, either a coronary calcium score or a CT angiogram of the heart arteries. Contents include the full service, both technical and professional components, plus any contrast agent where applicable. Variants are based on study type (calcium score or coronary CT angiogram).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.65,
+  "apc": "5572",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2898.68,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 328.97
+  },
+  "anchor_codes": [
+    {
+      "code": "75571",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75572",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75573",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75574",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0041",
+      "name": "Calcium score",
+      "anchor_codes": [
+        {
+          "code": "75571",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0042",
+      "name": "Coronary / cardiac CTA",
+      "anchor_codes": [
+        {
+          "code": "75572",
+          "code_type": "CPT"
+        },
+        {
+          "code": "75573",
+          "code_type": "CPT"
+        },
+        {
+          "code": "75574",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "75571",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT, heart; Non-contrast, coronary artery calcium scoring"
+    },
+    {
+      "code": "75572",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), heart, with contrast material(s), including noncontrast images, if performed, and image postprocessing; Cardiac structure and morphology (including evaluation of cardiac chambers and pulmonary veins for pre-procedural planning)"
+    },
+    {
+      "code": "75573",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), heart, with contrast material(s), including noncontrast images, if performed, and image postprocessing; Cardiac structure and morphology in congenital heart disease"
+    },
+    {
+      "code": "75574",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac CTA without calcium score, with contrast"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5032805951759366,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

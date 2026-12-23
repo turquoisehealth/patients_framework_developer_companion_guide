@@ -1,0 +1,48 @@
+{
+  "id": "EM010",
+  "version": "2.0",
+  "title": "Critical care (outpatient)",
+  "patient_description": "Critical care is intensive, hands-on treatment for a life-threatening illness or injury, such as severe breathing problems, shock, or a major heart rhythm problem. In this outpatient setting, it is usually given in the emergency department before you are admitted, transferred, or stabilized. An emergency or critical care physician leads a team that closely monitors your vital signs and gives treatments such as oxygen, fluids, and medicines by vein (IV). The team works to stabilize your condition as quickly and safely as possible.",
+  "physician_description": "This package covers the first hour of outpatient critical care for a patient with a life-threatening illness or injury, usually in the emergency department. Contents include the full service, both technical and professional components.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Emergency / Trauma",
+  "place_of_service": "outpatient",
+  "shoppability": 1.0,
+  "apc": "5041",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3218.02,
+    "facility_carveouts": null,
+    "professional": 457.74,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "99291",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "99291",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Critical care, evaluation, and management; 30 - 74 minutes"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

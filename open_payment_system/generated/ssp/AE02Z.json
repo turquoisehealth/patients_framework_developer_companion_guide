@@ -1,0 +1,247 @@
+{
+  "id": "AE02Z",
+  "version": "2.0",
+  "title": "Outpatient clinic visit",
+  "patient_description": "An outpatient clinic visit is a scheduled appointment with your doctor or another clinician in an office or clinic. During the visit, your clinician reviews your symptoms and history, examines you, and may order tests or adjust your medicines. Visits typically last about 15 to 60 minutes, depending on how many concerns you have and how complex they are. You leave with a care plan and any follow-up steps. Most patients have a moderate-complexity visit, but other types such as a low-complexity or high-complexity visit may be provided, which could affect your total cost.",
+  "physician_description": "This package covers an outpatient office or hospital clinic visit or consultation for a new or established patient. Contents include the full service, both technical and professional components. Variants are based on visit complexity (low, moderate, or high).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "General Medicine",
+  "place_of_service": "outpatient",
+  "shoppability": 3.96,
+  "apc": "5012",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 253.85,
+    "facility_carveouts": null,
+    "professional": 125.58,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "99202",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99203",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99204",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99205",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99211",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99212",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99213",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99215",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99243",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99244",
+      "code_type": "CPT"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "AE021",
+      "name": "Low complexity (new or established)",
+      "anchor_codes": [
+        {
+          "code": "99202",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99203",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99211",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99212",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99213",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99243",
+          "code_type": "CPT"
+        },
+        {
+          "code": "G0463",
+          "code_type": "HCPCS"
+        }
+      ]
+    },
+    {
+      "id": "AE022",
+      "name": "Moderate complexity (new or established)",
+      "anchor_codes": [
+        {
+          "code": "99204",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99214",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99244",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "AE023",
+      "name": "High complexity (new or established)",
+      "anchor_codes": [
+        {
+          "code": "99205",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99215",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "99202",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, new patient; Straightforward medical decision making, 15-29 min"
+    },
+    {
+      "code": "99203",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, new patient; Low complexity medical decision making, 30-44 min"
+    },
+    {
+      "code": "99204",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, new patient; Moderate complexity medical decision making, 45-59 min"
+    },
+    {
+      "code": "99205",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, new patient; High complexity medical decision making, 60-74 min"
+    },
+    {
+      "code": "99211",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, established patient; May not require presence of physician, minimal"
+    },
+    {
+      "code": "99212",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, established patient; Straightforward medical decision making, 10-19 min"
+    },
+    {
+      "code": "99213",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, established patient; Low complexity medical decision making, 20-29 min"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, established patient; Moderate complexity medical decision making, 30-39 min"
+    },
+    {
+      "code": "99215",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, established patient; High complexity medical decision making, 40-54 min"
+    },
+    {
+      "code": "99243",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient consultation for a new or established patient, which requires a medically appropriate history and/or examination and low level of medical decision making. when using total time on the date of the encounter for code selection, 30 minutes must be met or exceeded"
+    },
+    {
+      "code": "99244",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient consultation for a new or established patient, which requires a medically appropriate history and/or examination and moderate level of medical decision making. when using total time on the date of the encounter for code selection, 40 minutes must be met or exceeded"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Outpatient clinic visit to evaluate and treat patient"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

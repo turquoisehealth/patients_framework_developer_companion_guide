@@ -1,0 +1,245 @@
+{
+  "id": "UP06Z",
+  "version": "2.0",
+  "title": "Urethra repair and reconstruction (urethroplasty)",
+  "patient_description": "A urethra repair and reconstruction (urethroplasty) is surgery to fix narrowing, injury, or abnormal openings in the urethra, the tube that carries urine out of the body. Your urologist may recommend it if scar tissue, trauma, or a birth difference causes a weak stream, spraying, infections, or trouble urinating. Depending on the problem, the urologist may widen the opening, close a hole, or rebuild a section, sometimes using a tissue graft from inside your cheek. The surgery is done under anesthesia. Most patients undergo a meatotomy, meatoplasty, or urethrotomy, but other types such as urethral or fistula repair, anterior urethroplasty, or posterior urethroplasty may be performed, which could affect your total cost.",
+  "physician_description": "This package covers open surgery to cut, repair, or rebuild the urethra or urethral opening, most often for a narrowed urethra. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on the most complex procedure performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.24,
+  "apc": "5374",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 15014.64,
+    "facility_carveouts": null,
+    "professional": 1125.86,
+    "anesthesia": 154.43,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "53020",
+      "code_type": "CPT"
+    },
+    {
+      "code": "53400",
+      "code_type": "CPT"
+    },
+    {
+      "code": "53410",
+      "code_type": "CPT"
+    },
+    {
+      "code": "53450",
+      "code_type": "CPT"
+    },
+    {
+      "code": "53460",
+      "code_type": "CPT"
+    },
+    {
+      "code": "53520",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "UP061",
+      "name": "Meatotomy, meatoplasty & urethrotomy",
+      "anchor_codes": [
+        {
+          "code": "53020",
+          "code_type": "CPT"
+        },
+        {
+          "code": "53450",
+          "code_type": "CPT"
+        },
+        {
+          "code": "53460",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP063",
+      "name": "Anterior urethroplasty",
+      "anchor_codes": [
+        {
+          "code": "53400",
+          "code_type": "CPT"
+        },
+        {
+          "code": "53410",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "53020",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Meatotomy, cutting of meatus (separate procedure); Except infant"
+    },
+    {
+      "code": "53400",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Urethroplasty; First stage, for fistula, diverticulum, or stricture (e.g., johannsen type)"
+    },
+    {
+      "code": "53410",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Urethroplasty, 1-stage reconstruction of male anterior urethra"
+    },
+    {
+      "code": "53450",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Urethromeatoplasty, with mucosal advancement"
+    },
+    {
+      "code": "53460",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Urethromeatoplasty, with partial excision of distal urethral segment (richardson type procedure)"
+    },
+    {
+      "code": "53520",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closure of urethrostomy or urethrocutaneous fistula, male (separate procedure)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9375968992248062,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.736046511627907,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1769",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.736046511627907,
+      "description": "Guide wire"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8715116279069768,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00920",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on male genitalia (including open urethral procedures); Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

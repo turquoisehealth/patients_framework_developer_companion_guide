@@ -1,0 +1,60 @@
+{
+  "id": "BE010",
+  "version": "2.0",
+  "title": "Outpatient psychiatric evaluation",
+  "patient_description": "An outpatient psychiatric evaluation is a detailed assessment in which a psychiatrist or other mental health professional learns about your emotional and mental health. During the visit, your clinician asks about your symptoms, history, relationships, substance use, and daily life, and may use questionnaires. The visit typically lasts about 60 to 90 minutes in an office or by video, and you go home afterward. Together you discuss a possible diagnosis and treatment options, such as therapy, medicine, or other support. This evaluation is the first step toward care that fits your needs.",
+  "physician_description": "This package covers an outpatient psychiatric evaluation, including history, assessment of mood and thinking, diagnosis, and treatment planning. Contents include the full service, both technical and professional components.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Behavioral Health",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5823",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 475.42,
+    "facility_carveouts": null,
+    "professional": 251.0,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "90791",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90792",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "90791",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Psychiatric diagnostic evaluation"
+    },
+    {
+      "code": "90792",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Psychiatric diagnostic evaluation with medical services"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

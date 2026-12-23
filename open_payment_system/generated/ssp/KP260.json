@@ -1,0 +1,156 @@
+{
+  "id": "KP260",
+  "version": "2.0",
+  "title": "ACL repair / reconstruction",
+  "patient_description": "An ACL repair or reconstruction is surgery to fix or rebuild a torn anterior cruciate ligament (ACL), a key ligament that keeps your knee stable. Your doctor may recommend it if your knee gives way, you want to return to sports, or other knee structures are also injured. Your orthopedic surgeon usually works through small incisions using a camera (arthroscopy), replacing the torn ligament with a tendon graft from your own body or a donor. The procedure typically takes one to two hours under anesthesia, and most people go home the same day. A guided rehabilitation program helps you rebuild strength and confidence in your knee.",
+  "physician_description": "This package covers knee surgery to repair or reconstruct a torn anterior cruciate ligament (ACL) or posterior cruciate ligament (PCL), usually done with a scope. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5114",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 21088.47,
+    "facility_carveouts": 6640.2,
+    "professional": 2075.6,
+    "anesthesia": 302.42,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "29888",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29889",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "29888",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopically-assisted ACL repair/augmentation/reconstruction"
+    },
+    {
+      "code": "29889",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open ACL repair; Open PCL repair with/without other structures; Arthroscopic PCL repair"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8752647074014772,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8752647074014772,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8752647074014772,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8752647074014772,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8752647074014772,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8752647074014772,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.894652,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on knee joint; Not otherwise specified"
+    },
+    {
+      "code": "64447",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.518924,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Femoral nerve, including imaging guidance, when performed"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

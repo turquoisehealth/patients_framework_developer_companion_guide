@@ -1,0 +1,39 @@
+# PATIENTS Framework Developer Companion Guide
+
+> Open data and documentation for Turquoise's PATIENTS Framework, a blueprint for simpler healthcare administration. The main dataset is the Standard Service Package (SSP) library: bundles that replace a long list of billed services, materials and fees with a single code anchored on a primary procedure code.
+
+Key facts for using the SSP data:
+
+- An SSP has a five character ID (e.g. `AE02Z`). Its type is `item_service` (anchor code only), `encounter` (anchor plus ancillary lines) or `episode` (multi-visit journey).
+- Anchor codes are CPT, HCPCS or MS-DRG codes that roll a claim into an SSP. Use `code_index.json` to map a billed code to its SSP and sub-variant.
+- Sub-variants are complexity tiers inside one SSP (e.g. `AE022`, moderate complexity clinic visit).
+- `association_rate` (0 to 1) is how often a bundled line was billed alongside the anchor code.
+- `average_gross_charges` are list prices by component (facility, professional, ...), not negotiated rates or patient cost.
+- Current release: 2.0. The JSON files are generated from CSV exports; prefer the JSON.
+
+## SSP data
+
+- [SSP index](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/generated/ssp_index.json): every SSP with title, type, disease area, sub-variant IDs and the path to its full record
+- [Anchor code index](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/generated/code_index.json): billed code to SSP and sub-variant
+- [SSP record, e.g. AE02Z](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/generated/ssp/AE02Z.json): one SSP with sub-variants, anchor codes and bundled contents; replace the ID for others
+- [All SSP records](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/generated/ssp.jsonl): every full record, one JSON object per line
+
+## Docs
+
+- [Recipes](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/docs/recipes.md): tested code for common questions, such as mapping a code or a claim to SSPs
+- [Data dictionary](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/generated/data_dictionary.md): every field, type and allowed value
+- [Open Payment System overview](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/README.md): what SSPs, sub-variants and shoppability mean
+
+## Schemas
+
+- [SSP record schema](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/schemas/ssp.schema.json)
+- [SSP index schema](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/schemas/ssp_index.schema.json)
+- [Anchor code index schema](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/schemas/code_index.schema.json)
+
+## Optional
+
+- [SSP list CSV](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/ssps/ssp_list.csv): source export
+- [SSP contents CSV](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/ssps/ssp_contents.csv): source export
+- [SSP sub-variants CSV](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_payment_system/ssps/ssp_clinical_sub_variants.csv): source export
+- [Universal Clinical Coverage](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/universal_clinical_coverage/README.md): coverage rules; uses an older SSP ID scheme that does not match the SSP library
+- [Open Transaction Rails](https://raw.githubusercontent.com/turquoisehealth/patients_framework_developer_companion_guide/main/open_transaction_rails/README.md): X12 to FHIR Financial Module mapping

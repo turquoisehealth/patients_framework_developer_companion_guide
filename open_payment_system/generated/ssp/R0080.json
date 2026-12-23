@@ -1,0 +1,88 @@
+{
+  "id": "R0080",
+  "version": "2.0",
+  "title": "Mammogram",
+  "patient_description": "A mammogram is a low-dose X-ray of the breast used to find breast cancer early or to check a lump or other change. Your doctor may recommend a screening mammogram on a regular schedule, or a diagnostic mammogram if you have symptoms or an earlier result needs a closer look. A mammography technologist positions each breast on a plate and briefly presses it flat to get clear pictures; you may generally feel pressure or brief discomfort. The visit typically takes about 20 to 30 minutes. A radiologist reads the images, and early detection can give you more treatment options if anything is found.",
+  "physician_description": "This package covers a screening or diagnostic mammogram of one or both breasts, including 3D mammography. Contents include the full service, both technical and professional components.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": null,
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 435.7,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 283.33
+  },
+  "anchor_codes": [
+    {
+      "code": "77065",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77066",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77067",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "77065",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Diagnostic mammography with CAD, unilateral workup"
+    },
+    {
+      "code": "77066",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Diagnostic mammography, including CAD, bilateral, both breasts"
+    },
+    {
+      "code": "77067",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bilateral mammography screening with computer-aided detection (CAD)"
+    },
+    {
+      "code": "77063",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Screening digital breast tomosynthesis, bilateral (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "G0279",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Diagnostic digital breast tomosynthesis, unilateral or bilateral (list separately in addition to 77065 or 77066)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

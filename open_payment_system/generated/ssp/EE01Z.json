@@ -1,0 +1,141 @@
+{
+  "id": "EE01Z",
+  "version": "2.0",
+  "title": "Emergency room visit",
+  "patient_description": "An emergency room visit is care you receive in a hospital emergency department for a sudden or urgent medical problem. An emergency physician and nursing team assess your symptoms, check your vital signs, and decide what testing and treatment you need. Depending on your condition, you may have blood tests, imaging, medicines, or a procedure. The team then sends you home with instructions or admits you to the hospital for more care. Most patients undergo a moderate-complexity visit, but other types such as low, moderate-high, or high complexity visits may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an emergency department (ED) visit for evaluation and treatment of an illness or injury. Contents include the full service, both technical and professional components. Variants are based on visit complexity (low, moderate, moderate-high, or high).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Emergency / Trauma",
+  "place_of_service": "outpatient",
+  "shoppability": 1.0,
+  "apc": "5023",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1708.43,
+    "facility_carveouts": null,
+    "professional": 209.29,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "99281",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99282",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99283",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99284",
+      "code_type": "CPT"
+    },
+    {
+      "code": "99285",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "EE011",
+      "name": "Low complexity",
+      "anchor_codes": [
+        {
+          "code": "99281",
+          "code_type": "CPT"
+        },
+        {
+          "code": "99282",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "EE012",
+      "name": "Moderate complexity",
+      "anchor_codes": [
+        {
+          "code": "99283",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "EE013",
+      "name": "Moderate-high complexity",
+      "anchor_codes": [
+        {
+          "code": "99284",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "EE014",
+      "name": "High complexity",
+      "anchor_codes": [
+        {
+          "code": "99285",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "99281",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Emergency department visit for evaluation, exam, and decision-making for minor problem"
+    },
+    {
+      "code": "99282",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Emergency department visit for low complexity e/m with expanded history and exam"
+    },
+    {
+      "code": "99283",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "ED visit for moderate complexity assessment, history, exam, & counseling"
+    },
+    {
+      "code": "99284",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Emergency department visit for moderate complexity evaluation and management with counseling/coordination of care"
+    },
+    {
+      "code": "99285",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "ED visit for complex medical decision-making involving history/exam/counseling"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

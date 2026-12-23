@@ -1,0 +1,217 @@
+{
+  "id": "KP23Z",
+  "version": "2.0",
+  "title": "Non-surgical lower leg fracture treatment",
+  "patient_description": "A non-surgical lower leg fracture treatment is care for a broken shin bone (tibia) or outer leg bone (fibula) without an operation. It is used when the break is stable or can be lined up from the outside. Your orthopedic doctor examines your leg and reviews X-rays, and if the bone has shifted, may gently move it back into place with numbing medicine or sedation. Your leg is then held still in a cast, splint, or brace, and your care team checks healing at follow-up visits. Most patients undergo treatment without manipulation using a cast, splint, or brace, but other types such as treatment with manipulation (realigning the bone) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers non-surgical treatment of a broken lower leg bone, such as the shinbone, with a cast, splint, or brace. Contents include all services provided during the procedure: the professional and facility components and imaging. Variants are based on whether the fracture is realigned without surgery.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 3.27,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3558.25,
+    "facility_carveouts": null,
+    "professional": 873.43,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 38.07
+  },
+  "anchor_codes": [
+    {
+      "code": "27530",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27532",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27750",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27752",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27780",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27781",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27824",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27825",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP231",
+      "name": "without manipulation (cast, splint or sling)",
+      "anchor_codes": [
+        {
+          "code": "27530",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27750",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27780",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27824",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP232",
+      "name": "with manipulation (fracture realignment)",
+      "anchor_codes": [
+        {
+          "code": "27532",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27752",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27781",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27825",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27530",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed proximal tibial fracture fixation, without manipulation"
+    },
+    {
+      "code": "27532",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation of proximal tibial fracture with or without manipulation and skeletal traction"
+    },
+    {
+      "code": "27750",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction and fixation of tibial fracture (with/without fibula)"
+    },
+    {
+      "code": "27752",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Manipulation and traction of tibial and/or fibular fracture reduction"
+    },
+    {
+      "code": "27780",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation of proximal fibula/shaft fracture without manipulation"
+    },
+    {
+      "code": "27781",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction and manipulation of proximal fibula fracture"
+    },
+    {
+      "code": "27824",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation for tibial pilon/plafond fracture"
+    },
+    {
+      "code": "27825",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed tibial fracture treatment with traction and/or manipulation"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9185687847008019,
+      "description": "General"
+    },
+    {
+      "code": "73590",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "2-view x-ray of tibia and fibula"
+    },
+    {
+      "code": "73610",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Ankle x-ray with 3 views"
+    },
+    {
+      "code": "99204",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.509317,
+      "description": "Office or other outpatient visit, new patient; Moderate complexity medical decision making, 45-59 min"
+    },
+    {
+      "code": "99285",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.61412,
+      "description": "ED visit for complex medical decision-making involving history/exam/counseling"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

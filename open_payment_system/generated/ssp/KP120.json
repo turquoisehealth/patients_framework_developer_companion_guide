@@ -1,0 +1,112 @@
+{
+  "id": "KP120",
+  "version": "2.0",
+  "title": "Non-surgical foot fracture treatment (with / without manipulation)",
+  "patient_description": "A non-surgical foot fracture treatment is care for a broken bone in your foot or toes that heals without an operation. It covers breaks in the heel, the middle of the foot, the long bones leading to the toes (metatarsals), and the toes themselves. Your doctor examines your foot, reviews X-rays, and, if needed, gently moves the bone back into place using numbing medicine. Your foot is then protected with a walking boot, cast, splint, stiff-soled shoe, or toe taping while it heals. Your care team checks healing at follow-up visits and guides you on when to put weight on your foot.",
+  "physician_description": "This package covers nonsurgical treatment of a foot or toe fracture, including the heel, midfoot, and long foot bones, including cases where the bone is realigned. Contents include all services provided during the procedure: the professional and facility components and imaging.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2061.43,
+    "facility_carveouts": null,
+    "professional": 315.99,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 50.25
+  },
+  "anchor_codes": [
+    {
+      "code": "28400",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28470",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28490",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28510",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28515",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "28400",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of calcaneal fracture without manipulation"
+    },
+    {
+      "code": "28470",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Treatment of non-manipulated metatarsal fractures: each"
+    },
+    {
+      "code": "28490",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction and immobilization of toe fracture"
+    },
+    {
+      "code": "28510",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of phalangeal fracture without manipulation"
+    },
+    {
+      "code": "28515",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.6217948717948718,
+      "description": "Manipulative closed treatment of non-great toe fracture"
+    },
+    {
+      "code": "73660",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.525,
+      "description": "X-ray of two or more toes, minimum of two views"
+    },
+    {
+      "code": "99284",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.525,
+      "description": "Emergency department visit for moderate complexity evaluation and management with counseling/coordination of care"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

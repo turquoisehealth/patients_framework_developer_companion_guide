@@ -1,0 +1,121 @@
+{
+  "id": "KP22Z",
+  "version": "2.0",
+  "title": "Non-surgical thigh (femur) fracture treatment",
+  "patient_description": "A non-surgical thigh (femur) fracture treatment is care for a broken thighbone (femur) without an operation. It is used for certain stable breaks, and more often in young children, whose bones heal faster. Your orthopedic doctor examines your leg, reviews X-rays, and, if needed, gently moves the bone back into line using sedation or anesthesia. Your leg is then held steady with a cast, splint, brace, or traction, and your care team checks healing at follow-up visits. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+  "physician_description": "This package covers nonsurgical treatment of a thigh bone (femur) fracture, from the shaft to the lower end near the knee, including cases where the bone is realigned. Contents include all services provided during the procedure: the professional and facility components and imaging. Variants are based on whether the fracture is realigned.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 2.76,
+  "apc": "5112",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2521.06,
+    "facility_carveouts": null,
+    "professional": 1320.32,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 16.74
+  },
+  "anchor_codes": [
+    {
+      "code": "27502",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27508",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP221",
+      "name": "without manipulation (cast, splint or sling)",
+      "anchor_codes": [
+        {
+          "code": "27500",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27508",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP222",
+      "name": "with manipulation (fracture realignment)",
+      "anchor_codes": [
+        {
+          "code": "27502",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27502",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Manipulation of femoral shaft fracture with/without traction"
+    },
+    {
+      "code": "27500",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 0.857143,
+      "description": "Closed fixation of femoral shaft fracture without manipulation"
+    },
+    {
+      "code": "27508",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction and fixation of distal femur fracture"
+    },
+    {
+      "code": "73552",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.619048,
+      "description": "Radiologic examination, femur; Minimum 2 views"
+    },
+    {
+      "code": "99215",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.761905,
+      "description": "Office or other outpatient visit, established patient; High complexity medical decision making, 40-54 min"
+    },
+    {
+      "code": "99284",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Emergency department visit for moderate complexity evaluation and management with counseling/coordination of care"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

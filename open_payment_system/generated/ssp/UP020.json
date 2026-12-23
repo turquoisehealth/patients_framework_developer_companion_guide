@@ -1,0 +1,164 @@
+{
+  "id": "UP020",
+  "version": "2.0",
+  "title": "Circumcision",
+  "patient_description": "A circumcision is a procedure to remove the foreskin, the skin that covers the tip of the penis. It may be done for newborns, or for older children and adults with problems such as a tight foreskin, repeated infections, or personal or religious reasons. A pediatrician, obstetrician, or urologist performs it with numbing medicine, and older children and adults may receive general anesthesia. The procedure typically takes 15 to 45 minutes, and you or your child usually go home the same day. Your care team explains how to care for the area while it heals.",
+  "physician_description": "This package covers a circumcision for patients older than newborns (after the first four weeks of life), or a repair of a prior circumcision. Contents include all services provided during the procedure: the professional and facility components and anesthesia.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5373",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 12990.36,
+    "facility_carveouts": null,
+    "professional": 316.91,
+    "anesthesia": 114.71,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "54161",
+      "code_type": "CPT"
+    },
+    {
+      "code": "54162",
+      "code_type": "CPT"
+    },
+    {
+      "code": "54163",
+      "code_type": "CPT"
+    },
+    {
+      "code": "54150",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "54161",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Circumcision, surgical excision (not clamp or dorsal slit); 28 days or older"
+    },
+    {
+      "code": "54162",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lysis or excision of penile post-circumcision adhesions"
+    },
+    {
+      "code": "54163",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of incomplete circumcision"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9214344297067225,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9821827540371617,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8825193020164598,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8825193020164598,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8825193020164598,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8825193020164598,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "54150",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 0.931245,
+      "description": "Circumcision, using clamp or other device with regional dorsal penile or ring block"
+    },
+    {
+      "code": "00920",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on male genitalia (including open urethral procedures); Not otherwise specified"
+    },
+    {
+      "code": "99213",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.519481,
+      "description": "Office or other outpatient visit, established patient; Low complexity medical decision making, 20-29 min"
+    },
+    {
+      "code": "99391",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Periodic comprehensive preventive medicine reevaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/diagnostic procedures, established patient; Infant (age younger than 1 year)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

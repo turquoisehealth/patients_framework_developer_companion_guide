@@ -22,10 +22,11 @@ Clinical sub-variants are complexity tiers that sit inside a single SSP, defined
 
 ## What is included in each SSP?
 - SSP ID - a unique, five digit alphanumeric code representing an entire bundled service that can be billed in place of a CPT code.
-- Descriptions - a consumer-facing title and description, at both the grouper and clinical sub-variant level.
+- Descriptions - a consumer-facing title, a plain-language patient description, and a physician description of the clinical scope. Descriptions are written at the SSP (grouper) level and explain the clinical sub-variants within the package, where applicable.
 - Shoppability score - the degree to which a patient can shop for the service.
 - SSP type - the level of care the package is structured at: item & service, encounter, or episode.
 - APC / DRG - the CMS reference classification the package crosswalks to, outpatient or inpatient.
+- Average gross charges - the average billed charge for the facility, professional, anesthesia, lab/pathology, and radiology components, where available. The facility amount excludes carve-outs (such as implants and drugs), which are shown separately. Gross charges are list prices, not negotiated rates or patient cost.
 - Bundled contents - the services, codes & fees that are billed in association with the anchor code.
 
 What the bundle contains depends on the SSP type. An item & service contains the anchor code only, captured across
@@ -43,9 +44,24 @@ Turquoise's Shoppability score is a single, service-level score that quantifies 
 
 ## SSP Machine Readable Data
 
-- CSV: [List of SSPs, including descriptions, categories, and average payment amounts](./ssps/ssp_list.csv)
-- CSV: [List of discrete healthcare services and fees associated with each SSP bundle](./ssps/ssp_contents.csv)
-- CSV: [List of clinical sub-variants defined and their associated anchor codes](./ssps/ssp_clinical_sub_variants.csv)
+JSON and FHIR files are generated from the CSVs. For AI agents and LLM tools, start with
+[`llms.txt`](../llms.txt). For worked examples, see the [recipes](../docs/recipes.md).
+
+JSON:
+- [SSP index](./generated/ssp_index.json): every SSP with title, type, disease area and sub-variant IDs
+- [Anchor code index](./generated/code_index.json): billed CPT, HCPCS or MS-DRG code to its SSP and sub-variant
+- [One file per SSP](./generated/ssp/), e.g. [AE02Z](./generated/ssp/AE02Z.json), or all of them in [ssp.jsonl](./generated/ssp.jsonl)
+- [Data dictionary](./generated/data_dictionary.md) and [JSON Schemas](./schemas/)
+
+FHIR R4 (canonical base `https://open.forpatients.health/fhir`):
+- [CodeSystem](./generated/fhir/CodeSystem-ssp.json): SSPs, with clinical sub-variants as child concepts
+- [ValueSet](./generated/fhir/ValueSet-ssp-all.json): every SSP and sub-variant code
+- [ConceptMap](./generated/fhir/ConceptMap-anchor-code-to-ssp.json): anchor code to SSP or sub-variant
+
+CSV (source exports):
+- [List of SSPs, including descriptions, categories, shoppability scores, APC / MS-DRG crosswalks and average gross charges](./ssps/ssp_list.csv)
+- [List of discrete healthcare services and fees associated with each SSP bundle](./ssps/ssp_contents.csv)
+- [List of clinical sub-variants defined and their associated anchor codes](./ssps/ssp_clinical_sub_variants.csv)
 
 ## SSP Library Coverage
 
@@ -55,24 +71,27 @@ reflects the data in the CSVs linked above, by disease area and SSP type.
 Each code and fee associated with an SSP package carries a correlation of how often that service is used in
 conjunction with the anchor code, known as the association rate.
 
-| Disease Area                 |     TOTAL |       I&S | Encounter |
-|------------------------------|-----------|-----------|-----------|
-| Behavioral Health            |         3 |         2 |         1 |
-| Cardiac & Vascular           |        12 |         1 |        11 |
-| Dermatology                  |         8 |         0 |         8 |
-| Ear, Nose & Throat           |         3 |         1 |         2 |
-| Emergency / Trauma           |         3 |         3 |         0 |
-| Gastroenterology             |         7 |         0 |         7 |
-| General Medicine             |         1 |         1 |         0 |
-| Gynecology                   |         4 |         0 |         4 |
-| Hematology                   |         1 |         0 |         1 |
-| Lab / Pathology              |         1 |         1 |         0 |
-| Musculoskeletal              |        30 |         1 |        29 |
-| Neurology                    |         7 |         3 |         4 |
-| Obstetrics                   |         1 |         0 |         1 |
-| Oncology / Radiation Therapy |         1 |         0 |         1 |
-| Ophthalmology                |         5 |         1 |         4 |
-| Pulmonology                  |         3 |         1 |         2 |
-| Radiology                    |        18 |        17 |         1 |
-| Urology / Nephrology         |        11 |         0 |        11 |
-| **Total**                    |   **119** |    **32** |    **87** |
+<!-- BEGIN GENERATED: ssp-coverage -->
+| Disease Area          |     TOTAL |       I&S | Encounter |
+|-----------------------|-----------|-----------|-----------|
+| Behavioral Health     |         3 |         2 |         1 |
+| Cardiac & Vascular    |        11 |         2 |         9 |
+| Dermatology           |         7 |         0 |         7 |
+| Ear, Nose & Throat    |         9 |         1 |         8 |
+| Emergency / Trauma    |         3 |         3 |         0 |
+| Gastroenterology      |         7 |         0 |         7 |
+| General Medicine      |         1 |         1 |         0 |
+| Gynecology            |         5 |         0 |         5 |
+| Hematology            |         1 |         0 |         1 |
+| Lab / Pathology       |         1 |         1 |         0 |
+| Musculoskeletal       |        30 |         1 |        29 |
+| Neurology             |         4 |         2 |         2 |
+| Obstetrics / Newborns |         2 |         1 |         1 |
+| Oncology              |         1 |         0 |         1 |
+| Ophthalmology         |         5 |         1 |         4 |
+| Pulmonology           |         2 |         1 |         1 |
+| Radiology / Imaging   |        15 |        14 |         1 |
+| Rehabilitation        |         1 |         0 |         1 |
+| Urology / Nephrology  |        10 |         0 |        10 |
+| **Total**             |   **118** |    **30** |    **88** |
+<!-- END GENERATED: ssp-coverage -->

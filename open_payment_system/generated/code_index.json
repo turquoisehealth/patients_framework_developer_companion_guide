@@ -1,0 +1,6623 @@
+{
+  "version": "2.0",
+  "codes": {
+    "10005": {
+      "code_type": "CPT",
+      "ssp_id": "DP03Z",
+      "sub_variant_ids": [
+        "DP032"
+      ]
+    },
+    "10007": {
+      "code_type": "CPT",
+      "ssp_id": "DP03Z",
+      "sub_variant_ids": [
+        "DP032"
+      ]
+    },
+    "10009": {
+      "code_type": "CPT",
+      "ssp_id": "DP03Z",
+      "sub_variant_ids": [
+        "DP032"
+      ]
+    },
+    "10021": {
+      "code_type": "CPT",
+      "ssp_id": "DP03Z",
+      "sub_variant_ids": [
+        "DP031"
+      ]
+    },
+    "10035": {
+      "code_type": "CPT",
+      "ssp_id": "DP06Z",
+      "sub_variant_ids": [
+        "DP061"
+      ]
+    },
+    "11400": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11401": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11402": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11403": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11404": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP112"
+      ]
+    },
+    "11406": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP113"
+      ]
+    },
+    "11420": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11421": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11422": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11423": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP112"
+      ]
+    },
+    "11424": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP112"
+      ]
+    },
+    "11426": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP113"
+      ]
+    },
+    "11440": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11441": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11442": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP111"
+      ]
+    },
+    "11443": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP112"
+      ]
+    },
+    "11444": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP112"
+      ]
+    },
+    "11446": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP113"
+      ]
+    },
+    "11600": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11601": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11602": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11603": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP115"
+      ]
+    },
+    "11604": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP115"
+      ]
+    },
+    "11606": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP116"
+      ]
+    },
+    "11620": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11621": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11622": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11623": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP115"
+      ]
+    },
+    "11624": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP115"
+      ]
+    },
+    "11626": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP116"
+      ]
+    },
+    "11640": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11641": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11642": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP114"
+      ]
+    },
+    "11643": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP115"
+      ]
+    },
+    "11644": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP115"
+      ]
+    },
+    "11646": {
+      "code_type": "CPT",
+      "ssp_id": "DP11Z",
+      "sub_variant_ids": [
+        "DP116"
+      ]
+    },
+    "11770": {
+      "code_type": "CPT",
+      "ssp_id": "DP090",
+      "sub_variant_ids": []
+    },
+    "11771": {
+      "code_type": "CPT",
+      "ssp_id": "DP090",
+      "sub_variant_ids": []
+    },
+    "11772": {
+      "code_type": "CPT",
+      "ssp_id": "DP090",
+      "sub_variant_ids": []
+    },
+    "12001": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12002": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12004": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12005": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12006": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12011": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12013": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12014": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12015": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12020": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12021": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE021"
+      ]
+    },
+    "12031": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12032": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12034": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12035": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12036": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12037": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12041": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12042": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12044": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12045": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12051": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12052": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12053": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "12054": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE022"
+      ]
+    },
+    "13100": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13101": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13120": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13121": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13131": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13132": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13151": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "13152": {
+      "code_type": "CPT",
+      "ssp_id": "EE02Z",
+      "sub_variant_ids": [
+        "EE023"
+      ]
+    },
+    "19000": {
+      "code_type": "CPT",
+      "ssp_id": "DP02Z",
+      "sub_variant_ids": [
+        "DP022"
+      ]
+    },
+    "19081": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "19083": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "19085": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "19100": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "19281": {
+      "code_type": "CPT",
+      "ssp_id": "DP06Z",
+      "sub_variant_ids": [
+        "DP062"
+      ]
+    },
+    "19283": {
+      "code_type": "CPT",
+      "ssp_id": "DP06Z",
+      "sub_variant_ids": [
+        "DP061"
+      ]
+    },
+    "19285": {
+      "code_type": "CPT",
+      "ssp_id": "DP06Z",
+      "sub_variant_ids": [
+        "DP061"
+      ]
+    },
+    "19287": {
+      "code_type": "CPT",
+      "ssp_id": "DP06Z",
+      "sub_variant_ids": [
+        "DP061"
+      ]
+    },
+    "19301": {
+      "code_type": "CPT",
+      "ssp_id": "JP02Z",
+      "sub_variant_ids": [
+        "JP021"
+      ]
+    },
+    "19302": {
+      "code_type": "CPT",
+      "ssp_id": "JP02Z",
+      "sub_variant_ids": [
+        "JP021"
+      ]
+    },
+    "19303": {
+      "code_type": "CPT",
+      "ssp_id": "JP02Z",
+      "sub_variant_ids": [
+        "JP022"
+      ]
+    },
+    "19307": {
+      "code_type": "CPT",
+      "ssp_id": "JP02Z",
+      "sub_variant_ids": [
+        "JP022"
+      ]
+    },
+    "20206": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "20552": {
+      "code_type": "CPT",
+      "ssp_id": "KP350",
+      "sub_variant_ids": []
+    },
+    "20553": {
+      "code_type": "CPT",
+      "ssp_id": "KP350",
+      "sub_variant_ids": []
+    },
+    "20600": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "20604": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "20605": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "20606": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "20610": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "20611": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "20612": {
+      "code_type": "CPT",
+      "ssp_id": "KP010",
+      "sub_variant_ids": []
+    },
+    "21016": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "21210": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "21230": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "21235": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "21315": {
+      "code_type": "CPT",
+      "ssp_id": "KP17Z",
+      "sub_variant_ids": [
+        "KP171"
+      ]
+    },
+    "21320": {
+      "code_type": "CPT",
+      "ssp_id": "KP17Z",
+      "sub_variant_ids": [
+        "KP172"
+      ]
+    },
+    "21337": {
+      "code_type": "CPT",
+      "ssp_id": "KP17Z",
+      "sub_variant_ids": [
+        "KP172"
+      ]
+    },
+    "21558": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "21936": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "22310": {
+      "code_type": "CPT",
+      "ssp_id": "KP200",
+      "sub_variant_ids": []
+    },
+    "22510": {
+      "code_type": "CPT",
+      "ssp_id": "KP36Z",
+      "sub_variant_ids": [
+        "KP361"
+      ]
+    },
+    "22511": {
+      "code_type": "CPT",
+      "ssp_id": "KP36Z",
+      "sub_variant_ids": [
+        "KP361"
+      ]
+    },
+    "22513": {
+      "code_type": "CPT",
+      "ssp_id": "KP36Z",
+      "sub_variant_ids": [
+        "KP362"
+      ]
+    },
+    "22514": {
+      "code_type": "CPT",
+      "ssp_id": "KP36Z",
+      "sub_variant_ids": [
+        "KP362"
+      ]
+    },
+    "22558": {
+      "code_type": "CPT",
+      "ssp_id": "KP250",
+      "sub_variant_ids": []
+    },
+    "22612": {
+      "code_type": "CPT",
+      "ssp_id": "KP250",
+      "sub_variant_ids": []
+    },
+    "22630": {
+      "code_type": "CPT",
+      "ssp_id": "KP250",
+      "sub_variant_ids": []
+    },
+    "22633": {
+      "code_type": "CPT",
+      "ssp_id": "KP250",
+      "sub_variant_ids": []
+    },
+    "22856": {
+      "code_type": "CPT",
+      "ssp_id": "KP03Z",
+      "sub_variant_ids": [
+        "KP032"
+      ]
+    },
+    "23078": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "23410": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23412": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23420": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23430": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23455": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23460": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23462": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": []
+    },
+    "23470": {
+      "code_type": "CPT",
+      "ssp_id": "KP34Z",
+      "sub_variant_ids": [
+        "KP341"
+      ]
+    },
+    "23472": {
+      "code_type": "CPT",
+      "ssp_id": "KP34Z",
+      "sub_variant_ids": [
+        "KP342"
+      ]
+    },
+    "23473": {
+      "code_type": "CPT",
+      "ssp_id": "KP34Z",
+      "sub_variant_ids": [
+        "KP341"
+      ]
+    },
+    "23474": {
+      "code_type": "CPT",
+      "ssp_id": "KP34Z",
+      "sub_variant_ids": [
+        "KP341"
+      ]
+    },
+    "23570": {
+      "code_type": "CPT",
+      "ssp_id": "KP19Z",
+      "sub_variant_ids": [
+        "KP191"
+      ]
+    },
+    "23575": {
+      "code_type": "CPT",
+      "ssp_id": "KP19Z",
+      "sub_variant_ids": [
+        "KP192"
+      ]
+    },
+    "23600": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP091"
+      ]
+    },
+    "23605": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP092"
+      ]
+    },
+    "23620": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP091"
+      ]
+    },
+    "23665": {
+      "code_type": "CPT",
+      "ssp_id": "KP19Z",
+      "sub_variant_ids": [
+        "KP192"
+      ]
+    },
+    "23675": {
+      "code_type": "CPT",
+      "ssp_id": "KP19Z",
+      "sub_variant_ids": [
+        "KP192"
+      ]
+    },
+    "24079": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "24500": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP091"
+      ]
+    },
+    "24505": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP092"
+      ]
+    },
+    "24530": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP091"
+      ]
+    },
+    "24535": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP092"
+      ]
+    },
+    "24560": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP091"
+      ]
+    },
+    "24565": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP092"
+      ]
+    },
+    "24576": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP091"
+      ]
+    },
+    "24620": {
+      "code_type": "CPT",
+      "ssp_id": "KP09Z",
+      "sub_variant_ids": [
+        "KP092"
+      ]
+    },
+    "24650": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "24655": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP242"
+      ]
+    },
+    "24670": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "24675": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP242"
+      ]
+    },
+    "25078": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "25500": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "25505": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP242"
+      ]
+    },
+    "25530": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "25560": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "25565": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP242"
+      ]
+    },
+    "25600": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "25605": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP242"
+      ]
+    },
+    "25622": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "25630": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "25650": {
+      "code_type": "CPT",
+      "ssp_id": "KP24Z",
+      "sub_variant_ids": [
+        "KP241"
+      ]
+    },
+    "26600": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP131"
+      ]
+    },
+    "26720": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP131"
+      ]
+    },
+    "26725": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP132"
+      ]
+    },
+    "26740": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP131"
+      ]
+    },
+    "26742": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP132"
+      ]
+    },
+    "26750": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP131"
+      ]
+    },
+    "26755": {
+      "code_type": "CPT",
+      "ssp_id": "KP13Z",
+      "sub_variant_ids": [
+        "KP132"
+      ]
+    },
+    "27059": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "27130": {
+      "code_type": "CPT",
+      "ssp_id": "KP04Z",
+      "sub_variant_ids": [
+        "KP043"
+      ]
+    },
+    "27132": {
+      "code_type": "CPT",
+      "ssp_id": "KP04Z",
+      "sub_variant_ids": [
+        "KP044"
+      ]
+    },
+    "27134": {
+      "code_type": "CPT",
+      "ssp_id": "KP04Z",
+      "sub_variant_ids": [
+        "KP044"
+      ]
+    },
+    "27197": {
+      "code_type": "CPT",
+      "ssp_id": "KP180",
+      "sub_variant_ids": []
+    },
+    "27246": {
+      "code_type": "CPT",
+      "ssp_id": "KP140",
+      "sub_variant_ids": []
+    },
+    "27334": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP321"
+      ]
+    },
+    "27364": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "27438": {
+      "code_type": "CPT",
+      "ssp_id": "KP06Z",
+      "sub_variant_ids": [
+        "KP061"
+      ]
+    },
+    "27446": {
+      "code_type": "CPT",
+      "ssp_id": "KP06Z",
+      "sub_variant_ids": [
+        "KP061"
+      ]
+    },
+    "27447": {
+      "code_type": "CPT",
+      "ssp_id": "KP06Z",
+      "sub_variant_ids": [
+        "KP062"
+      ]
+    },
+    "27486": {
+      "code_type": "CPT",
+      "ssp_id": "KP06Z",
+      "sub_variant_ids": [
+        "KP063"
+      ]
+    },
+    "27487": {
+      "code_type": "CPT",
+      "ssp_id": "KP06Z",
+      "sub_variant_ids": [
+        "KP063"
+      ]
+    },
+    "27500": {
+      "code_type": "CPT",
+      "ssp_id": "KP22Z",
+      "sub_variant_ids": [
+        "KP221"
+      ]
+    },
+    "27502": {
+      "code_type": "CPT",
+      "ssp_id": "KP22Z",
+      "sub_variant_ids": [
+        "KP222"
+      ]
+    },
+    "27508": {
+      "code_type": "CPT",
+      "ssp_id": "KP22Z",
+      "sub_variant_ids": [
+        "KP221"
+      ]
+    },
+    "27520": {
+      "code_type": "CPT",
+      "ssp_id": "KP160",
+      "sub_variant_ids": []
+    },
+    "27530": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP231"
+      ]
+    },
+    "27532": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP232"
+      ]
+    },
+    "27616": {
+      "code_type": "CPT",
+      "ssp_id": "DP130",
+      "sub_variant_ids": []
+    },
+    "27650": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP272"
+      ]
+    },
+    "27652": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP272"
+      ]
+    },
+    "27654": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP272"
+      ]
+    },
+    "27695": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP272"
+      ]
+    },
+    "27696": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP272"
+      ]
+    },
+    "27698": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP272"
+      ]
+    },
+    "27702": {
+      "code_type": "CPT",
+      "ssp_id": "KP280",
+      "sub_variant_ids": []
+    },
+    "27703": {
+      "code_type": "CPT",
+      "ssp_id": "KP280",
+      "sub_variant_ids": []
+    },
+    "27750": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP231"
+      ]
+    },
+    "27752": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP232"
+      ]
+    },
+    "27760": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP081"
+      ]
+    },
+    "27762": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP082"
+      ]
+    },
+    "27766": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP273"
+      ]
+    },
+    "27780": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP231"
+      ]
+    },
+    "27781": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP232"
+      ]
+    },
+    "27786": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP081"
+      ]
+    },
+    "27788": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP082"
+      ]
+    },
+    "27792": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP273"
+      ]
+    },
+    "27808": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP081"
+      ]
+    },
+    "27810": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP082"
+      ]
+    },
+    "27814": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP273"
+      ]
+    },
+    "27818": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP082"
+      ]
+    },
+    "27822": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP273"
+      ]
+    },
+    "27823": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP273"
+      ]
+    },
+    "27824": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP231"
+      ]
+    },
+    "27825": {
+      "code_type": "CPT",
+      "ssp_id": "KP23Z",
+      "sub_variant_ids": [
+        "KP232"
+      ]
+    },
+    "27827": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP274"
+      ]
+    },
+    "27828": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP274"
+      ]
+    },
+    "27829": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP273"
+      ]
+    },
+    "28285": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP461"
+      ]
+    },
+    "28289": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP461"
+      ]
+    },
+    "28291": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP462"
+      ]
+    },
+    "28308": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP461"
+      ]
+    },
+    "28309": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP461"
+      ]
+    },
+    "28312": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP461"
+      ]
+    },
+    "28400": {
+      "code_type": "CPT",
+      "ssp_id": "KP120",
+      "sub_variant_ids": []
+    },
+    "28430": {
+      "code_type": "CPT",
+      "ssp_id": "KP08Z",
+      "sub_variant_ids": [
+        "KP081"
+      ]
+    },
+    "28470": {
+      "code_type": "CPT",
+      "ssp_id": "KP120",
+      "sub_variant_ids": []
+    },
+    "28490": {
+      "code_type": "CPT",
+      "ssp_id": "KP120",
+      "sub_variant_ids": []
+    },
+    "28510": {
+      "code_type": "CPT",
+      "ssp_id": "KP120",
+      "sub_variant_ids": []
+    },
+    "28515": {
+      "code_type": "CPT",
+      "ssp_id": "KP120",
+      "sub_variant_ids": []
+    },
+    "28750": {
+      "code_type": "CPT",
+      "ssp_id": "KP46Z",
+      "sub_variant_ids": [
+        "KP462"
+      ]
+    },
+    "29805": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29806": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29807": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29819": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29820": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29821": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29822": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP331"
+      ]
+    },
+    "29823": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP331"
+      ]
+    },
+    "29824": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP331"
+      ]
+    },
+    "29825": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP331"
+      ]
+    },
+    "29827": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29828": {
+      "code_type": "CPT",
+      "ssp_id": "KP33Z",
+      "sub_variant_ids": [
+        "KP332"
+      ]
+    },
+    "29848": {
+      "code_type": "CPT",
+      "ssp_id": "KP40Z",
+      "sub_variant_ids": [
+        "KP402"
+      ]
+    },
+    "29870": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29871": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29873": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29874": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29875": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29876": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29877": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29879": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29880": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29881": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29882": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29883": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29884": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29886": {
+      "code_type": "CPT",
+      "ssp_id": "KP32Z",
+      "sub_variant_ids": [
+        "KP322"
+      ]
+    },
+    "29888": {
+      "code_type": "CPT",
+      "ssp_id": "KP260",
+      "sub_variant_ids": []
+    },
+    "29889": {
+      "code_type": "CPT",
+      "ssp_id": "KP260",
+      "sub_variant_ids": []
+    },
+    "29895": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP271"
+      ]
+    },
+    "29897": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP271"
+      ]
+    },
+    "29898": {
+      "code_type": "CPT",
+      "ssp_id": "KP27Z",
+      "sub_variant_ids": [
+        "KP271"
+      ]
+    },
+    "29914": {
+      "code_type": "CPT",
+      "ssp_id": "KP31Z",
+      "sub_variant_ids": [
+        "KP312"
+      ]
+    },
+    "29916": {
+      "code_type": "CPT",
+      "ssp_id": "KP31Z",
+      "sub_variant_ids": [
+        "KP312"
+      ]
+    },
+    "30130": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP062"
+      ]
+    },
+    "30140": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP062"
+      ]
+    },
+    "30400": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "30420": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "30450": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "30460": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "30462": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP063"
+      ]
+    },
+    "30465": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP064"
+      ]
+    },
+    "30468": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP064"
+      ]
+    },
+    "30520": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP062"
+      ]
+    },
+    "30540": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP064"
+      ]
+    },
+    "30560": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP061"
+      ]
+    },
+    "30600": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP064"
+      ]
+    },
+    "30801": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP061"
+      ]
+    },
+    "30802": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP061"
+      ]
+    },
+    "30930": {
+      "code_type": "CPT",
+      "ssp_id": "QP06Z",
+      "sub_variant_ids": [
+        "QP062"
+      ]
+    },
+    "31000": {
+      "code_type": "CPT",
+      "ssp_id": "QP08Z",
+      "sub_variant_ids": [
+        "QP082"
+      ]
+    },
+    "31231": {
+      "code_type": "CPT",
+      "ssp_id": "QP08Z",
+      "sub_variant_ids": [
+        "QP081"
+      ]
+    },
+    "31233": {
+      "code_type": "CPT",
+      "ssp_id": "QP08Z",
+      "sub_variant_ids": [
+        "QP081"
+      ]
+    },
+    "31235": {
+      "code_type": "CPT",
+      "ssp_id": "QP08Z",
+      "sub_variant_ids": [
+        "QP081"
+      ]
+    },
+    "31237": {
+      "code_type": "CPT",
+      "ssp_id": "QP08Z",
+      "sub_variant_ids": [
+        "QP082"
+      ]
+    },
+    "31505": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP011"
+      ]
+    },
+    "31525": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31526": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31528": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31529": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31530": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31531": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31535": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31536": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31540": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31541": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31545": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31561": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": []
+    },
+    "31570": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31571": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31572": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31573": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31574": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31575": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP011"
+      ]
+    },
+    "31576": {
+      "code_type": "CPT",
+      "ssp_id": "QP01Z",
+      "sub_variant_ids": [
+        "QP012"
+      ]
+    },
+    "31622": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP011"
+      ]
+    },
+    "31623": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP011"
+      ]
+    },
+    "31624": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP011"
+      ]
+    },
+    "31625": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP012"
+      ]
+    },
+    "31626": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": []
+    },
+    "31628": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP012"
+      ]
+    },
+    "31629": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP012"
+      ]
+    },
+    "31630": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP013"
+      ]
+    },
+    "31631": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": []
+    },
+    "31634": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": []
+    },
+    "31635": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP013"
+      ]
+    },
+    "31636": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": []
+    },
+    "31640": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP017"
+      ]
+    },
+    "31641": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP017"
+      ]
+    },
+    "31645": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP013"
+      ]
+    },
+    "31648": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP013"
+      ]
+    },
+    "31652": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP014"
+      ]
+    },
+    "31653": {
+      "code_type": "CPT",
+      "ssp_id": "PP01Z",
+      "sub_variant_ids": [
+        "PP014"
+      ]
+    },
+    "32400": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "32408": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "33206": {
+      "code_type": "CPT",
+      "ssp_id": "CP05Z",
+      "sub_variant_ids": [
+        "CP053"
+      ]
+    },
+    "33207": {
+      "code_type": "CPT",
+      "ssp_id": "CP05Z",
+      "sub_variant_ids": [
+        "CP053"
+      ]
+    },
+    "33208": {
+      "code_type": "CPT",
+      "ssp_id": "CP05Z",
+      "sub_variant_ids": [
+        "CP053"
+      ]
+    },
+    "33216": {
+      "code_type": "CPT",
+      "ssp_id": "CP05Z",
+      "sub_variant_ids": [
+        "CP052"
+      ]
+    },
+    "33217": {
+      "code_type": "CPT",
+      "ssp_id": "CP05Z",
+      "sub_variant_ids": [
+        "CP052"
+      ]
+    },
+    "33227": {
+      "code_type": "CPT",
+      "ssp_id": "CP060",
+      "sub_variant_ids": []
+    },
+    "33228": {
+      "code_type": "CPT",
+      "ssp_id": "CP060",
+      "sub_variant_ids": []
+    },
+    "33229": {
+      "code_type": "CPT",
+      "ssp_id": "CP060",
+      "sub_variant_ids": []
+    },
+    "33274": {
+      "code_type": "CPT",
+      "ssp_id": "CP040",
+      "sub_variant_ids": []
+    },
+    "33285": {
+      "code_type": "CPT",
+      "ssp_id": "CP08Z",
+      "sub_variant_ids": [
+        "CP082"
+      ]
+    },
+    "33286": {
+      "code_type": "CPT",
+      "ssp_id": "CP08Z",
+      "sub_variant_ids": [
+        "CP081"
+      ]
+    },
+    "36471": {
+      "code_type": "CPT",
+      "ssp_id": "CP10Z",
+      "sub_variant_ids": [
+        "CP101"
+      ]
+    },
+    "36475": {
+      "code_type": "CPT",
+      "ssp_id": "CP10Z",
+      "sub_variant_ids": [
+        "CP102"
+      ]
+    },
+    "36478": {
+      "code_type": "CPT",
+      "ssp_id": "CP10Z",
+      "sub_variant_ids": [
+        "CP102"
+      ]
+    },
+    "36482": {
+      "code_type": "CPT",
+      "ssp_id": "CP10Z",
+      "sub_variant_ids": [
+        "CP102"
+      ]
+    },
+    "36818": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT012"
+      ]
+    },
+    "36819": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT012"
+      ]
+    },
+    "36820": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT012"
+      ]
+    },
+    "36821": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT011"
+      ]
+    },
+    "36825": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT012"
+      ]
+    },
+    "36830": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT012"
+      ]
+    },
+    "36831": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT013"
+      ]
+    },
+    "36832": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT013"
+      ]
+    },
+    "36833": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": [
+        "UT013"
+      ]
+    },
+    "36836": {
+      "code_type": "CPT",
+      "ssp_id": "UT01Z",
+      "sub_variant_ids": []
+    },
+    "37241": {
+      "code_type": "CPT",
+      "ssp_id": "CP140",
+      "sub_variant_ids": []
+    },
+    "37242": {
+      "code_type": "CPT",
+      "ssp_id": "CP140",
+      "sub_variant_ids": []
+    },
+    "37243": {
+      "code_type": "CPT",
+      "ssp_id": "CP140",
+      "sub_variant_ids": []
+    },
+    "37244": {
+      "code_type": "CPT",
+      "ssp_id": "CP140",
+      "sub_variant_ids": []
+    },
+    "38500": {
+      "code_type": "CPT",
+      "ssp_id": "HP01Z",
+      "sub_variant_ids": [
+        "HP012"
+      ]
+    },
+    "38505": {
+      "code_type": "CPT",
+      "ssp_id": "HP01Z",
+      "sub_variant_ids": [
+        "HP011"
+      ]
+    },
+    "38510": {
+      "code_type": "CPT",
+      "ssp_id": "HP01Z",
+      "sub_variant_ids": [
+        "HP012"
+      ]
+    },
+    "38525": {
+      "code_type": "CPT",
+      "ssp_id": "HP01Z",
+      "sub_variant_ids": [
+        "HP012"
+      ]
+    },
+    "38531": {
+      "code_type": "CPT",
+      "ssp_id": "HP01Z",
+      "sub_variant_ids": [
+        "HP012"
+      ]
+    },
+    "42145": {
+      "code_type": "CPT",
+      "ssp_id": "QP150",
+      "sub_variant_ids": []
+    },
+    "42200": {
+      "code_type": "CPT",
+      "ssp_id": "QP07Z",
+      "sub_variant_ids": [
+        "QP071"
+      ]
+    },
+    "42210": {
+      "code_type": "CPT",
+      "ssp_id": "QP07Z",
+      "sub_variant_ids": [
+        "QP072"
+      ]
+    },
+    "42400": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": []
+    },
+    "42410": {
+      "code_type": "CPT",
+      "ssp_id": "QP020",
+      "sub_variant_ids": []
+    },
+    "42415": {
+      "code_type": "CPT",
+      "ssp_id": "QP020",
+      "sub_variant_ids": []
+    },
+    "42420": {
+      "code_type": "CPT",
+      "ssp_id": "QP020",
+      "sub_variant_ids": []
+    },
+    "42820": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP032"
+      ]
+    },
+    "42821": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP031"
+      ]
+    },
+    "42825": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP032"
+      ]
+    },
+    "42826": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP031"
+      ]
+    },
+    "42830": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP033"
+      ]
+    },
+    "42831": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP033"
+      ]
+    },
+    "42835": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP033"
+      ]
+    },
+    "42836": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP033"
+      ]
+    },
+    "42870": {
+      "code_type": "CPT",
+      "ssp_id": "QP03Z",
+      "sub_variant_ids": [
+        "QP031"
+      ]
+    },
+    "42950": {
+      "code_type": "CPT",
+      "ssp_id": "QP150",
+      "sub_variant_ids": []
+    },
+    "43233": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43235": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP041"
+      ]
+    },
+    "43236": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43237": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP043"
+      ]
+    },
+    "43238": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP043"
+      ]
+    },
+    "43239": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP041"
+      ]
+    },
+    "43240": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP044"
+      ]
+    },
+    "43241": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43242": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP043"
+      ]
+    },
+    "43244": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43245": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43246": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43247": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43248": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43249": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43250": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43251": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43253": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP043"
+      ]
+    },
+    "43254": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43255": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43259": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP043"
+      ]
+    },
+    "43260": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP101"
+      ]
+    },
+    "43261": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP101"
+      ]
+    },
+    "43262": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP101"
+      ]
+    },
+    "43264": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP101"
+      ]
+    },
+    "43266": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP044"
+      ]
+    },
+    "43270": {
+      "code_type": "CPT",
+      "ssp_id": "GP04Z",
+      "sub_variant_ids": [
+        "GP042"
+      ]
+    },
+    "43274": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP102"
+      ]
+    },
+    "43275": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP101"
+      ]
+    },
+    "43276": {
+      "code_type": "CPT",
+      "ssp_id": "GP10Z",
+      "sub_variant_ids": [
+        "GP102"
+      ]
+    },
+    "44388": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP031"
+      ]
+    },
+    "44389": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP032"
+      ]
+    },
+    "44394": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "44950": {
+      "code_type": "CPT",
+      "ssp_id": "GP01Z",
+      "sub_variant_ids": [
+        "GP011"
+      ]
+    },
+    "44970": {
+      "code_type": "CPT",
+      "ssp_id": "GP01Z",
+      "sub_variant_ids": [
+        "GP012"
+      ]
+    },
+    "45378": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP031"
+      ]
+    },
+    "45379": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45380": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP032"
+      ]
+    },
+    "45381": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45382": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45384": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45385": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45386": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45388": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "45390": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP034"
+      ]
+    },
+    "45391": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP032"
+      ]
+    },
+    "45392": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP032"
+      ]
+    },
+    "45398": {
+      "code_type": "CPT",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP033"
+      ]
+    },
+    "47000": {
+      "code_type": "CPT",
+      "ssp_id": "GP060",
+      "sub_variant_ids": []
+    },
+    "47562": {
+      "code_type": "CPT",
+      "ssp_id": "GP02Z",
+      "sub_variant_ids": [
+        "GP022"
+      ]
+    },
+    "47563": {
+      "code_type": "CPT",
+      "ssp_id": "GP02Z",
+      "sub_variant_ids": [
+        "GP022"
+      ]
+    },
+    "47564": {
+      "code_type": "CPT",
+      "ssp_id": "GP02Z",
+      "sub_variant_ids": [
+        "GP022"
+      ]
+    },
+    "48102": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "49180": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "49322": {
+      "code_type": "CPT",
+      "ssp_id": "DP02Z",
+      "sub_variant_ids": [
+        "DP021"
+      ]
+    },
+    "49491": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": []
+    },
+    "49495": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": []
+    },
+    "49500": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": []
+    },
+    "49505": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP051"
+      ]
+    },
+    "49507": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP051"
+      ]
+    },
+    "49520": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP051"
+      ]
+    },
+    "49521": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP051"
+      ]
+    },
+    "49550": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP051"
+      ]
+    },
+    "49553": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP051"
+      ]
+    },
+    "49591": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP053"
+      ]
+    },
+    "49592": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP054"
+      ]
+    },
+    "49593": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP053"
+      ]
+    },
+    "49594": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP054"
+      ]
+    },
+    "49595": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP053"
+      ]
+    },
+    "49596": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP054"
+      ]
+    },
+    "49613": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP053"
+      ]
+    },
+    "49614": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP054"
+      ]
+    },
+    "49615": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP053"
+      ]
+    },
+    "49616": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP054"
+      ]
+    },
+    "49617": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP053"
+      ]
+    },
+    "49618": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP054"
+      ]
+    },
+    "49650": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP055"
+      ]
+    },
+    "49651": {
+      "code_type": "CPT",
+      "ssp_id": "GP05Z",
+      "sub_variant_ids": [
+        "GP055"
+      ]
+    },
+    "50080": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP083"
+      ]
+    },
+    "50081": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP083"
+      ]
+    },
+    "50200": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": [
+        "DP052"
+      ]
+    },
+    "50390": {
+      "code_type": "CPT",
+      "ssp_id": "DP02Z",
+      "sub_variant_ids": [
+        "DP022"
+      ]
+    },
+    "50590": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP081"
+      ]
+    },
+    "52000": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP031"
+      ]
+    },
+    "52001": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52005": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP032"
+      ]
+    },
+    "52204": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP032"
+      ]
+    },
+    "52214": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52224": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52234": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP034"
+      ]
+    },
+    "52235": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP034"
+      ]
+    },
+    "52240": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP034"
+      ]
+    },
+    "52260": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52265": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52275": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52276": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52281": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52282": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": []
+    },
+    "52283": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52287": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52310": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52315": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52317": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52318": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52320": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP082"
+      ]
+    },
+    "52330": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP082"
+      ]
+    },
+    "52332": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52341": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP033"
+      ]
+    },
+    "52344": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP035"
+      ]
+    },
+    "52345": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP035"
+      ]
+    },
+    "52346": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP035"
+      ]
+    },
+    "52351": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP035"
+      ]
+    },
+    "52352": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP082"
+      ]
+    },
+    "52353": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP082"
+      ]
+    },
+    "52354": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP035"
+      ]
+    },
+    "52355": {
+      "code_type": "CPT",
+      "ssp_id": "UP03Z",
+      "sub_variant_ids": [
+        "UP035"
+      ]
+    },
+    "52356": {
+      "code_type": "CPT",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": [
+        "UP082"
+      ]
+    },
+    "52500": {
+      "code_type": "CPT",
+      "ssp_id": "UP01Z",
+      "sub_variant_ids": [
+        "UP012"
+      ]
+    },
+    "52640": {
+      "code_type": "CPT",
+      "ssp_id": "UP01Z",
+      "sub_variant_ids": []
+    },
+    "53020": {
+      "code_type": "CPT",
+      "ssp_id": "UP06Z",
+      "sub_variant_ids": [
+        "UP061"
+      ]
+    },
+    "53400": {
+      "code_type": "CPT",
+      "ssp_id": "UP06Z",
+      "sub_variant_ids": [
+        "UP063"
+      ]
+    },
+    "53410": {
+      "code_type": "CPT",
+      "ssp_id": "UP06Z",
+      "sub_variant_ids": [
+        "UP063"
+      ]
+    },
+    "53450": {
+      "code_type": "CPT",
+      "ssp_id": "UP06Z",
+      "sub_variant_ids": [
+        "UP061"
+      ]
+    },
+    "53460": {
+      "code_type": "CPT",
+      "ssp_id": "UP06Z",
+      "sub_variant_ids": [
+        "UP061"
+      ]
+    },
+    "53520": {
+      "code_type": "CPT",
+      "ssp_id": "UP06Z",
+      "sub_variant_ids": []
+    },
+    "54150": {
+      "code_type": "CPT",
+      "ssp_id": "UP020",
+      "sub_variant_ids": []
+    },
+    "54161": {
+      "code_type": "CPT",
+      "ssp_id": "UP020",
+      "sub_variant_ids": []
+    },
+    "54162": {
+      "code_type": "CPT",
+      "ssp_id": "UP020",
+      "sub_variant_ids": []
+    },
+    "54163": {
+      "code_type": "CPT",
+      "ssp_id": "UP020",
+      "sub_variant_ids": []
+    },
+    "55000": {
+      "code_type": "CPT",
+      "ssp_id": "DP02Z",
+      "sub_variant_ids": [
+        "DP022"
+      ]
+    },
+    "55040": {
+      "code_type": "CPT",
+      "ssp_id": "UP040",
+      "sub_variant_ids": []
+    },
+    "55041": {
+      "code_type": "CPT",
+      "ssp_id": "UP040",
+      "sub_variant_ids": []
+    },
+    "55700": {
+      "code_type": "CPT",
+      "ssp_id": "UP11Z",
+      "sub_variant_ids": [
+        "UP112"
+      ]
+    },
+    "55706": {
+      "code_type": "CPT",
+      "ssp_id": "UP11Z",
+      "sub_variant_ids": [
+        "UP112"
+      ]
+    },
+    "55866": {
+      "code_type": "CPT",
+      "ssp_id": "UP12Z",
+      "sub_variant_ids": [
+        "UP123"
+      ]
+    },
+    "55867": {
+      "code_type": "CPT",
+      "ssp_id": "UP12Z",
+      "sub_variant_ids": [
+        "UP123"
+      ]
+    },
+    "56820": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP101"
+      ]
+    },
+    "56821": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP102"
+      ]
+    },
+    "57420": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP101"
+      ]
+    },
+    "57421": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP102"
+      ]
+    },
+    "57452": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP101"
+      ]
+    },
+    "57454": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP102"
+      ]
+    },
+    "57455": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP102"
+      ]
+    },
+    "57456": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP101"
+      ]
+    },
+    "57460": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP104"
+      ]
+    },
+    "57461": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP104"
+      ]
+    },
+    "57500": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP103"
+      ]
+    },
+    "57505": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP103"
+      ]
+    },
+    "57520": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP104"
+      ]
+    },
+    "57522": {
+      "code_type": "CPT",
+      "ssp_id": "SP10Z",
+      "sub_variant_ids": [
+        "SP104"
+      ]
+    },
+    "58150": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP033"
+      ]
+    },
+    "58260": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP031"
+      ]
+    },
+    "58262": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP031"
+      ]
+    },
+    "58263": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP031"
+      ]
+    },
+    "58270": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP031"
+      ]
+    },
+    "58291": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP031"
+      ]
+    },
+    "58541": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58542": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58544": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58550": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58552": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58554": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58555": {
+      "code_type": "CPT",
+      "ssp_id": "SP04Z",
+      "sub_variant_ids": [
+        "SP041"
+      ]
+    },
+    "58558": {
+      "code_type": "CPT",
+      "ssp_id": "SP04Z",
+      "sub_variant_ids": [
+        "SP041"
+      ]
+    },
+    "58559": {
+      "code_type": "CPT",
+      "ssp_id": "SP04Z",
+      "sub_variant_ids": [
+        "SP042"
+      ]
+    },
+    "58560": {
+      "code_type": "CPT",
+      "ssp_id": "SP04Z",
+      "sub_variant_ids": [
+        "SP042"
+      ]
+    },
+    "58561": {
+      "code_type": "CPT",
+      "ssp_id": "SP04Z",
+      "sub_variant_ids": [
+        "SP042"
+      ]
+    },
+    "58563": {
+      "code_type": "CPT",
+      "ssp_id": "SP04Z",
+      "sub_variant_ids": [
+        "SP042"
+      ]
+    },
+    "58570": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58571": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58572": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58573": {
+      "code_type": "CPT",
+      "ssp_id": "SP03Z",
+      "sub_variant_ids": [
+        "SP032"
+      ]
+    },
+    "58600": {
+      "code_type": "CPT",
+      "ssp_id": "SP130",
+      "sub_variant_ids": []
+    },
+    "58661": {
+      "code_type": "CPT",
+      "ssp_id": "SP060",
+      "sub_variant_ids": []
+    },
+    "58662": {
+      "code_type": "CPT",
+      "ssp_id": "SP060",
+      "sub_variant_ids": []
+    },
+    "58670": {
+      "code_type": "CPT",
+      "ssp_id": "SP130",
+      "sub_variant_ids": []
+    },
+    "58671": {
+      "code_type": "CPT",
+      "ssp_id": "SP130",
+      "sub_variant_ids": []
+    },
+    "59025": {
+      "code_type": "CPT",
+      "ssp_id": "OE010",
+      "sub_variant_ids": []
+    },
+    "60100": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": []
+    },
+    "60300": {
+      "code_type": "CPT",
+      "ssp_id": "DP02Z",
+      "sub_variant_ids": [
+        "DP022"
+      ]
+    },
+    "62267": {
+      "code_type": "CPT",
+      "ssp_id": "DP05Z",
+      "sub_variant_ids": []
+    },
+    "62321": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM012"
+      ]
+    },
+    "62323": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM012"
+      ]
+    },
+    "63030": {
+      "code_type": "CPT",
+      "ssp_id": "KP070",
+      "sub_variant_ids": []
+    },
+    "63042": {
+      "code_type": "CPT",
+      "ssp_id": "KP070",
+      "sub_variant_ids": []
+    },
+    "63047": {
+      "code_type": "CPT",
+      "ssp_id": "KP070",
+      "sub_variant_ids": []
+    },
+    "63056": {
+      "code_type": "CPT",
+      "ssp_id": "KP070",
+      "sub_variant_ids": []
+    },
+    "63650": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP042"
+      ]
+    },
+    "63655": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP043"
+      ]
+    },
+    "63661": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP041"
+      ]
+    },
+    "63662": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP041"
+      ]
+    },
+    "63663": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP045"
+      ]
+    },
+    "63664": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP045"
+      ]
+    },
+    "63685": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP044"
+      ]
+    },
+    "63688": {
+      "code_type": "CPT",
+      "ssp_id": "NP04Z",
+      "sub_variant_ids": [
+        "NP041"
+      ]
+    },
+    "64400": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM011"
+      ]
+    },
+    "64450": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM011"
+      ]
+    },
+    "64483": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM012"
+      ]
+    },
+    "64490": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM012"
+      ]
+    },
+    "64493": {
+      "code_type": "CPT",
+      "ssp_id": "NM01Z",
+      "sub_variant_ids": [
+        "NM012"
+      ]
+    },
+    "64561": {
+      "code_type": "CPT",
+      "ssp_id": "NP03Z",
+      "sub_variant_ids": [
+        "NP032"
+      ]
+    },
+    "64581": {
+      "code_type": "CPT",
+      "ssp_id": "NP03Z",
+      "sub_variant_ids": [
+        "NP032"
+      ]
+    },
+    "64585": {
+      "code_type": "CPT",
+      "ssp_id": "NP03Z",
+      "sub_variant_ids": [
+        "NP031"
+      ]
+    },
+    "64590": {
+      "code_type": "CPT",
+      "ssp_id": "NP03Z",
+      "sub_variant_ids": [
+        "NP034"
+      ]
+    },
+    "64595": {
+      "code_type": "CPT",
+      "ssp_id": "NP03Z",
+      "sub_variant_ids": [
+        "NP031"
+      ]
+    },
+    "64721": {
+      "code_type": "CPT",
+      "ssp_id": "KP40Z",
+      "sub_variant_ids": [
+        "KP401"
+      ]
+    },
+    "66170": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP031"
+      ]
+    },
+    "66172": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP031"
+      ]
+    },
+    "66174": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP032"
+      ]
+    },
+    "66175": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP032"
+      ]
+    },
+    "66179": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP032"
+      ]
+    },
+    "66180": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP032"
+      ]
+    },
+    "66184": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP033"
+      ]
+    },
+    "66185": {
+      "code_type": "CPT",
+      "ssp_id": "VP03Z",
+      "sub_variant_ids": [
+        "VP033"
+      ]
+    },
+    "66821": {
+      "code_type": "CPT",
+      "ssp_id": "VP040",
+      "sub_variant_ids": []
+    },
+    "66940": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP011"
+      ]
+    },
+    "66982": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP011"
+      ]
+    },
+    "66983": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP011"
+      ]
+    },
+    "66984": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP011"
+      ]
+    },
+    "66988": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP012"
+      ]
+    },
+    "66989": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP012"
+      ]
+    },
+    "66991": {
+      "code_type": "CPT",
+      "ssp_id": "VP01Z",
+      "sub_variant_ids": [
+        "VP012"
+      ]
+    },
+    "67036": {
+      "code_type": "CPT",
+      "ssp_id": "VP020",
+      "sub_variant_ids": []
+    },
+    "67040": {
+      "code_type": "CPT",
+      "ssp_id": "VP020",
+      "sub_variant_ids": []
+    },
+    "67042": {
+      "code_type": "CPT",
+      "ssp_id": "VP020",
+      "sub_variant_ids": []
+    },
+    "67108": {
+      "code_type": "CPT",
+      "ssp_id": "VP020",
+      "sub_variant_ids": []
+    },
+    "69209": {
+      "code_type": "CPT",
+      "ssp_id": "QP090",
+      "sub_variant_ids": []
+    },
+    "69210": {
+      "code_type": "CPT",
+      "ssp_id": "QP090",
+      "sub_variant_ids": []
+    },
+    "70100": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70140": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70200": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70220": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70250": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70260": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70330": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70336": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "70360": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "70450": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "70460": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70470": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70480": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "70481": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70482": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70486": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "70487": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70488": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70490": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "70491": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70492": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "70496": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "70498": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "70540": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "70542": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "70543": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "70544": {
+      "code_type": "CPT",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": [
+        "R0101"
+      ]
+    },
+    "70545": {
+      "code_type": "CPT",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": [
+        "R0102"
+      ]
+    },
+    "70546": {
+      "code_type": "CPT",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": [
+        "R0102"
+      ]
+    },
+    "70547": {
+      "code_type": "CPT",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": [
+        "R0101"
+      ]
+    },
+    "70548": {
+      "code_type": "CPT",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": [
+        "R0102"
+      ]
+    },
+    "70549": {
+      "code_type": "CPT",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": [
+        "R0102"
+      ]
+    },
+    "70551": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "70552": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "70553": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "70554": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "70555": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "71045": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71046": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71047": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71048": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71101": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71111": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71120": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71130": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "71250": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "71260": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "71270": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "71271": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0034"
+      ]
+    },
+    "71275": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "71550": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "71551": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "71552": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72020": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72040": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72050": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72070": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72072": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72080": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72081": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72082": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72083": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72084": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72100": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72110": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72114": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72120": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0195"
+      ]
+    },
+    "72125": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "72126": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72127": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72128": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "72129": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72130": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72131": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "72132": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72133": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72141": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "72142": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72146": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "72147": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72148": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "72149": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72156": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72157": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72158": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72170": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "72190": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "72191": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "72192": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "72193": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72194": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "72195": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "72196": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72197": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "72220": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "73000": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73020": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73030": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73060": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73070": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73080": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73090": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73092": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73100": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73110": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73120": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73130": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73140": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0191"
+      ]
+    },
+    "73200": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "73201": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "73202": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "73206": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "73218": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "73219": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73220": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73221": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "73222": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73223": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73501": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73502": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73521": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73522": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73523": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73552": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73560": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73562": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73564": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73565": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73590": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73592": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73600": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73610": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73620": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73630": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73650": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73660": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0193"
+      ]
+    },
+    "73700": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "73701": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "73702": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "73706": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "73718": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "73719": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73720": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73721": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "73722": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "73723": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "74018": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "74019": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "74021": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "74022": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "74150": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "74160": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "74170": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "74174": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "74175": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "74176": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "74177": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "74178": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0033"
+      ]
+    },
+    "74181": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "74182": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "74183": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "74210": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0231"
+      ]
+    },
+    "74220": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0231"
+      ]
+    },
+    "74230": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0231"
+      ]
+    },
+    "74240": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0231"
+      ]
+    },
+    "74246": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0231"
+      ]
+    },
+    "74261": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0035"
+      ]
+    },
+    "74262": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0035"
+      ]
+    },
+    "74263": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0035"
+      ]
+    },
+    "74270": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0232"
+      ]
+    },
+    "74280": {
+      "code_type": "CPT",
+      "ssp_id": "R023Z",
+      "sub_variant_ids": [
+        "R0232"
+      ]
+    },
+    "74712": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "75557": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "75561": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "75563": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "75571": {
+      "code_type": "CPT",
+      "ssp_id": "R004Z",
+      "sub_variant_ids": [
+        "R0041"
+      ]
+    },
+    "75572": {
+      "code_type": "CPT",
+      "ssp_id": "R004Z",
+      "sub_variant_ids": [
+        "R0042"
+      ]
+    },
+    "75573": {
+      "code_type": "CPT",
+      "ssp_id": "R004Z",
+      "sub_variant_ids": [
+        "R0042"
+      ]
+    },
+    "75574": {
+      "code_type": "CPT",
+      "ssp_id": "R004Z",
+      "sub_variant_ids": [
+        "R0042"
+      ]
+    },
+    "75635": {
+      "code_type": "CPT",
+      "ssp_id": "R0020",
+      "sub_variant_ids": []
+    },
+    "76010": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0192"
+      ]
+    },
+    "76380": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "76391": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0131"
+      ]
+    },
+    "76497": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0032"
+      ]
+    },
+    "76506": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76536": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76604": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76641": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76642": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76700": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76705": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76706": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76770": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76775": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76776": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "768": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "76800": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76801": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76805": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76811": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76813": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76815": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76816": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76817": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76818": {
+      "code_type": "CPT",
+      "ssp_id": "OE010",
+      "sub_variant_ids": []
+    },
+    "76819": {
+      "code_type": "CPT",
+      "ssp_id": "OE010",
+      "sub_variant_ids": []
+    },
+    "76820": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76821": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0171"
+      ]
+    },
+    "76825": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0173"
+      ]
+    },
+    "76826": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0173"
+      ]
+    },
+    "76827": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0173"
+      ]
+    },
+    "76828": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0173"
+      ]
+    },
+    "76830": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76831": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76856": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76857": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76870": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76872": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76873": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76881": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76882": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76885": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "76886": {
+      "code_type": "CPT",
+      "ssp_id": "R017Z",
+      "sub_variant_ids": [
+        "R0172"
+      ]
+    },
+    "77046": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "77047": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0132"
+      ]
+    },
+    "77048": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "77049": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "77065": {
+      "code_type": "CPT",
+      "ssp_id": "R0080",
+      "sub_variant_ids": []
+    },
+    "77066": {
+      "code_type": "CPT",
+      "ssp_id": "R0080",
+      "sub_variant_ids": []
+    },
+    "77067": {
+      "code_type": "CPT",
+      "ssp_id": "R0080",
+      "sub_variant_ids": []
+    },
+    "77072": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0194"
+      ]
+    },
+    "77073": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0194"
+      ]
+    },
+    "77074": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0194"
+      ]
+    },
+    "77075": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0194"
+      ]
+    },
+    "77076": {
+      "code_type": "CPT",
+      "ssp_id": "R019Z",
+      "sub_variant_ids": [
+        "R0194"
+      ]
+    },
+    "77078": {
+      "code_type": "CPT",
+      "ssp_id": "R003Z",
+      "sub_variant_ids": [
+        "R0031"
+      ]
+    },
+    "77080": {
+      "code_type": "CPT",
+      "ssp_id": "R0050",
+      "sub_variant_ids": []
+    },
+    "77081": {
+      "code_type": "CPT",
+      "ssp_id": "R0050",
+      "sub_variant_ids": []
+    },
+    "77084": {
+      "code_type": "CPT",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0134"
+      ]
+    },
+    "77085": {
+      "code_type": "CPT",
+      "ssp_id": "R0050",
+      "sub_variant_ids": []
+    },
+    "77086": {
+      "code_type": "CPT",
+      "ssp_id": "R0050",
+      "sub_variant_ids": []
+    },
+    "78070": {
+      "code_type": "CPT",
+      "ssp_id": "R0220",
+      "sub_variant_ids": []
+    },
+    "78071": {
+      "code_type": "CPT",
+      "ssp_id": "R0220",
+      "sub_variant_ids": []
+    },
+    "78072": {
+      "code_type": "CPT",
+      "ssp_id": "R0220",
+      "sub_variant_ids": []
+    },
+    "783": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP542"
+      ]
+    },
+    "784": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP542"
+      ]
+    },
+    "78430": {
+      "code_type": "CPT",
+      "ssp_id": "R020Z",
+      "sub_variant_ids": []
+    },
+    "78431": {
+      "code_type": "CPT",
+      "ssp_id": "R020Z",
+      "sub_variant_ids": []
+    },
+    "78433": {
+      "code_type": "CPT",
+      "ssp_id": "R020Z",
+      "sub_variant_ids": []
+    },
+    "78451": {
+      "code_type": "CPT",
+      "ssp_id": "R0090",
+      "sub_variant_ids": []
+    },
+    "78452": {
+      "code_type": "CPT",
+      "ssp_id": "R0090",
+      "sub_variant_ids": []
+    },
+    "78454": {
+      "code_type": "CPT",
+      "ssp_id": "R0090",
+      "sub_variant_ids": []
+    },
+    "78459": {
+      "code_type": "CPT",
+      "ssp_id": "R020Z",
+      "sub_variant_ids": []
+    },
+    "78492": {
+      "code_type": "CPT",
+      "ssp_id": "R020Z",
+      "sub_variant_ids": []
+    },
+    "785": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP542"
+      ]
+    },
+    "786": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP542"
+      ]
+    },
+    "78608": {
+      "code_type": "CPT",
+      "ssp_id": "R0150",
+      "sub_variant_ids": []
+    },
+    "787": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP542"
+      ]
+    },
+    "788": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP542"
+      ]
+    },
+    "78812": {
+      "code_type": "CPT",
+      "ssp_id": "R0150",
+      "sub_variant_ids": []
+    },
+    "78813": {
+      "code_type": "CPT",
+      "ssp_id": "R0150",
+      "sub_variant_ids": []
+    },
+    "78814": {
+      "code_type": "CPT",
+      "ssp_id": "R0150",
+      "sub_variant_ids": []
+    },
+    "78815": {
+      "code_type": "CPT",
+      "ssp_id": "R0150",
+      "sub_variant_ids": []
+    },
+    "78816": {
+      "code_type": "CPT",
+      "ssp_id": "R0150",
+      "sub_variant_ids": []
+    },
+    "796": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "797": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "798": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "805": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "806": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "807": {
+      "code_type": "MS-DRG",
+      "ssp_id": "OP54Z",
+      "sub_variant_ids": [
+        "OP541"
+      ]
+    },
+    "88300": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0031"
+      ]
+    },
+    "88302": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0031"
+      ]
+    },
+    "88304": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0032"
+      ]
+    },
+    "88305": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0032"
+      ]
+    },
+    "88307": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0033"
+      ]
+    },
+    "88309": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0034"
+      ]
+    },
+    "88331": {
+      "code_type": "CPT",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0032"
+      ]
+    },
+    "90791": {
+      "code_type": "CPT",
+      "ssp_id": "BE010",
+      "sub_variant_ids": []
+    },
+    "90792": {
+      "code_type": "CPT",
+      "ssp_id": "BE010",
+      "sub_variant_ids": []
+    },
+    "90832": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT032"
+      ]
+    },
+    "90834": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT032"
+      ]
+    },
+    "90837": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT032"
+      ]
+    },
+    "90839": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT032"
+      ]
+    },
+    "90846": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT032"
+      ]
+    },
+    "90847": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT032"
+      ]
+    },
+    "90853": {
+      "code_type": "CPT",
+      "ssp_id": "BT03Z",
+      "sub_variant_ids": [
+        "BT031"
+      ]
+    },
+    "90870": {
+      "code_type": "CPT",
+      "ssp_id": "BT010",
+      "sub_variant_ids": []
+    },
+    "90935": {
+      "code_type": "CPT",
+      "ssp_id": "UT02Z",
+      "sub_variant_ids": [
+        "UT022"
+      ]
+    },
+    "90945": {
+      "code_type": "CPT",
+      "ssp_id": "UT02Z",
+      "sub_variant_ids": [
+        "UT021"
+      ]
+    },
+    "92002": {
+      "code_type": "CPT",
+      "ssp_id": "VE010",
+      "sub_variant_ids": []
+    },
+    "92004": {
+      "code_type": "CPT",
+      "ssp_id": "VE010",
+      "sub_variant_ids": []
+    },
+    "92012": {
+      "code_type": "CPT",
+      "ssp_id": "VE010",
+      "sub_variant_ids": []
+    },
+    "92014": {
+      "code_type": "CPT",
+      "ssp_id": "VE010",
+      "sub_variant_ids": []
+    },
+    "92550": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE012"
+      ]
+    },
+    "92551": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "92552": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "92553": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "92555": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "92557": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "92567": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE011"
+      ]
+    },
+    "92570": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE012"
+      ]
+    },
+    "92582": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "92587": {
+      "code_type": "CPT",
+      "ssp_id": "QE01Z",
+      "sub_variant_ids": [
+        "QE013"
+      ]
+    },
+    "93005": {
+      "code_type": "CPT",
+      "ssp_id": "CE02Z",
+      "sub_variant_ids": [
+        "CE021"
+      ]
+    },
+    "93010": {
+      "code_type": "CPT",
+      "ssp_id": "CE02Z",
+      "sub_variant_ids": [
+        "CE021"
+      ]
+    },
+    "93015": {
+      "code_type": "CPT",
+      "ssp_id": "CE02Z",
+      "sub_variant_ids": [
+        "CE022"
+      ]
+    },
+    "93016": {
+      "code_type": "CPT",
+      "ssp_id": "CE02Z",
+      "sub_variant_ids": [
+        "CE022"
+      ]
+    },
+    "93017": {
+      "code_type": "CPT",
+      "ssp_id": "CE02Z",
+      "sub_variant_ids": [
+        "CE022"
+      ]
+    },
+    "93041": {
+      "code_type": "CPT",
+      "ssp_id": "CE02Z",
+      "sub_variant_ids": []
+    },
+    "93303": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0061"
+      ]
+    },
+    "93304": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0061"
+      ]
+    },
+    "93306": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0062"
+      ]
+    },
+    "93307": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0062"
+      ]
+    },
+    "93308": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0061"
+      ]
+    },
+    "93312": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0063"
+      ]
+    },
+    "93315": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0063"
+      ]
+    },
+    "93350": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0061"
+      ]
+    },
+    "93351": {
+      "code_type": "CPT",
+      "ssp_id": "R006Z",
+      "sub_variant_ids": [
+        "R0061"
+      ]
+    },
+    "93451": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93453": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93454": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93456": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93458": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93459": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93460": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93461": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93505": {
+      "code_type": "CPT",
+      "ssp_id": "CP010",
+      "sub_variant_ids": []
+    },
+    "93597": {
+      "code_type": "CPT",
+      "ssp_id": "CP020",
+      "sub_variant_ids": []
+    },
+    "93619": {
+      "code_type": "CPT",
+      "ssp_id": "CE01Z",
+      "sub_variant_ids": [
+        "CE011"
+      ]
+    },
+    "93620": {
+      "code_type": "CPT",
+      "ssp_id": "CE01Z",
+      "sub_variant_ids": [
+        "CE011"
+      ]
+    },
+    "93650": {
+      "code_type": "CPT",
+      "ssp_id": "CP120",
+      "sub_variant_ids": []
+    },
+    "93653": {
+      "code_type": "CPT",
+      "ssp_id": "CE01Z",
+      "sub_variant_ids": [
+        "CE012"
+      ]
+    },
+    "93654": {
+      "code_type": "CPT",
+      "ssp_id": "CE01Z",
+      "sub_variant_ids": [
+        "CE012"
+      ]
+    },
+    "93656": {
+      "code_type": "CPT",
+      "ssp_id": "CE01Z",
+      "sub_variant_ids": [
+        "CE013"
+      ]
+    },
+    "93797": {
+      "code_type": "CPT",
+      "ssp_id": "WT010",
+      "sub_variant_ids": []
+    },
+    "93798": {
+      "code_type": "CPT",
+      "ssp_id": "WT010",
+      "sub_variant_ids": []
+    },
+    "94010": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE011"
+      ]
+    },
+    "94060": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE011"
+      ]
+    },
+    "94070": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE014"
+      ]
+    },
+    "94150": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE011"
+      ]
+    },
+    "94200": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE011"
+      ]
+    },
+    "94375": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE011"
+      ]
+    },
+    "94617": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE014"
+      ]
+    },
+    "94618": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE013"
+      ]
+    },
+    "94621": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE015"
+      ]
+    },
+    "94726": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE012"
+      ]
+    },
+    "94727": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE012"
+      ]
+    },
+    "94728": {
+      "code_type": "CPT",
+      "ssp_id": "PE01Z",
+      "sub_variant_ids": [
+        "PE012"
+      ]
+    },
+    "95800": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE012"
+      ]
+    },
+    "95801": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE011"
+      ]
+    },
+    "95806": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE012"
+      ]
+    },
+    "95807": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE013"
+      ]
+    },
+    "95808": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE014"
+      ]
+    },
+    "95810": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE014"
+      ]
+    },
+    "95811": {
+      "code_type": "CPT",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE014"
+      ]
+    },
+    "99202": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    },
+    "99203": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    },
+    "99204": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE022"
+      ]
+    },
+    "99205": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE023"
+      ]
+    },
+    "99211": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    },
+    "99212": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    },
+    "99213": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    },
+    "99214": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE022"
+      ]
+    },
+    "99215": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE023"
+      ]
+    },
+    "99243": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    },
+    "99244": {
+      "code_type": "CPT",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE022"
+      ]
+    },
+    "99281": {
+      "code_type": "CPT",
+      "ssp_id": "EE01Z",
+      "sub_variant_ids": [
+        "EE011"
+      ]
+    },
+    "99282": {
+      "code_type": "CPT",
+      "ssp_id": "EE01Z",
+      "sub_variant_ids": [
+        "EE011"
+      ]
+    },
+    "99283": {
+      "code_type": "CPT",
+      "ssp_id": "EE01Z",
+      "sub_variant_ids": [
+        "EE012"
+      ]
+    },
+    "99284": {
+      "code_type": "CPT",
+      "ssp_id": "EE01Z",
+      "sub_variant_ids": [
+        "EE013"
+      ]
+    },
+    "99285": {
+      "code_type": "CPT",
+      "ssp_id": "EE01Z",
+      "sub_variant_ids": [
+        "EE014"
+      ]
+    },
+    "99291": {
+      "code_type": "CPT",
+      "ssp_id": "EM010",
+      "sub_variant_ids": []
+    },
+    "C8902": {
+      "code_type": "HCPCS",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": []
+    },
+    "C8906": {
+      "code_type": "HCPCS",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": []
+    },
+    "C8908": {
+      "code_type": "HCPCS",
+      "ssp_id": "R013Z",
+      "sub_variant_ids": [
+        "R0133"
+      ]
+    },
+    "C8909": {
+      "code_type": "HCPCS",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": []
+    },
+    "C8910": {
+      "code_type": "HCPCS",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": []
+    },
+    "C8911": {
+      "code_type": "HCPCS",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": []
+    },
+    "C8920": {
+      "code_type": "HCPCS",
+      "ssp_id": "R010Z",
+      "sub_variant_ids": []
+    },
+    "C9761": {
+      "code_type": "HCPCS",
+      "ssp_id": "UP08Z",
+      "sub_variant_ids": []
+    },
+    "G0105": {
+      "code_type": "HCPCS",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP031"
+      ]
+    },
+    "G0121": {
+      "code_type": "HCPCS",
+      "ssp_id": "GP03Z",
+      "sub_variant_ids": [
+        "GP031"
+      ]
+    },
+    "G0399": {
+      "code_type": "HCPCS",
+      "ssp_id": "NE01Z",
+      "sub_variant_ids": [
+        "NE012"
+      ]
+    },
+    "G0416": {
+      "code_type": "HCPCS",
+      "ssp_id": "L003Z",
+      "sub_variant_ids": [
+        "L0033"
+      ]
+    },
+    "G0422": {
+      "code_type": "HCPCS",
+      "ssp_id": "WT010",
+      "sub_variant_ids": []
+    },
+    "G0423": {
+      "code_type": "HCPCS",
+      "ssp_id": "WT010",
+      "sub_variant_ids": []
+    },
+    "G0463": {
+      "code_type": "HCPCS",
+      "ssp_id": "AE02Z",
+      "sub_variant_ids": [
+        "AE021"
+      ]
+    }
+  }
+}

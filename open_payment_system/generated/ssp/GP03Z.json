@@ -1,0 +1,421 @@
+{
+  "id": "GP03Z",
+  "version": "2.0",
+  "title": "Colonoscopy",
+  "patient_description": "A colonoscopy is a procedure in which a gastroenterologist uses a long, thin, flexible camera to look inside your large intestine (colon) and rectum. It is used to screen for colon cancer and to look for causes of bleeding, pain, or changes in bowel habits. You receive sedation, so you are generally relaxed or asleep, and the exam typically takes 30 to 60 minutes. Your doctor can take tissue samples or remove polyps during the same procedure. Most patients undergo a simple diagnostic colonoscopy, but other types such as a colonoscopy with biopsy or endoscopic ultrasound, a simple therapeutic colonoscopy, or one with removal of larger or flat growths (mucosal resection) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an outpatient colonoscopy, a camera exam of the large intestine, most often with polyp removal or biopsy. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. Variants are based on whether the exam is diagnostic or treats a problem, and the most advanced procedure performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gastroenterology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5312",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 7749.42,
+    "facility_carveouts": null,
+    "professional": 579.45,
+    "anesthesia": 55.71,
+    "lab_pathology": 80.0,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "44388",
+      "code_type": "CPT"
+    },
+    {
+      "code": "44389",
+      "code_type": "CPT"
+    },
+    {
+      "code": "44394",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45378",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45379",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45380",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45381",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45382",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45384",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45385",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45386",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45388",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45390",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45391",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45392",
+      "code_type": "CPT"
+    },
+    {
+      "code": "45398",
+      "code_type": "CPT"
+    },
+    {
+      "code": "G0105",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "G0121",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "GP031",
+      "name": "Diagnostic, simple",
+      "anchor_codes": [
+        {
+          "code": "44388",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45378",
+          "code_type": "CPT"
+        },
+        {
+          "code": "G0105",
+          "code_type": "HCPCS"
+        },
+        {
+          "code": "G0121",
+          "code_type": "HCPCS"
+        }
+      ]
+    },
+    {
+      "id": "GP032",
+      "name": "Diagnostic, with endoscopic ultrasound and/or biopsy",
+      "anchor_codes": [
+        {
+          "code": "44389",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45380",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45391",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45392",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP033",
+      "name": "Therapeutic, simple",
+      "anchor_codes": [
+        {
+          "code": "44394",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45379",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45381",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45382",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45384",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45385",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45386",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45388",
+          "code_type": "CPT"
+        },
+        {
+          "code": "45398",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP034",
+      "name": "Therapeutic, with mucosal resection",
+      "anchor_codes": [
+        {
+          "code": "45390",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "44388",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Diagnostic stoma colonoscopy with brushing/washing specimen collection"
+    },
+    {
+      "code": "44389",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colonostomy endoscopy with biopsy(s); Diagnosis/surveillance"
+    },
+    {
+      "code": "44394",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colonoscopy via stoma; Tumor, polyp, lesion resection via snare"
+    },
+    {
+      "code": "45378",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopy to diagnose colon, with specimen collection"
+    },
+    {
+      "code": "45379",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible colonoscopy with foreign body removal"
+    },
+    {
+      "code": "45380",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endoscopic colon biopsy with flexible scope for diagnosis"
+    },
+    {
+      "code": "45381",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible colonoscopy with submucosal injections of any substance"
+    },
+    {
+      "code": "45382",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible colonoscopy with control of bleeding of any technique"
+    },
+    {
+      "code": "45384",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic colonoscopy with hot biopsy forceps excision of lesion"
+    },
+    {
+      "code": "45385",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colonoscopy with snare resection of tumor/polyps/lesions"
+    },
+    {
+      "code": "45386",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic balloon dilation colonoscopy"
+    },
+    {
+      "code": "45388",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible colonoscopy with ablation of lesions (including dilation/guidewire)"
+    },
+    {
+      "code": "45390",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic colonoscopy with mucosal resection"
+    },
+    {
+      "code": "45391",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endoscopic ultrasound colonoscopy to examine rectum, colon, cecum, and adjacent structures"
+    },
+    {
+      "code": "45392",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic colonoscopy with endoscopic ultrasound and intramural or transmural biopsy"
+    },
+    {
+      "code": "45398",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colonoscopy, flexible; With band ligation(s) (e.g., hemorrhoids)"
+    },
+    {
+      "code": "G0105",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colorectal cancer screening colonoscopy; Individual at high risk"
+    },
+    {
+      "code": "G0121",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colorectal cancer screening colonoscopy; Individual not at high risk"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8456286667302877,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7587547090928095,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9448746438358032,
+      "description": "General"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8087801575075095,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "C1726",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7587547090928095,
+      "description": "Catheter, balloon dilatation, non-vascular"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "00811",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.60708,
+      "description": "Anesthesia for lower intestinal endoscopic procedures, endoscope introduced distal to duodenum; Not otherwise specified"
+    },
+    {
+      "code": "00812",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.753848,
+      "description": "Anesthesia for lower intestinal endoscopic procedures, endoscope introduced distal to duodenum; Screening colonoscopy"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

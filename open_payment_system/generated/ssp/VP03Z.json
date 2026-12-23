@@ -1,0 +1,303 @@
+{
+  "id": "VP03Z",
+  "version": "2.0",
+  "title": "Glaucoma surgery",
+  "patient_description": "A glaucoma surgery is a procedure to lower the pressure inside your eye when eye drops, pills, or laser treatment haven't controlled it well enough. High eye pressure can damage the optic nerve, which carries vision signals to your brain. Your ophthalmologist performs the surgery in a surgery center or hospital, usually with numbing medicine and light sedation, and it typically takes about 30 to 90 minutes. Your surgeon creates a new drainage path for fluid, widens the eye's natural drainage canal, or places a small drainage tube, and you usually go home the same day. Most patients undergo glaucoma filtration surgery (trabeculectomy), but other types such as canaloplasty, a drainage tube implant, or a tube revision may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers outpatient surgery to lower eye pressure in glaucoma, such as creating a new drainage path or placing a drainage tube. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on approach (filtration surgery, canal or tube surgery, or tube revision).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ophthalmology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5492",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 13688.14,
+    "facility_carveouts": 4242.31,
+    "professional": 1301.99,
+    "anesthesia": 127.78,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "66170",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66172",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66174",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66175",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66179",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66180",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66184",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66185",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "VP031",
+      "name": "Glaucoma filtration surgery (trabeculectomy)",
+      "anchor_codes": [
+        {
+          "code": "66170",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66172",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "VP032",
+      "name": "Canaloplasty or drainage tube implant",
+      "anchor_codes": [
+        {
+          "code": "66174",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66175",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66179",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66180",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "VP033",
+      "name": "Tube revisions",
+      "anchor_codes": [
+        {
+          "code": "66184",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66185",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "66170",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fistulization of sclera for glaucoma; Trabeculectomy ab externo in absence of previous surgery"
+    },
+    {
+      "code": "66172",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fistulization of sclera for glaucoma; Trabeculectomy ab externo with scarring from previous ocular surgery or trauma (includes injection of antifibrotic agents)"
+    },
+    {
+      "code": "66174",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transluminal dilation of aqueous outflow canal (e.g., canaloplasty); Without retention of device or stent"
+    },
+    {
+      "code": "66175",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transluminal dilation of aqueous outflow canal (e.g., canaloplasty); With retention of device or stent"
+    },
+    {
+      "code": "66179",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Aqueous shunt to extraocular equatorial plate reservoir, external approach; Without graft"
+    },
+    {
+      "code": "66180",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Aqueous shunt to extraocular equatorial plate reservoir, external approach; With graft"
+    },
+    {
+      "code": "66184",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision of aqueous shunt to extraocular equatorial plate reservoir; Without graft"
+    },
+    {
+      "code": "66185",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision of aqueous shunt to extraocular equatorial plate reservoir; With graft"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9878659476117103,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9652349768875192,
+      "description": "General"
+    },
+    {
+      "code": "0637",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Self-administered Drugs"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.912268875192604,
+      "description": "General"
+    },
+    {
+      "code": "C1783",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Ocular implant, aqueous drainage assist device"
+    },
+    {
+      "code": "C1889",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Implantable/insertable device, not otherwise classified"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1580",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Injection, garamycin, gentamicin, up to 80 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J3490",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9088983050847458,
+      "description": "Unclassified drugs"
+    },
+    {
+      "code": "00140",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on eye; Not otherwise specified"
+    },
+    {
+      "code": "00142",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.711111,
+      "description": "Anesthesia for procedures on eye; Lens surgery"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

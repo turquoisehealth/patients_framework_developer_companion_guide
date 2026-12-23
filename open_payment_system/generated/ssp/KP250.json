@@ -1,0 +1,212 @@
+{
+  "id": "KP250",
+  "version": "2.0",
+  "title": "Lumbar spine fusion",
+  "patient_description": "A lumbar spine fusion is surgery that joins two or more vertebrae (the bones of your spine) in your lower back so they heal into one solid piece. Your doctor may recommend it for instability, slipped vertebrae, or worn discs causing back or leg pain that hasn't improved with other treatment. Your spine surgeon performs the procedure in an operating room under general anesthesia, often removing a damaged disc and placing bone graft with screws, rods, or a spacer to hold the bones steady. Your care team manages your pain and helps you start walking soon after surgery, and the fused area can provide lasting stability.",
+  "physician_description": "This package covers surgery to fuse two vertebrae in the lower back at one level, done from the front, the back, or both. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.0,
+  "apc": "5117",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 19623.89,
+    "facility_carveouts": 12637.88,
+    "professional": 4025.91,
+    "anesthesia": 253.18,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "22558",
+      "code_type": "CPT"
+    },
+    {
+      "code": "22612",
+      "code_type": "CPT"
+    },
+    {
+      "code": "22630",
+      "code_type": "CPT"
+    },
+    {
+      "code": "22633",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "22558",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthrodesis, anterior interbody technique, including minimal discectomy to prepare interspace (other than for decompression); Lumbar"
+    },
+    {
+      "code": "22612",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthrodesis, posterior or posterolateral technique, single interspace; Lumbar (with lateral transverse technique, when performed)"
+    },
+    {
+      "code": "22630",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthrodesis, posterior interbody technique, including laminectomy and/or discectomy to prepare interspace (other than for decompression), single interspace; Lumbar"
+    },
+    {
+      "code": "22633",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthrodesis, combined posterior or posterolateral technique with posterior interbody technique including laminectomy and/or discectomy sufficient to prepare interspace (other than for decompression), single interspace and segment; Lumbar"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "20930",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Allograft, morselized, or placement of osteopromotive material, for spine surgery only (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "20936",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Autograft for spine surgery only (includes harvesting the graft); Local (e.g., ribs, spinous process, or laminar fragments) obtained from same incision (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "22840",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Posterior non-segmental instrumentation (e.g., harrington rod technique, pedicle fixation across 1 interspace, atlantoaxial transarticular screw fixation, sublaminar wiring at c1, facet screw fixation) (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "22853",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Insertion of interbody biomechanical device(s) (e.g., synthetic cage, mesh) with integral anterior instrumentation for device anchoring (e.g., screws, flanges), when performed, to intervertebral disc space in conjunction with interbody arthrodesis, each interspace (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9653821032005225,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9653821032005225,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9653821032005225,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9653821032005225,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9653821032005225,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9653821032005225,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00670",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.785718,
+      "description": "Anesthesia for extensive spine and spinal cord procedures (e.g., spinal instrumentation or vascular procedures)"
+    },
+    {
+      "code": "63052",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.732189,
+      "description": "Laminectomy, facetectomy, or foraminotomy (unilateral or bilateral with decompression of spinal cord, cauda equina and/or nerve root[s] [e.g., spinal or lateral recess stenosis]), during posterior interbody arthrodesis, lumbar; Single vertebral segment (list separately in addition to code for primary procedure)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

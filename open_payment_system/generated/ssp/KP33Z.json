@@ -1,0 +1,461 @@
+{
+  "id": "KP33Z",
+  "version": "2.0",
+  "title": "Surgical shoulder repair",
+  "patient_description": "A surgical shoulder repair is surgery to treat problems inside your shoulder joint, such as a torn rotator cuff (the tendons that help lift and turn your arm), a torn labrum (the rim of cartilage around the socket), an unstable shoulder, or bone spurs that pinch tendons. Your doctor may recommend it when pain, weakness, or instability hasn't improved with physical therapy or injections. An orthopedic surgeon performs it under general anesthesia, often with a nerve block to numb the arm, and you typically go home the same day in a sling. Physical therapy helps you regain motion and strength. Most patients undergo an arthroscopic repair, but other types such as arthroscopic debridement and release or an open repair may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers outpatient shoulder surgery, most often a scope procedure to repair a torn rotator cuff, biceps tendon, or shoulder cartilage. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on approach (arthroscopic or open) and whether tissue is cleaned out, released, or repaired.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5114",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 15737.04,
+    "facility_carveouts": 4846.49,
+    "professional": 1842.72,
+    "anesthesia": 174.68,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "23410",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23412",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23420",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23430",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23455",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23460",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23462",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29805",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29806",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29807",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29819",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29820",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29821",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29822",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29823",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29824",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29825",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29827",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29828",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP331",
+      "name": "Arthroscopic debridement and release",
+      "anchor_codes": [
+        {
+          "code": "29822",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29823",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29824",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29825",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP332",
+      "name": "Arthroscopic repair",
+      "anchor_codes": [
+        {
+          "code": "29805",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29806",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29807",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29819",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29820",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29821",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29827",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29828",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "23410",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of ruptured musculotendinous cuff (e.g., rotator cuff) open; Acute"
+    },
+    {
+      "code": "23412",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of ruptured musculotendinous cuff (e.g., rotator cuff) open; Chronic"
+    },
+    {
+      "code": "23420",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Reconstruction of complete shoulder (rotator) cuff avulsion, chronic (includes acromioplasty)"
+    },
+    {
+      "code": "23430",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Tenodesis of long tendon of biceps"
+    },
+    {
+      "code": "23455",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Capsulorrhaphy, anterior; With labral repair (e.g., bankart procedure)"
+    },
+    {
+      "code": "23460",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Capsulorrhaphy, anterior, any type; With bone block"
+    },
+    {
+      "code": "23462",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Capsulorrhaphy, anterior, any type; With coracoid process transfer"
+    },
+    {
+      "code": "29805",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, shoulder, diagnostic, with or without synovial biopsy (separate procedure)"
+    },
+    {
+      "code": "29806",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder surgery to repair capsule tissue"
+    },
+    {
+      "code": "29807",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder surgery to repair capsule tissue"
+    },
+    {
+      "code": "29819",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, shoulder, surgical; With removal of loose body or foreign body"
+    },
+    {
+      "code": "29820",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, shoulder, surgical; Synovectomy, partial"
+    },
+    {
+      "code": "29821",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, shoulder, surgical; Synovectomy, complete"
+    },
+    {
+      "code": "29822",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder surgery debridement of 1-2 structures"
+    },
+    {
+      "code": "29823",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder surgery involving debridement of 3+ structures"
+    },
+    {
+      "code": "29824",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic surgical distal claviculectomy with mumford procedure"
+    },
+    {
+      "code": "29825",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, shoulder, surgical; With lysis and resection of adhesions, with or without manipulation"
+    },
+    {
+      "code": "29827",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder surgery with rotator cuff repair"
+    },
+    {
+      "code": "29828",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder surgery with biceps tenodesis fixation"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "29826",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Arthroscopic shoulder decompression with partial acromioplasty, ligament release"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0171",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, adrenalin, epinephrine, 0.1 MG"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8849601864862804,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "01610",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.50437,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of shoulder and axilla"
+    },
+    {
+      "code": "01622",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for diagnostic arthroscopic procedures of shoulder joint"
+    },
+    {
+      "code": "01630",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.878204,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on humeral head and neck, sternoclavicular joint, acromioclavicular joint, and shoulder joint; Not otherwise specified"
+    },
+    {
+      "code": "64415",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.62005,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Brachial plexus, including imaging guidance, when performed"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

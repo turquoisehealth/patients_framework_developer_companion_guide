@@ -1,0 +1,56 @@
+{
+  "id": "KP180",
+  "version": "2.0",
+  "title": "Non-surgical pelvic fracture treatment",
+  "patient_description": "A non-surgical pelvic fracture treatment is care for a broken pelvic bone that heals without an operation. It is used for stable breaks, often caused by falls in older adults or by stress on the bone. Your orthopedic doctor examines you, reviews X-rays or a CT (computed tomography) scan, and creates a plan for pain control and protected movement. Physical therapists help you walk safely, often with a walker or crutches. Healing typically takes several weeks to a few months, and your care team checks progress at follow-up visits.",
+  "physician_description": "This package covers nonsurgical treatment of a pelvic or tailbone fracture, including realignment under anesthesia when needed. Contents include all services provided during the procedure: the professional and facility components.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1285.27,
+    "facility_carveouts": null,
+    "professional": 199.11,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "27197",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "27197",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed treatment of pelvic ring fx/dislocation, ilium diastasis, sacroiliac joint"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Outpatient clinic visit to evaluate and treat patient"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

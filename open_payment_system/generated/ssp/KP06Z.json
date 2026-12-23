@@ -1,0 +1,271 @@
+{
+  "id": "KP06Z",
+  "version": "2.0",
+  "title": "Knee replacement",
+  "patient_description": "A knee replacement is surgery to replace the damaged surfaces of your knee joint with metal and plastic parts (an implant). It is used when arthritis or injury causes knee pain and stiffness that limit your daily activities and haven't improved with other treatments. An orthopedic surgeon performs it in a hospital or surgery center under general or spinal anesthesia, and surgery typically takes one to two hours. Your care team manages pain and closely monitors you, and physical therapy usually begins the same day or the next day. Most patients undergo a total knee replacement, but other types such as a partial knee replacement or a revision of an existing knee replacement may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers knee replacement surgery, most often a total knee replacement, including partial replacements and revisions of a prior implant. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. The cost of the implant is carved out by default. Variants are based on procedure type (partial, total, or revision).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.47,
+  "apc": "5115",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 28603.09,
+    "facility_carveouts": 7196.22,
+    "professional": 2332.01,
+    "anesthesia": 188.46,
+    "lab_pathology": null,
+    "radiology": 63.82
+  },
+  "anchor_codes": [
+    {
+      "code": "27438",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27446",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27447",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27486",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27487",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP061",
+      "name": "Partial replacement",
+      "anchor_codes": [
+        {
+          "code": "27438",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27446",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP062",
+      "name": "Total replacement",
+      "anchor_codes": [
+        {
+          "code": "27447",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP063",
+      "name": "Revision",
+      "anchor_codes": [
+        {
+          "code": "27486",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27487",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27438",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroplasty, knee (patella only); Patella revision; Patellofemoral arthroplasty"
+    },
+    {
+      "code": "27446",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Medial or lateral knee condyle and plateau arthroplasty"
+    },
+    {
+      "code": "27447",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Replace medial and lateral knee joint surfaces plus potential patella resurfacing"
+    },
+    {
+      "code": "27486",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision of total knee arthroplasty, with or without allograft; 1 component"
+    },
+    {
+      "code": "27487",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision of total knee arthroplasty, with or without allograft; Femoral and entire tibial component"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.961623086365426,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "73560",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7111656669059916,
+      "description": "X-ray imaging of knee, one or two views"
+    },
+    {
+      "code": "97161",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8165226856891401,
+      "description": "Physical therapy evaluation: low complexity, requiring these components: a history with no personal factors and/or comorbidities that impact the plan of care; An examination of body system(s) using standardized tests and measures addressing 1-2 elements from any of the following: body structures and functions, activity limitations, and/or participation restrictions; A clinical presentation with stable and/or uncomplicated characteristics; And clinical decision making of low complexity using standardized patient assessment instrument and/or measurable assessment of functional outcome. typically, 20 minutes are spent face-to-face with the patient and/or family"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "C1776",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Joint device (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9501470690413878,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9501470690413878,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9501470690413878,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9501470690413878,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9501470690413878,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9501470690413878,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01392",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.820513,
+      "description": "Anesthesia for all open procedures on upper ends of tibia, fibula, and/or patella"
+    },
+    {
+      "code": "01400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.688608,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on knee joint; Not otherwise specified"
+    },
+    {
+      "code": "01402",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.797313,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on knee joint; Total knee arthroplasty"
+    },
+    {
+      "code": "64447",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.653846,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Femoral nerve, including imaging guidance, when performed"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "KP17Z",
+  "version": "2.0",
+  "title": "Non-surgical nasal fracture treatment",
+  "patient_description": "A non-surgical nasal fracture treatment is care for a broken nose that doesn't involve open surgery. It is used when a break affects how your nose looks or how well you breathe through it. Your doctor, often an ear, nose, and throat (ENT) specialist, examines your nose once swelling goes down and, if needed, gently moves the bones back into place with instruments after numbing medicine or sedation. A splint or packing may be used to hold the bones steady while they heal. Most patients undergo treatment without stabilization, but other types such as treatment with stabilization may be performed, which could affect your total cost.",
+  "physician_description": "This package covers nonsurgical realignment of a broken nose or nasal septum, done without an incision. Contents include all services provided during the procedure: the professional and facility components and anesthesia. Variants are based on whether the realigned bone is stabilized (held in place).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.4,
+  "apc": "5164",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 7557.36,
+    "facility_carveouts": null,
+    "professional": 310.32,
+    "anesthesia": 75.2,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "21315",
+      "code_type": "CPT"
+    },
+    {
+      "code": "21320",
+      "code_type": "CPT"
+    },
+    {
+      "code": "21337",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP171",
+      "name": "without stabilization",
+      "anchor_codes": [
+        {
+          "code": "21315",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP172",
+      "name": "with stabilization",
+      "anchor_codes": [
+        {
+          "code": "21320",
+          "code_type": "CPT"
+        },
+        {
+          "code": "21337",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "21315",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of nasal bone fracture, no fixation"
+    },
+    {
+      "code": "21320",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of nasal bone fracture with fixation"
+    },
+    {
+      "code": "21337",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of nasal septum fracture with/without stabilization"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9413593958240782,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9413593958240782,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9413593958240782,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9413593958240782,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9413593958240782,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00160",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on nose and accessory sinuses; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

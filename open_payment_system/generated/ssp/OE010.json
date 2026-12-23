@@ -1,0 +1,72 @@
+{
+  "id": "OE010",
+  "version": "2.0",
+  "title": "Fetal biophysical profile / non-stress test",
+  "patient_description": "A fetal biophysical profile and non-stress test are pregnancy checks that look at how your baby is doing in the womb. The non-stress test records your baby's heart rate with sensors on your belly, and the biophysical profile adds an ultrasound to look at breathing movements, body movement, muscle tone, and the amount of fluid around the baby. Your obstetrician may order them later in pregnancy, especially if you are past your due date or have a condition such as diabetes or high blood pressure. A nurse or sonographer performs the tests in a clinic or hospital, and they typically take about 30 to 60 minutes. Both tests are painless and help your care team plan the safest timing for delivery.",
+  "physician_description": "This package covers monitoring the baby's health before delivery with a non-stress test of the heart rate or an ultrasound-based biophysical profile. Contents include the full service, both technical and professional components.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Obstetrics / Newborns",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5411",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1757.69,
+    "facility_carveouts": null,
+    "professional": 75.23,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 146.56
+  },
+  "anchor_codes": [
+    {
+      "code": "59025",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76818",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76819",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "59025",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fetal non-stress test"
+    },
+    {
+      "code": "76818",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fetal biophysical profile; With nonstress testing"
+    },
+    {
+      "code": "76819",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fetal biophysical profile; Without nonstress testing"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

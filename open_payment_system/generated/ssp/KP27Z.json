@@ -1,0 +1,477 @@
+{
+  "id": "KP27Z",
+  "version": "2.0",
+  "title": "Surgical ankle repair",
+  "patient_description": "A surgical ankle repair is an operation to fix damaged ligaments, tendons, or bones in your ankle. Your doctor may recommend it for a broken ankle, a torn Achilles tendon or ligament, repeated ankle sprains, or joint damage that hasn't healed with other care. Your orthopedic or foot and ankle surgeon performs it in an operating room under anesthesia, often with a nerve block, through small incisions with a camera or through an open incision, using stitches, anchors, plates, or screws as needed. Many people go home the same day. Most patients undergo open fracture fixation with plates or screws (ORIF), but other types such as arthroscopic surgery, open ligament or tendon repair, or open treatment of a break at the bottom of the shinbone (pilon fracture) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgery to repair the ankle, such as fixing a broken ankle or repairing a torn Achilles tendon or ankle ligament. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on approach (arthroscopic or open) and the structure repaired.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.42,
+  "apc": "5114",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 17530.44,
+    "facility_carveouts": 5581.15,
+    "professional": 1312.2,
+    "anesthesia": 195.24,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "27650",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27652",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27654",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27695",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27696",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27698",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27766",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27792",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27814",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27822",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27823",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27827",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27828",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27829",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29895",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29897",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29898",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP271",
+      "name": "Arthroscopic",
+      "anchor_codes": [
+        {
+          "code": "29895",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29897",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29898",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP272",
+      "name": "Open ligament or tendon repair",
+      "anchor_codes": [
+        {
+          "code": "27650",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27652",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27654",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27695",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27696",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27698",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP273",
+      "name": "Open fracture fixation (ORIF)",
+      "anchor_codes": [
+        {
+          "code": "27766",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27792",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27814",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27822",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27823",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27829",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP274",
+      "name": "Open treatment of pilon fracture",
+      "anchor_codes": [
+        {
+          "code": "27827",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27828",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27650",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, primary, open or percutaneous, ruptured achilles tendon"
+    },
+    {
+      "code": "27652",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, primary, open or percutaneous, ruptured achilles tendon; With graft (includes obtaining graft)"
+    },
+    {
+      "code": "27654",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, secondary, achilles tendon, with or without graft"
+    },
+    {
+      "code": "27695",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, primary, disrupted ligament, ankle; Collateral"
+    },
+    {
+      "code": "27696",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, primary, disrupted ligament, ankle; Both collateral ligaments"
+    },
+    {
+      "code": "27698",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, secondary, disrupted ligament, ankle, collateral (e.g., watson-jones procedure)"
+    },
+    {
+      "code": "27766",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of medial malleolus fracture, includes internal fixation, when performed"
+    },
+    {
+      "code": "27792",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of distal fibular fracture (lateral malleolus), includes internal fixation, when performed"
+    },
+    {
+      "code": "27814",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of bimalleolar ankle fracture (e.g., lateral and medial malleoli, or lateral and posterior malleoli, or medial and posterior malleoli), includes internal fixation, when performed"
+    },
+    {
+      "code": "27822",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of trimalleolar ankle fracture, includes internal fixation, when performed, medial and/or lateral malleolus; Without fixation of posterior lip"
+    },
+    {
+      "code": "27823",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of trimalleolar ankle fracture, includes internal fixation, when performed, medial and/or lateral malleolus; With fixation of posterior lip"
+    },
+    {
+      "code": "27827",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of fracture of weight bearing articular surface/portion of distal tibia (e.g., pilon or tibial plafond), with internal fixation, when performed; Of tibia only"
+    },
+    {
+      "code": "27828",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of fracture of weight bearing articular surface/portion of distal tibia (e.g., pilon or tibial plafond), with internal fixation, when performed; Of both tibia and fibula"
+    },
+    {
+      "code": "27829",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open treatment of distal tibiofibular joint (syndesmosis) disruption, includes internal fixation, when performed"
+    },
+    {
+      "code": "29895",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, ankle (tibiotalar and fibulotalar joints), surgical; Synovectomy, partial"
+    },
+    {
+      "code": "29897",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, ankle (tibiotalar and fibulotalar joints), surgical; Debridement, limited"
+    },
+    {
+      "code": "29898",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Extensive ankle arthroscopic debridement of tibiotalar and fibulotalar joints"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9113830181683352,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01464",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.882245,
+      "description": "Anesthesia for arthroscopic procedures of ankle and/or foot"
+    },
+    {
+      "code": "01470",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.697896,
+      "description": "Anesthesia for procedures on nerves, muscles, tendons, and fascia of lower leg, ankle, and foot; Not otherwise specified"
+    },
+    {
+      "code": "01472",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.895935,
+      "description": "Anesthesia for procedures on nerves, muscles, tendons, and fascia of lower leg, ankle, and foot; Repair of ruptured achilles tendon, with or without graft"
+    },
+    {
+      "code": "01480",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.997048,
+      "description": "Anesthesia for open procedures on bones of lower leg, ankle, and foot; Not otherwise specified"
+    },
+    {
+      "code": "28118",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.521792,
+      "description": "Ostectomy, calcaneus"
+    },
+    {
+      "code": "64445",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.601844,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Sciatic nerve, including imaging guidance, when performed"
+    },
+    {
+      "code": "64447",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.507645,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Femoral nerve, including imaging guidance, when performed"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

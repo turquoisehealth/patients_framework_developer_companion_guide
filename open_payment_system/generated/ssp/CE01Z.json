@@ -1,0 +1,135 @@
+{
+  "id": "CE01Z",
+  "version": "2.0",
+  "title": "Heart rhythm (electrophysiology) study",
+  "patient_description": "A heart rhythm (electrophysiology) study is a test that maps your heart's electrical signals to find the cause of an abnormal heart rhythm. Your electrophysiologist performs it in a cardiac procedure lab, guiding thin, flexible tubes (catheters) through a vein in your groin to your heart. If a problem area is found, it can often be treated in the same procedure with catheter ablation, which uses heat or cold to block the faulty signal. You typically receive numbing medicine and sedation, so you generally feel pressure rather than pain. Most patients undergo catheter ablation for atrial fibrillation (AFib), but other types such as a diagnostic study with no ablation or catheter ablation for supraventricular tachycardia (SVT) or ventricular tachycardia (VT) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a heart rhythm (electrophysiology) study, most often with catheter ablation to treat atrial fibrillation (AFib) or other fast heart rhythms. Contents include the full service, both technical and professional components. Variants are based on whether ablation is performed and the heart rhythm treated.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 3.47,
+  "apc": "5213",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 26614.02,
+    "facility_carveouts": null,
+    "professional": 1830.03,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "93619",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93620",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93653",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93654",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93656",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "CE011",
+      "name": "Diagnostic electrophysiology study with no ablation",
+      "anchor_codes": [
+        {
+          "code": "93619",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93620",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "CE012",
+      "name": "Catheter ablation for SVT or ventricular tachycardia (VT)",
+      "anchor_codes": [
+        {
+          "code": "93653",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93654",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "CE013",
+      "name": "Catheter ablation for atrial fibrillation (AFib)",
+      "anchor_codes": [
+        {
+          "code": "93656",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "93619",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Comprehensive electrophysiologic evaluation with right atrial pacing and recording, right ventricular pacing and recording, his bundle recording, including insertion and repositioning of multiple electrode catheters, without induction or attempted induction of arrhythmia"
+    },
+    {
+      "code": "93620",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Comprehensive electrophysiologic evaluation including insertion and repositioning of multiple electrode catheters with induction or attempted induction of arrhythmia; With right atrial pacing and recording, right ventricular pacing and recording, his bundle recording"
+    },
+    {
+      "code": "93653",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Comprehensive EP study with catheter insertion, arrhythmia induction, and ablation of supraventricular tachycardia focus"
+    },
+    {
+      "code": "93654",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheter electrophysiology study with arrhythmia induction, ablation, and 3d mapping"
+    },
+    {
+      "code": "93656",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Comprehensive EP study with transseptal catheterization, induction, pacing/recording, his bundle and ablation of a-fib"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

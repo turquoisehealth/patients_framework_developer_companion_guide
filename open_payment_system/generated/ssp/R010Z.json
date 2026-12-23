@@ -1,0 +1,237 @@
+{
+  "id": "R010Z",
+  "version": "2.0",
+  "title": "MRA (magnetic resonance angiography)",
+  "patient_description": "A magnetic resonance angiography (MRA) is a type of MRI scan that uses a strong magnet and radio waves to create detailed pictures of your blood vessels. Your doctor may order it to look for narrowed or blocked arteries, aneurysms (bulging vessels), or other blood vessel problems in your brain, neck, chest, belly, or legs. An MRI technologist positions you on a table that slides into the scanner, and you lie still while images are taken, typically for 30 to 60 minutes. The scan uses no X-ray radiation. Most patients undergo an MRA with contrast, but other types such as an MRA without contrast may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a magnetic resonance angiography (MRA) scan of blood vessels, most often in the head or neck. Contents include the full service, both technical and professional components, plus any contrast agent where applicable. Variants are based on contrast use.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.05,
+  "apc": "5523",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 4219.2,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 367.92
+  },
+  "anchor_codes": [
+    {
+      "code": "70544",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70545",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70546",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70547",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70548",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70549",
+      "code_type": "CPT"
+    },
+    {
+      "code": "C8902",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "C8909",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "C8910",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "C8911",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "C8920",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0101",
+      "name": "without contrast",
+      "anchor_codes": [
+        {
+          "code": "70544",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70547",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0102",
+      "name": "with contrast",
+      "anchor_codes": [
+        {
+          "code": "70545",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70546",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70548",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70549",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "70544",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Non-contrast MRI scan of head's vessels"
+    },
+    {
+      "code": "70545",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, head; With contrast material(s)"
+    },
+    {
+      "code": "70546",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, head; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "70547",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI-based imaging of neck arteries without contrast agents"
+    },
+    {
+      "code": "70548",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, neck; With contrast material(s)"
+    },
+    {
+      "code": "70549",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, neck; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "C8902",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, abdomen; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "C8909",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, chest (excluding myocardium); With contrast"
+    },
+    {
+      "code": "C8910",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, chest (excluding myocardium); Without contrast"
+    },
+    {
+      "code": "C8911",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, chest (excluding myocardium); Without contrast, followed by with contrast"
+    },
+    {
+      "code": "C8920",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MR angiography, pelvis; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "A9585",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.3483034794979211,
+      "description": "Injection, gadobutrol, 0.1 ML"
+    },
+    {
+      "code": "71555",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance angiography, chest (excluding myocardium), with or without contrast material(s)"
+    },
+    {
+      "code": "72198",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance angiography, pelvis, with or without contrast material(s)"
+    },
+    {
+      "code": "74185",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance angiography, abdomen, with or without contrast material(s)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

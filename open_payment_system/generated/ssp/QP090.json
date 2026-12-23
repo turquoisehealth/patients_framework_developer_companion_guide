@@ -1,0 +1,60 @@
+{
+  "id": "QP090",
+  "version": "2.0",
+  "title": "Cerumen (earwax) removal",
+  "patient_description": "A cerumen (earwax) removal is an office procedure to clear a buildup of earwax that is blocking your ear canal or affecting your hearing. Earwax normally protects the ear, but sometimes it hardens or builds up enough to cause muffled hearing, fullness, ringing, or discomfort. A doctor, nurse practitioner, or ear, nose, and throat (ENT) specialist looks in your ear and removes the wax using small instruments, gentle suction, or warm-water rinsing. You may generally feel pressure or a cool sensation, and the visit typically takes a few minutes. Your hearing may improve once the canal is clear.",
+  "physician_description": "This package covers removal of impacted earwax using irrigation or instruments. Contents include the full service, both technical and professional components.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Ear, Nose & Throat",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5733",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 243.68,
+    "facility_carveouts": null,
+    "professional": 55.4,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "69209",
+      "code_type": "CPT"
+    },
+    {
+      "code": "69210",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "69209",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal impacted cerumen using irrigation/lavage, unilateral"
+    },
+    {
+      "code": "69210",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal impacted cerumen requiring instrumentation, unilateral"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

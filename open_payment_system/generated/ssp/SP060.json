@@ -1,0 +1,172 @@
+{
+  "id": "SP060",
+  "version": "2.0",
+  "title": "Ovary or fallopian tube surgery (cystectomy)",
+  "patient_description": "An ovary or fallopian tube surgery is a procedure to remove a cyst from your ovary (cystectomy) or treat another problem with the ovary or fallopian tube, while saving as much healthy tissue as possible. Your gynecologist may recommend it if a cyst is large, painful, not going away, or looks unusual on imaging. The surgery is usually done laparoscopically, through a few small cuts using a camera, in an operating room under general anesthesia, and typically takes one to two hours. Many people go home the same day. The removed tissue is sent to a lab so your care team can confirm the diagnosis and plan follow-up.",
+  "physician_description": "This package covers outpatient laparoscopic surgery to remove an ovary or fallopian tube, or to remove cysts or lesions in the pelvis. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gynecology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.0,
+  "apc": "5361",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 25033.8,
+    "facility_carveouts": null,
+    "professional": 1233.27,
+    "anesthesia": 191.01,
+    "lab_pathology": 59.04,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "58661",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58662",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "58661",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Minimally invasive removal of ovarian and/or fallopian tube structures"
+    },
+    {
+      "code": "58662",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Minimally invasive laparoscopic surgery to remove tissue from ovaries, pelvic organs or abdominal wall"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "88302",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8578831727995029,
+      "description": "Level II - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8578831727995029,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9649229881486084,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00840",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.954106,
+      "description": "Anesthesia for intraperitoneal procedures in lower abdomen including laparoscopy; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

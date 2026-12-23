@@ -1,0 +1,176 @@
+{
+  "id": "QP020",
+  "version": "2.0",
+  "title": "Parotid gland excision",
+  "patient_description": "A parotid gland excision is surgery to remove part or all of your parotid gland, the largest salivary gland, located in front of and below your ear. It is most often done to remove a lump or tumor, which is usually non-cancerous, or to treat repeated infections or swelling. An ear, nose, and throat (ENT) or head and neck surgeon performs the operation in the hospital under general anesthesia, typically in about two to four hours. Your surgeon carefully protects the facial nerve, which runs through the gland and controls facial movement, often using nerve monitoring. The removed tissue is sent to the lab to confirm what it is.",
+  "physician_description": "This package covers surgery to remove part or all of the parotid salivary gland, usually for a noncancerous tumor. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ear, Nose & Throat",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5165",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 31279.74,
+    "facility_carveouts": null,
+    "professional": 1675.95,
+    "anesthesia": 326.68,
+    "lab_pathology": 314.17,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "42410",
+      "code_type": "CPT"
+    },
+    {
+      "code": "42415",
+      "code_type": "CPT"
+    },
+    {
+      "code": "42420",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "42410",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of parotid tumor or parotid gland; Lateral lobe, without nerve dissection"
+    },
+    {
+      "code": "42415",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of parotid tumor or parotid gland; Lateral lobe, with dissection and preservation of facial nerve"
+    },
+    {
+      "code": "42420",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of parotid tumor or parotid gland; Total, with dissection and preservation of facial nerve"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9931226461437694,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9051907646962501,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J0330",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, succinylcholine chloride, up to 20 MG"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9782217127886033,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00100",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on salivary glands, including biopsy"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

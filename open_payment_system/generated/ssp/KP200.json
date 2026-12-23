@@ -1,0 +1,56 @@
+{
+  "id": "KP200",
+  "version": "2.0",
+  "title": "Non-surgical spine fracture treatment",
+  "patient_description": "A non-surgical spine fracture treatment is care for a broken bone in your spine (vertebra) that heals without an operation. It is used for stable breaks that don't press on the spinal cord or nerves, such as many compression fractures caused by osteoporosis or minor falls. Your spine or orthopedic doctor examines you, reviews X-rays, CT (computed tomography), or MRI (magnetic resonance imaging) scans, and may fit you with a back brace. Your care team manages pain and helps you stay active safely with physical therapy. Healing typically takes several weeks to a few months, with follow-up imaging to check progress.",
+  "physician_description": "This package covers nonsurgical treatment of a broken vertebra in the spine with a brace or cast, without realigning the bone. Contents include all services provided during the procedure: the professional and facility components.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2062.27,
+    "facility_carveouts": null,
+    "professional": 571.74,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "22310",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "22310",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fracture treatment with casting/bracing, no manipulation"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7482014388489209,
+      "description": "Outpatient clinic visit to evaluate and treat patient"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

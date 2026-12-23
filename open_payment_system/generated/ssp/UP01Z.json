@@ -1,0 +1,135 @@
+{
+  "id": "UP01Z",
+  "version": "2.0",
+  "title": "Bladder neck or urinary sphincter surgery",
+  "patient_description": "A bladder neck or urinary sphincter surgery is a procedure to open a narrowing where your bladder empties into the urethra (the bladder neck) or at the muscle ring that controls urine flow (the sphincter). Your urologist may recommend it if you have a weak stream, trouble emptying your bladder, or scar tissue narrowing the outlet. The urologist passes a thin scope through the urethra, so there are usually no cuts on the skin, and the procedure is done under anesthesia. Most patients undergo a resection, but other types such as an incision or contracture release, or a sphincterotomy, may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an outpatient scope procedure through the urethra to relieve a blockage at the bladder neck or urinary sphincter. Contents include all services provided during the procedure: the professional and facility components and anesthesia. Variants are based on the structure treated (scar removal, bladder neck resection, or sphincter release).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5374",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 14385.36,
+    "facility_carveouts": null,
+    "professional": 349.82,
+    "anesthesia": 90.02,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "52500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52640",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "UP012",
+      "name": "Resection",
+      "anchor_codes": [
+        {
+          "code": "52500",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "52500",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transurethral resection of bladder neck"
+    },
+    {
+      "code": "52640",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transurethral resection of a postoperative bladder neck contracture"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9431635388739946,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9769436997319035,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9806970509383378,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9806970509383378,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9806970509383378,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9806970509383378,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00912",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for transurethral procedures (including urethrocystoscopy); Transurethral resection of bladder tumor(s)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

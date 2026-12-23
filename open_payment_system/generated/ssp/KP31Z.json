@@ -1,0 +1,163 @@
+{
+  "id": "KP31Z",
+  "version": "2.0",
+  "title": "Surgical hip fracture repair",
+  "patient_description": "A surgical hip fracture repair is an operation to put a broken hip bone back in place and hold it steady with metal hardware such as screws, plates, or a rRX. Most hip fractures need surgery so you can stand and walk again safely. Your orthopedic surgeon performs the procedure in an operating room under general or spinal anesthesia, and your care team works to get you moving, often the day after surgery. Physical therapy helps you regain strength and balance. Most patients undergo open reduction and internal fixation (ORIF), where the bone is realigned through an incision and held with hardware, but other types such as an arthroscopic repair through small incisions may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgery on the hip, most often a scope procedure to reshape the hip bone or repair torn hip cartilage, or open repair of a hip fracture. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on approach (open fracture repair or arthroscopic).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 1.0,
+  "apc": "5114",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 18081.84,
+    "facility_carveouts": 6923.37,
+    "professional": 1654.1,
+    "anesthesia": 275.56,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "29914",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29916",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP312",
+      "name": "Arthroscopic",
+      "anchor_codes": [
+        {
+          "code": "29914",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29916",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "29914",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic hip surgery, including femoroplasty for cam lesion"
+    },
+    {
+      "code": "29916",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic hip surgery with labral tear repair"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8886374656537902,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8886374656537902,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8886374656537902,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8886374656537902,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8886374656537902,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8886374656537902,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01202",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.858539,
+      "description": "Anesthesia for arthroscopic procedures of hip joint"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

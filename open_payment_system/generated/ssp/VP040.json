@@ -1,0 +1,48 @@
+{
+  "id": "VP040",
+  "version": "2.0",
+  "title": "YAG laser capsulotomy",
+  "patient_description": "A YAG laser capsulotomy is an in-office laser treatment that clears cloudy vision caused by a thin membrane behind your lens implant becoming hazy after cataract surgery (posterior capsule opacification). Your ophthalmologist uses a YAG (yttrium-aluminum-garnet) laser to make a small opening in the cloudy membrane, letting light pass through clearly again. You receive numbing and dilating drops, and the treatment itself typically takes about 5 to 10 minutes. No incision is needed, and you generally feel little discomfort. Many people notice clearer vision within a day or so, and your eye doctor checks your eye pressure afterward.",
+  "physician_description": "This package covers a laser treatment (YAG laser capsulotomy) to clear clouding behind the lens implant after cataract surgery. Contents include all services provided during the procedure: the professional and facility components.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ophthalmology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5481",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2417.51,
+    "facility_carveouts": null,
+    "professional": 455.18,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "66821",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "66821",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Discission of secondary membranous cataract (opacified posterior lens capsule and/or anterior hyaloid); Laser surgery (e.g., yag laser) (1 or more stages)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

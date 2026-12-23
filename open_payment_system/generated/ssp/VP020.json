@@ -1,0 +1,156 @@
+{
+  "id": "VP020",
+  "version": "2.0",
+  "title": "Retinal repair surgery",
+  "patient_description": "Retinal repair surgery is an outpatient procedure to fix a problem with your retina, the light-sensing layer at the back of your eye, such as a detachment, tear, or hole. Your retina specialist (ophthalmologist) performs it in a surgery center or hospital, usually with numbing medicine and sedation. Depending on the problem, your surgeon may remove the gel inside the eye (vitrectomy), seal tears with a laser or freezing treatment, or place a gas bubble or band to hold the retina in place. Surgery typically takes one to two hours. Prompt repair can help protect your vision, and your eye doctor follows your healing closely.",
+  "physician_description": "This package covers outpatient retina surgery, such as removal of the eye's gel, laser treatment, macular hole repair, or retinal detachment repair. Contents include all services provided during the procedure: the professional and facility components and anesthesia.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ophthalmology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5492",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 21780.85,
+    "facility_carveouts": null,
+    "professional": 1571.76,
+    "anesthesia": 92.77,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "67036",
+      "code_type": "CPT"
+    },
+    {
+      "code": "67040",
+      "code_type": "CPT"
+    },
+    {
+      "code": "67042",
+      "code_type": "CPT"
+    },
+    {
+      "code": "67108",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "67036",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vitrectomy, mechanical, pars plana approach"
+    },
+    {
+      "code": "67040",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vitrectomy, mechanical, pars plana approach; With endolaser panretinal photocoagulation"
+    },
+    {
+      "code": "67042",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vitrectomy, mechanical, pars plana approach; With removal of internal limiting membrane"
+    },
+    {
+      "code": "67108",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of retinal detachment; With vitrectomy, with or without air/gas tamponade, endolaser, cryotherapy, drainage of subretinal fluid, or scleral buckling"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.977761547373193,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9994711126781847,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9643378834433083,
+      "description": "General"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9778371027048809,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9778371027048809,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9778371027048809,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9778371027048809,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00145",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on eye; Vitreoretinal surgery"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

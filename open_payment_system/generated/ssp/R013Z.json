@@ -1,0 +1,929 @@
+{
+  "id": "R013Z",
+  "version": "2.0",
+  "title": "MRI scan",
+  "patient_description": "A magnetic resonance imaging (MRI) scan is an imaging test that uses a strong magnet and radio waves to create detailed pictures of your brain, spine, joints, organs, and soft tissues. Your doctor may order it to look for injuries, inflammation, tumors, or nerve problems, or to follow a known condition. An MRI technologist helps you lie on a table that slides into the scanner, and you lie still while images are taken, typically for 30 to 60 minutes. The scan uses no X-ray radiation. Most patients undergo an MRI without contrast, but other types such as an MRI with contrast dye or a bone marrow MRI may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a magnetic resonance imaging (MRI) scan, most often of the brain, spine, or joints. Contents include the full service, both technical and professional components, plus any contrast agent where applicable. Variants are based on contrast use or a special study (liver stiffness elastography or bone marrow).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5523",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 4464.97,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 384.69
+  },
+  "anchor_codes": [
+    {
+      "code": "70336",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70540",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70542",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70543",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70551",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70552",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70553",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70554",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70555",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71550",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71551",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71552",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72141",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72142",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72146",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72147",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72148",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72149",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72156",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72157",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72158",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72195",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72196",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72197",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73218",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73219",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73220",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73221",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73222",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73223",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73718",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73719",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73720",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73721",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73722",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73723",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74181",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74182",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74183",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74712",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75557",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75561",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75563",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76391",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77046",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77047",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77048",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77049",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77084",
+      "code_type": "CPT"
+    },
+    {
+      "code": "C8906",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "C8908",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0131",
+      "name": "MR elastography (MRE)",
+      "anchor_codes": [
+        {
+          "code": "76391",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0132",
+      "name": "without contrast",
+      "anchor_codes": [
+        {
+          "code": "70336",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70540",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70551",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70554",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70555",
+          "code_type": "CPT"
+        },
+        {
+          "code": "71550",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72141",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72146",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72148",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72195",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73218",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73221",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73718",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73721",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74181",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74712",
+          "code_type": "CPT"
+        },
+        {
+          "code": "75557",
+          "code_type": "CPT"
+        },
+        {
+          "code": "77046",
+          "code_type": "CPT"
+        },
+        {
+          "code": "77047",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0133",
+      "name": "with contrast",
+      "anchor_codes": [
+        {
+          "code": "70542",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70543",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70552",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70553",
+          "code_type": "CPT"
+        },
+        {
+          "code": "71551",
+          "code_type": "CPT"
+        },
+        {
+          "code": "71552",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72142",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72147",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72149",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72156",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72157",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72158",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72196",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72197",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73219",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73220",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73222",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73223",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73719",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73720",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73722",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73723",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74182",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74183",
+          "code_type": "CPT"
+        },
+        {
+          "code": "75561",
+          "code_type": "CPT"
+        },
+        {
+          "code": "75563",
+          "code_type": "CPT"
+        },
+        {
+          "code": "77048",
+          "code_type": "CPT"
+        },
+        {
+          "code": "77049",
+          "code_type": "CPT"
+        },
+        {
+          "code": "C8908",
+          "code_type": "HCPCS"
+        }
+      ]
+    },
+    {
+      "id": "R0134",
+      "name": "Bone marrow MRI",
+      "anchor_codes": [
+        {
+          "code": "77084",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "70336",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of temporomandibular joint(s)"
+    },
+    {
+      "code": "70540",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of orbit, face, and/or neck; Without contrast material(s)"
+    },
+    {
+      "code": "70542",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of orbit, face, and/or neck; With contrast material(s)"
+    },
+    {
+      "code": "70543",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of orbit, face, and/or neck; Without contrast followed by with contrast"
+    },
+    {
+      "code": "70551",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI proton brain including brainstem without contrast"
+    },
+    {
+      "code": "70552",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance (e.g., proton) imaging, brain (including brain stem); With contrast material(s)"
+    },
+    {
+      "code": "70553",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of brain with and without contrast material"
+    },
+    {
+      "code": "70554",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Functional MRI of brain; Not requiring physician or psychologist administration"
+    },
+    {
+      "code": "70555",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Functional MRI of brain; With physician or psychologist-administered neurofunctional testing"
+    },
+    {
+      "code": "71550",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of chest; Without contrast material(s)"
+    },
+    {
+      "code": "71551",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of chest; With contrast material(s)"
+    },
+    {
+      "code": "71552",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of chest; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "72141",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of cervical spine; Without contrast material"
+    },
+    {
+      "code": "72142",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of cervical spine; With contrast material(s)"
+    },
+    {
+      "code": "72146",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of thoracic spine; Without contrast material"
+    },
+    {
+      "code": "72147",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of thoracic spine; With contrast material(s)"
+    },
+    {
+      "code": "72148",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Proton MRI of lumbar spine without contrast material"
+    },
+    {
+      "code": "72149",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of lumbar spine; With contrast material(s)"
+    },
+    {
+      "code": "72156",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of cervical spine; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "72157",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of thoracic spine; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "72158",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI (proton) spine with and without contrast, lumbar"
+    },
+    {
+      "code": "72195",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance imaging (MRI) of pelvis without contrast material"
+    },
+    {
+      "code": "72196",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of pelvis; With contrast material(s)"
+    },
+    {
+      "code": "72197",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of pelvis; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "73218",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of upper extremity without contrast material"
+    },
+    {
+      "code": "73219",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of upper extremity (other than joint); With contrast material(s)"
+    },
+    {
+      "code": "73220",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of upper extremity (other than joint); Without contrast, followed by with contrast"
+    },
+    {
+      "code": "73221",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of upper extremity joint without contrast material"
+    },
+    {
+      "code": "73222",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of any joint of upper extremity; With contrast material(s)"
+    },
+    {
+      "code": "73223",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of any joint of upper extremity; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "73718",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI scan of lower extremity without contrast material"
+    },
+    {
+      "code": "73719",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of lower extremity (other than joint); With contrast material(s)"
+    },
+    {
+      "code": "73720",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of lower extremity without contrast then with contrast"
+    },
+    {
+      "code": "73721",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance imaging (MRI) of any joint in the lower extremity, without contrast"
+    },
+    {
+      "code": "73722",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of any joint of lower extremity; With contrast material(s)"
+    },
+    {
+      "code": "73723",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of any joint of lower extremity; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "74181",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance imaging (MRI) of abdomen without contrast"
+    },
+    {
+      "code": "74182",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of abdomen; With contrast material(s)"
+    },
+    {
+      "code": "74183",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of abdomen; Without contrast, followed by with contrast"
+    },
+    {
+      "code": "74712",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fetal MRI, including placental and maternal pelvic imaging; Single or first gestation"
+    },
+    {
+      "code": "75557",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac MRI for morphology and function; Without contrast material"
+    },
+    {
+      "code": "75561",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac MRI with pre and post contrast imaging"
+    },
+    {
+      "code": "75563",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac MRI for morphology and function; Without contrast, followed by with contrast, with stress imaging"
+    },
+    {
+      "code": "76391",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance (e.g., vibration) elastography"
+    },
+    {
+      "code": "77046",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of breast, without contrast material; Unilateral"
+    },
+    {
+      "code": "77047",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of breast; Without contrast material, bilateral"
+    },
+    {
+      "code": "77048",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Magnetic resonance imaging, breast, without and with contrast material(s), including computer-aided detection (CAD real-time lesion detection, characterization and pharmacokinetic analysis), when performed; Unilateral"
+    },
+    {
+      "code": "77049",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of bilateral breasts with contrast and CAD analysis"
+    },
+    {
+      "code": "77084",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "MRI of bone marrow blood supply"
+    },
+    {
+      "code": "C8906",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Breast MRI with dye, scanning both sides simultaneously"
+    },
+    {
+      "code": "C8908",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bilateral breast MRI without and with contrast"
+    },
+    {
+      "code": "A9585",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.34175690350719945,
+      "description": "Injection, gadobutrol, 0.1 ML"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.34175690350719945,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    },
+    {
+      "code": "23350",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.871997,
+      "description": "Injection procedure for shoulder arthrography or enhanced CT/MRI shoulder arthrography"
+    },
+    {
+      "code": "27093",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.913083,
+      "description": "Injection procedure for hip arthrography; Without anesthesia"
+    },
+    {
+      "code": "75565",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.542521,
+      "description": "Cardiac magnetic resonance imaging for velocity flow mapping (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "77002",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.824665,
+      "description": "Fluoroscopic guidance for needle placement (e.g., biopsy, aspiration, injection, localization device) (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "96020",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Neurofunctional testing selection and administration during noninvasive imaging functional brain mapping, with test administered entirely by a physician or other qualified health care professional (i.e., psychologist), with review of test results and report"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

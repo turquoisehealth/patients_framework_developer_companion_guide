@@ -1,0 +1,112 @@
+{
+  "id": "GP060",
+  "version": "2.0",
+  "title": "Image-guided liver biopsy",
+  "patient_description": "An image-guided liver biopsy is a procedure to take a small sample of liver tissue using a thin needle guided by ultrasound or CT (computed tomography) imaging. It helps your doctor diagnose liver conditions, such as fatty liver disease, hepatitis, or a liver spot, and decide on treatment. A radiologist or liver specialist performs it in an outpatient setting with numbing medicine and often light sedation. The needle part takes only a few seconds, and you are monitored for a few hours afterward. A pathologist examines the sample to guide your care plan.",
+  "physician_description": "This package covers a needle biopsy of the liver through the skin, typically guided by ultrasound or computed tomography (CT). Contents include all services provided during the procedure: the professional and facility components, pathology, labs, and imaging.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gastroenterology",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5072",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 7304.13,
+    "facility_carveouts": null,
+    "professional": 349.22,
+    "anesthesia": null,
+    "lab_pathology": 448.21,
+    "radiology": 110.54
+  },
+  "anchor_codes": [
+    {
+      "code": "47000",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "47000",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy of liver, needle; Percutaneous"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9092049352378027,
+      "description": "Sterile"
+    },
+    {
+      "code": "76942",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.799902728715507,
+      "description": "Ultrasonic guidance for needle placement (e.g., biopsy, aspiration, injection, localization device), imaging supervision and interpretation"
+    },
+    {
+      "code": "85610",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8341780576460349,
+      "description": "Prothrombin time (pt)"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88313",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Special stain including interpretation and report; Group II, all other (e.g., iron, trichrome), except stain for microorganisms, stains for enzyme constituents, or immunocytochemistry and immunohistochemistry"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "99152",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.564285,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Initial 15 minutes of intraservice time, patient age 5 years or older"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

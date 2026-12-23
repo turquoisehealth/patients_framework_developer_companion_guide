@@ -1,0 +1,307 @@
+{
+  "id": "UP08Z",
+  "version": "2.0",
+  "title": "Kidney and ureter stone treatment (lithotripsy)",
+  "patient_description": "A kidney and ureter stone treatment (lithotripsy) is a procedure to break up or remove stones in your kidney or ureter (the tube that carries urine from the kidney to the bladder) that are too large to pass or are causing pain, infection, or blockage. Your urologist chooses the approach based on the size, type, and location of the stone. The procedure is done in a hospital or surgery center under anesthesia or sedation, and many people go home the same day. Your care team may place a temporary tube (stent) to help urine drain while you heal. Most patients undergo stone removal with a scope (ureteroscopy), but other types such as shock wave lithotripsy with no incision or stone removal through a small incision in the back (percutaneous nephrolithotomy, or PCNL) may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers breaking up or removing kidney or ureter stones, most often with a scope passed through the urethra. Contents include all services provided during the procedure: the professional and facility components, anesthesia, labs, and imaging. The cost of the implant is carved out by default. Variants are based on approach (shock wave, scope, or small incision).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.48,
+  "apc": "5375",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 18836.66,
+    "facility_carveouts": 1610.23,
+    "professional": 895.95,
+    "anesthesia": 121.36,
+    "lab_pathology": 16.63,
+    "radiology": 88.7
+  },
+  "anchor_codes": [
+    {
+      "code": "50080",
+      "code_type": "CPT"
+    },
+    {
+      "code": "50081",
+      "code_type": "CPT"
+    },
+    {
+      "code": "50590",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52320",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52330",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52352",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52353",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52356",
+      "code_type": "CPT"
+    },
+    {
+      "code": "C9761",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "UP081",
+      "name": "Shock wave lithotripsy, no incision (ESWL)",
+      "anchor_codes": [
+        {
+          "code": "50590",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP082",
+      "name": "Stone removal with a scope (ureteroscopy)",
+      "anchor_codes": [
+        {
+          "code": "52320",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52330",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52352",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52353",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52356",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP083",
+      "name": "Stone removal through a small incision (PCNL)",
+      "anchor_codes": [
+        {
+          "code": "50080",
+          "code_type": "CPT"
+        },
+        {
+          "code": "50081",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "50080",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous nephrolithotomy or pyelolithotomy, lithotripsy, stone extraction, antegrade ureteroscopy, antegrade stent placement and nephrostomy tube placement, when performed, including imaging guidance; Simple (e.g., stone[s] up to 2 CM in single location of kidney or renal pelvis, nonbranching stones)"
+    },
+    {
+      "code": "50081",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous nephrolithotomy or pyelolithotomy, lithotripsy, stone extraction, antegrade ureteroscopy, antegrade stent placement and nephrostomy tube placement, when performed, including imaging guidance; Complex (e.g., stone[s] > 2 CM, branching stones, stones in multiple locations, ureter stones, complicated anatomy)"
+    },
+    {
+      "code": "50590",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lithotripsy, extracorporeal shock wave"
+    },
+    {
+      "code": "52320",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy (including ureteral catheterization); With removal of ureteral calculus"
+    },
+    {
+      "code": "52330",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy (including ureteral catheterization); With manipulation, without removal of ureteral calculus"
+    },
+    {
+      "code": "52352",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with ureteroscopy and/or pyeloscopy that includes the removal or manipulation of a calculus"
+    },
+    {
+      "code": "52353",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteroscopy and/or pyeloscopy; With lithotripsy"
+    },
+    {
+      "code": "52356",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteroscopy and/or pyeloscopy; With lithotripsy including insertion of indwelling ureteral stent"
+    },
+    {
+      "code": "C9761",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteroscopy and/or pyeloscopy, with lithotripsy, and ureteral catheterization for steerable vacuum aspiration"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "82365",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7842125783522779,
+      "description": "Calculus; Infrared spectroscopy"
+    },
+    {
+      "code": "C2617",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Stent, non-coronary, temporary, without delivery system"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00862",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for extraperitoneal procedures in lower abdomen, including urinary tract; Renal procedures, including upper one-third of ureter, or donor nephrectomy"
+    },
+    {
+      "code": "00873",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.841408,
+      "description": "Anesthesia for lithotripsy, extracorporeal shock wave; Without water bath"
+    },
+    {
+      "code": "00918",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.998994,
+      "description": "Anesthesia for transurethral procedures (including urethrocystoscopy); With fragmentation, manipulation and/or removal of ureteral calculus"
+    },
+    {
+      "code": "74420",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.52124,
+      "description": "Urography, retrograde, with or without kub"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "NM01Z",
+  "version": "2.0",
+  "title": "Spine and nerve injections for pain",
+  "patient_description": "Spine and nerve injections for pain are procedures in which numbing medicine, often combined with a steroid to reduce inflammation, is injected into or near the spine or close to a specific nerve. Your doctor may recommend one for back, neck, or nerve pain, such as sciatica, that hasn't improved with other treatment. A pain specialist or anesthesiologist cleans and numbs the skin and uses X-ray or ultrasound imaging to guide a thin needle to the right spot. You may generally feel a brief pinch and pressure, and the injection typically takes 15 to 30 minutes. Most patients undergo a spinal injection, such as an epidural or facet joint injection, but other types such as a peripheral nerve block may be performed, which could affect your total cost.",
+  "physician_description": "This package covers injections for pain in the spine or around nerves, most often a steroid injection into the lower back. Contents include the full service, both technical and professional components. Variants are based on whether the injection is a nerve block or a spinal injection.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Neurology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5442",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 6721.46,
+    "facility_carveouts": null,
+    "professional": 322.02,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "62321",
+      "code_type": "CPT"
+    },
+    {
+      "code": "62323",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64450",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64483",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64490",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64493",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64400",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "NM011",
+      "name": "Peripheral nerve block",
+      "anchor_codes": [
+        {
+          "code": "64400",
+          "code_type": "CPT"
+        },
+        {
+          "code": "64450",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NM012",
+      "name": "Spinal injection",
+      "anchor_codes": [
+        {
+          "code": "62321",
+          "code_type": "CPT"
+        },
+        {
+          "code": "62323",
+          "code_type": "CPT"
+        },
+        {
+          "code": "64483",
+          "code_type": "CPT"
+        },
+        {
+          "code": "64490",
+          "code_type": "CPT"
+        },
+        {
+          "code": "64493",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "62321",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s), of diagnostic or therapeutic substance(s) (e.g., anesthetic, antispasmodic, opioid, steroid, other solution), not including neurolytic substances, including needle or catheter placement, interlaminar epidural or subarachnoid, cervical or thoracic; With imaging guidance (i.e., fluoroscopy or CT)"
+    },
+    {
+      "code": "62323",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s), of diagnostic or therapeutic substance(s) (e.g., anesthetic, antispasmodic, opioid, steroid, other solution), not including neurolytic substances, including needle or catheter placement, interlaminar epidural or subarachnoid, lumbar or sacral (caudal); With imaging guidance (i.e., fluoroscopy or CT)"
+    },
+    {
+      "code": "64450",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3767235872147692,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Other peripheral nerve or branch"
+    },
+    {
+      "code": "64483",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Transforaminal epidural, with imaging guidance (fluoroscopy or CT), lumbar or sacral, single level"
+    },
+    {
+      "code": "64490",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s), diagnostic or therapeutic agent, paravertebral facet (zygapophyseal) joint (or nerves innervating that joint) with image guidance (fluoroscopy or CT), cervical or thoracic; Single level"
+    },
+    {
+      "code": "64493",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s), diagnostic or therapeutic agent, paravertebral facet (zygapophyseal) joint (or nerves innervating that joint) with image guidance (fluoroscopy or CT), lumbar or sacral; Single level"
+    },
+    {
+      "code": "64400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Trigeminal nerve, each branch (i.e., ophthalmic, maxillary, mandibular)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "QP07Z",
+  "version": "2.0",
+  "title": "Cleft palate repair (palatoplasty)",
+  "patient_description": "A cleft palate repair (palatoplasty) is surgery to close an opening in the roof of the mouth that is present from birth. Repairing it helps with feeding, speech development, and ear health. A pediatric plastic surgeon or craniofacial surgeon performs the surgery in the hospital under general anesthesia, typically when a child is about 9 to 18 months old. The surgeon closes the opening and rebuilds the muscles of the soft palate. Your child's care team, including speech therapists and other specialists, supports development over time. Most patients undergo a primary repair, but other types such as a secondary or revision repair may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgery to repair a cleft in the roof of the mouth (palate), most often in young children. Contents include all services provided during the procedure: the professional and facility components and anesthesia. Variants are based on whether this is a first repair or a revision.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ear, Nose & Throat",
+  "place_of_service": "outpatient",
+  "shoppability": 2.5,
+  "apc": "5165",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 22428.98,
+    "facility_carveouts": null,
+    "professional": 1507.37,
+    "anesthesia": 361.78,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "42200",
+      "code_type": "CPT"
+    },
+    {
+      "code": "42210",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "QP071",
+      "name": "Primary repair",
+      "anchor_codes": [
+        {
+          "code": "42200",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "QP072",
+      "name": "Secondary and revision repair",
+      "anchor_codes": [
+        {
+          "code": "42210",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "42200",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Palatoplasty for cleft palate, soft and/or hard palate only"
+    },
+    {
+      "code": "42210",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Palatoplasty for cleft palate, with closure of alveolar ridge; With bone graft to alveolar ridge (includes obtaining graft)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J3490",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9546012269938651,
+      "description": "Unclassified drugs"
+    },
+    {
+      "code": "00172",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.975709,
+      "description": "Anesthesia for intraoral procedures, including biopsy; Repair of cleft palate"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

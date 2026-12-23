@@ -1,0 +1,201 @@
+{
+  "id": "KP36Z",
+  "version": "2.0",
+  "title": "Vertebral compression fracture treatment",
+  "patient_description": "A vertebral compression fracture treatment is a procedure to stabilize a collapsed spine bone (vertebra), most often caused by thinning bones (osteoporosis). Your doctor may recommend it when back pain from the fracture hasn't improved with rest, bracing, or medicine. A spine specialist or interventional radiologist uses X-ray guidance to pass a needle through your back into the broken bone and fill it with medical bone cement. The procedure typically takes about an hour, and many people go home the same day. Many people notice less pain within days. Most patients undergo kyphoplasty, which uses a small balloon to create space before the cement is placed, but other types such as vertebroplasty may be performed, which could affect your total cost.",
+  "physician_description": "This package covers bone cement injection into the spine through a needle to treat a collapsed or broken vertebra, most often from osteoporosis. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on technique (vertebroplasty or kyphoplasty with a balloon).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.37,
+  "apc": "5114",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 20537.55,
+    "facility_carveouts": 8066.62,
+    "professional": 1646.92,
+    "anesthesia": 98.19,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "22510",
+      "code_type": "CPT"
+    },
+    {
+      "code": "22511",
+      "code_type": "CPT"
+    },
+    {
+      "code": "22513",
+      "code_type": "CPT"
+    },
+    {
+      "code": "22514",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP361",
+      "name": "Vertebroplasty",
+      "anchor_codes": [
+        {
+          "code": "22510",
+          "code_type": "CPT"
+        },
+        {
+          "code": "22511",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP362",
+      "name": "Kyphoplasty",
+      "anchor_codes": [
+        {
+          "code": "22513",
+          "code_type": "CPT"
+        },
+        {
+          "code": "22514",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "22510",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous vertebroplasty, cervicothoracic"
+    },
+    {
+      "code": "22511",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous vertebroplasty, lumbar"
+    },
+    {
+      "code": "22513",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous augmentation, thoracic (kyphoplasty)"
+    },
+    {
+      "code": "22514",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous augmentation, lumbar (kyphoplasty)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355112104168272,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8081516295554357,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01941",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.711918,
+      "description": "Anesthesia for percutaneous image-guided neuromodulation or intravertebral procedures (e.g., kyphoplasty, vertebroplasty) on the spine or spinal cord; Cervical or thoracic"
+    },
+    {
+      "code": "01942",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.753511,
+      "description": "Anesthesia for percutaneous image-guided neuromodulation or intravertebral procedures (e.g., kyphoplasty, vertebroplasty) on the spine or spinal cord; Lumbar or sacral"
+    },
+    {
+      "code": "99152",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.608881,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Initial 15 minutes of intraservice time, patient age 5 years or older"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "id": "GP04Z",
+  "version": "2.0",
+  "title": "Upper endoscopy (EGD)",
+  "patient_description": "An upper endoscopy, also called esophagogastroduodenoscopy (EGD), is a procedure in which a gastroenterologist uses a thin, flexible camera to look inside your esophagus, stomach, and the first part of your small intestine. It may be recommended for heartburn, trouble swallowing, belly pain, bleeding, or low blood counts. You receive sedation, so you are generally relaxed or asleep, and the exam typically takes 15 to 30 minutes. Your doctor can take tissue samples or treat problems during the same procedure. Most patients undergo a diagnostic upper endoscopy, with or without biopsy, but other types such as therapeutic endoscopy with treatment, endoscopy with ultrasound, or therapeutic endoscopy with specialized treatment may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an outpatient upper endoscopy (EGD), a camera exam of the esophagus, stomach, and upper small intestine, often with biopsy. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. The cost of the implant is carved out by default. Variants are based on the most advanced procedure performed, from diagnostic exam to treatment or endoscopic ultrasound.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gastroenterology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.49,
+  "apc": "5301",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 8457.88,
+    "facility_carveouts": 108.19,
+    "professional": 454.59,
+    "anesthesia": 59.43,
+    "lab_pathology": 127.45,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "43233",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43235",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43236",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43237",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43238",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43239",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43240",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43241",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43242",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43244",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43245",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43246",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43247",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43248",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43249",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43250",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43251",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43253",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43254",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43255",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43259",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43266",
+      "code_type": "CPT"
+    },
+    {
+      "code": "43270",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "GP041",
+      "name": "Diagnostic, with or without biopsy",
+      "anchor_codes": [
+        {
+          "code": "43235",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43239",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP042",
+      "name": "Therapeutic endoscopy with treatment",
+      "anchor_codes": [
+        {
+          "code": "43233",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43236",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43241",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43244",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43245",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43246",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43247",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43248",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43249",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43250",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43251",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43254",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43255",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43270",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP043",
+      "name": "Endoscopy with ultrasound",
+      "anchor_codes": [
+        {
+          "code": "43237",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43238",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43242",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43253",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43259",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP044",
+      "name": "Therapeutic endoscopy with specialized treatment",
+      "anchor_codes": [
+        {
+          "code": "43240",
+          "code_type": "CPT"
+        },
+        {
+          "code": "43266",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "43233",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Esophagogastroduodenoscopy, flexible, transoral; With dilation of esophagus with balloon (30 MM diameter or larger) (includes fluoroscopic guidance, when performed)"
+    },
+    {
+      "code": "43235",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic examination of the esophagus, stomach and duodenum with biopsy - diag"
+    },
+    {
+      "code": "43236",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic examination of upper GI with submucosal injections"
+    },
+    {
+      "code": "43237",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic ultrasound of esophagus, stomach, duodenum"
+    },
+    {
+      "code": "43238",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Esophagogastroduodenoscopy with tus-guided intramural fna/biopsy"
+    },
+    {
+      "code": "43239",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible transoral examination of esophagus, stomach & duodenum with biopsy - diag"
+    },
+    {
+      "code": "43240",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "EGD with transmural drainage of pseudocyst (including placement of transmural drainage catheter/stent and endoscopic ultrasound, when performed)"
+    },
+    {
+      "code": "43241",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Esophagogastroduodenoscopy, flexible, transoral; With insertion of intraluminal tube or catheter"
+    },
+    {
+      "code": "43242",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible esophagogastroduodenoscopy with transendoscopic ultrasound biopsy"
+    },
+    {
+      "code": "43244",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible transoral endoscopic band ligation of esophageal/gastric varices"
+    },
+    {
+      "code": "43245",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic esophagogastroduodenoscopy with dilatation of strictures"
+    },
+    {
+      "code": "43246",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopy to place gastrostomy tube in esophagus"
+    },
+    {
+      "code": "43247",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible scope with removal of esophageal foreign body(s) diag"
+    },
+    {
+      "code": "43248",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible esophago-gastro-duodenoscopy with guide wire dilatation"
+    },
+    {
+      "code": "43249",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible transoral esophagogastroduodenoscopy with balloon esophageal dilation"
+    },
+    {
+      "code": "43250",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "EGD with removal of tumor(s), polyp(s), or other lesion(s) by hot biopsy forceps"
+    },
+    {
+      "code": "43251",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible esophagogastroduodenoscopy with snare-removal of tumor, polyp, or lesion"
+    },
+    {
+      "code": "43253",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "EGD with transendoscopic ultrasound-guided transmural injection of diagnostic or therapeutic substance(s) or fiducial marker(s)"
+    },
+    {
+      "code": "43254",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "EGD with emr; EGD with bleeding control, dilation, ERCP variants"
+    },
+    {
+      "code": "43255",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "EGD with emr; EGD with bleeding control, dilation, ERCP variants"
+    },
+    {
+      "code": "43259",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible transoral endoscopic evaluation of esophagus, stomach, and/or jejunum"
+    },
+    {
+      "code": "43266",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Esophagogastroduodenoscopy, flexible, transoral; With placement of endoscopic stent (includes pre- and post-dilation and guide wire passage, when performed)"
+    },
+    {
+      "code": "43270",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible endoscopic removal of tumors through the mouth"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9317206373474736,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.857501638501713,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.956489816455416,
+      "description": "General"
+    },
+    {
+      "code": "88173",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9192896190793942,
+      "description": "Cytopathology, evaluation of fine needle aspirate; Interpretation and report"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9192896190793942,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "C1726",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.857501638501713,
+      "description": "Catheter, balloon dilatation, non-vascular"
+    },
+    {
+      "code": "C1769",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.857501638501713,
+      "description": "Guide wire"
+    },
+    {
+      "code": "J0585",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, onabotulinumtoxina, 1 unit"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00731",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.730754,
+      "description": "Anesthesia for upper gastrointestinal endoscopic procedures, endoscope introduced proximal to duodenum; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

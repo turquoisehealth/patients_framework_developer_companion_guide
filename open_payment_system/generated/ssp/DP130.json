@@ -1,0 +1,296 @@
+{
+  "id": "DP130",
+  "version": "2.0",
+  "title": "Radical tumor resection",
+  "patient_description": "A radical tumor resection is surgery to remove a cancerous tumor along with a wide border of surrounding tissue, and sometimes nearby muscle or lymph nodes. It is used when a tumor, such as a soft-tissue sarcoma, needs a wide margin to lower the chance of it coming back. A surgical oncologist performs the procedure in a hospital under general anesthesia. The area may be rebuilt with a tissue flap or graft, and you are closely monitored as you recover. Your care team may also plan additional treatment, such as radiation, based on the results.",
+  "physician_description": "This package covers wide surgical removal of a soft tissue tumor, such as a sarcoma, with a margin of healthy tissue. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.0,
+  "apc": "5073",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 22462.76,
+    "facility_carveouts": null,
+    "professional": 2787.81,
+    "anesthesia": 249.22,
+    "lab_pathology": 95.62,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "21016",
+      "code_type": "CPT"
+    },
+    {
+      "code": "21558",
+      "code_type": "CPT"
+    },
+    {
+      "code": "21936",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23078",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24079",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25078",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27059",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27364",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27616",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "21016",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, face/scalp"
+    },
+    {
+      "code": "21558",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, neck/anterior thorax"
+    },
+    {
+      "code": "21936",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, back/flank"
+    },
+    {
+      "code": "23078",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, shoulder"
+    },
+    {
+      "code": "24079",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, upper arm/elbow"
+    },
+    {
+      "code": "25078",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection of tumor (e.g., sarcoma), soft tissue of forearm and/or wrist area; 3 CM or greater"
+    },
+    {
+      "code": "27059",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, pelvis/hip"
+    },
+    {
+      "code": "27364",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, thigh/knee"
+    },
+    {
+      "code": "27616",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radical resection, soft tissue, leg/ankle"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8464203233256351,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9058891454965358,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9861431870669746,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9861431870669746,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9861431870669746,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9861431870669746,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9861431870669746,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9861431870669746,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00300",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on the integumentary system, muscles and nerves of head, neck, and posterior trunk, not otherwise specified"
+    },
+    {
+      "code": "00400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.782609,
+      "description": "Anesthesia for procedures on the integumentary system on the extremities, anterior trunk and perineum; Not otherwise specified"
+    },
+    {
+      "code": "01150",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.818182,
+      "description": "Anesthesia for radical procedures for tumor of pelvis, except hindquarter amputation"
+    },
+    {
+      "code": "01250",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of upper leg"
+    },
+    {
+      "code": "01470",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on nerves, muscles, tendons, and fascia of lower leg, ankle, and foot; Not otherwise specified"
+    },
+    {
+      "code": "01610",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of shoulder and axilla"
+    },
+    {
+      "code": "01756",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for open or surgical arthroscopic procedures of the elbow; Radical procedures"
+    },
+    {
+      "code": "01810",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of forearm, wrist, and hand"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

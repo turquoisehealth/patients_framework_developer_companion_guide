@@ -1,0 +1,695 @@
+{
+  "id": "UP03Z",
+  "version": "2.0",
+  "title": "Cystourethroscopy / ureteroscopy",
+  "patient_description": "A cystourethroscopy or ureteroscopy is a procedure in which your urologist passes a thin camera through your urethra to look inside your bladder and urethra (cystourethroscopy) and, when needed, up into the tubes that drain your kidneys (ureteroscopy). It helps find and treat problems such as stones, blockages, bleeding, or growths without external cuts. Simple exams may use numbing gel in the office, while treatment is usually done under anesthesia. Most patients undergo treatment of a stent, stone, stricture or small lesion, but other types such as a diagnostic exam, bladder tumor removal, a ureteroscopy, or a permanent urethral stent or prostate lift implant may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a scope exam of the bladder and urethra (cystoscopy), most often diagnostic or to place or remove a ureteral stent. Contents include all services provided during the procedure: the professional and facility components, anesthesia, pathology, and imaging. The cost of the implant is carved out by default. Variants are based on the most advanced procedure performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.73,
+  "apc": "5374",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 16608.41,
+    "facility_carveouts": 1436.43,
+    "professional": 441.95,
+    "anesthesia": 52.25,
+    "lab_pathology": 59.34,
+    "radiology": 58.31
+  },
+  "anchor_codes": [
+    {
+      "code": "52000",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52001",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52005",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52204",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52214",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52224",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52234",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52235",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52240",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52260",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52265",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52275",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52276",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52281",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52282",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52283",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52287",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52310",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52315",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52317",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52318",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52332",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52341",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52344",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52345",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52346",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52351",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52354",
+      "code_type": "CPT"
+    },
+    {
+      "code": "52355",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "UP031",
+      "name": "Diagnostic without biopsy",
+      "anchor_codes": [
+        {
+          "code": "52000",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP032",
+      "name": "Diagnostic with biopsy or catheter study",
+      "anchor_codes": [
+        {
+          "code": "52005",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52204",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP033",
+      "name": "Treatment of stent, bladder stone, stricture or small lesion",
+      "anchor_codes": [
+        {
+          "code": "52001",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52214",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52224",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52260",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52265",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52275",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52276",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52281",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52283",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52287",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52310",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52315",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52317",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52318",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52332",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52341",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP034",
+      "name": "Bladder tumor removal (TURBT)",
+      "anchor_codes": [
+        {
+          "code": "52234",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52235",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52240",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UP035",
+      "name": "with ureteroscopy",
+      "anchor_codes": [
+        {
+          "code": "52344",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52345",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52346",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52351",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52354",
+          "code_type": "CPT"
+        },
+        {
+          "code": "52355",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "52000",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3989702217877941,
+      "description": "Cystourethroscopy (separate procedure)"
+    },
+    {
+      "code": "52001",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with irrigation and evacuation of multiple obstructing clots"
+    },
+    {
+      "code": "52005",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteral catheterization, with or without irrigation, instillation, or ureteropyelography, exclusive of radiologic service"
+    },
+    {
+      "code": "52204",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with biopsy(s)"
+    },
+    {
+      "code": "52214",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with fulguration (including cryosurgery or laser surgery) of trigone, bladder neck, prostatic fossa, urethra, or periurethral glands"
+    },
+    {
+      "code": "52224",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with fulguration of minor (< 0.5 CM) lesion(s) with or without biopsy"
+    },
+    {
+      "code": "52234",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with fulguration (including cryosurgery or laser surgery) and/or resection of; Small bladder tumor(s) (0.5 up to 2.0 CM)"
+    },
+    {
+      "code": "52235",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with fulguration (TURBT) and/or resection of small bladder tumor(s)"
+    },
+    {
+      "code": "52240",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with fulguration (TURBT) and/or resection of large bladder tumor(s)"
+    },
+    {
+      "code": "52260",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with dilation of bladder for interstitial cystitis; General or conduction (spinal) anesthesia"
+    },
+    {
+      "code": "52265",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with dilation of bladder for interstitial cystitis; Local anesthesia"
+    },
+    {
+      "code": "52275",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with internal urethrotomy; Male"
+    },
+    {
+      "code": "52276",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Direct vision internal urethrotomy"
+    },
+    {
+      "code": "52281",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with calibration and/or dilation of urethral stricture or stenosis"
+    },
+    {
+      "code": "52282",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with insertion of permanent urethral stent"
+    },
+    {
+      "code": "52283",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with steroid injection into stricture"
+    },
+    {
+      "code": "52287",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with injection(s) for chemodenervation of the bladder"
+    },
+    {
+      "code": "52310",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3989702217877941,
+      "description": "Cystourethroscopy with simple stent removal"
+    },
+    {
+      "code": "52315",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3989702217877941,
+      "description": "Cystourethroscopy with complicated stent removal"
+    },
+    {
+      "code": "52317",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Litholapaxy: crushing or fragmentation of calculus by any means in bladder and removal of fragments; Simple or small (less than 2.5 CM)"
+    },
+    {
+      "code": "52318",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Litholapaxy: crushing or fragmentation of calculus by any means in bladder and removal of fragments; Complicated or large (over 2.5 CM)"
+    },
+    {
+      "code": "52332",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with insertion of indwelling ureteral stent"
+    },
+    {
+      "code": "52341",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy; With treatment of ureteral stricture (e.g., balloon dilation, laser, electrocautery, and incision)"
+    },
+    {
+      "code": "52344",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with ureteroscopy; With treatment of ureteral stricture (e.g., balloon dilation, laser, electrocautery, and incision)"
+    },
+    {
+      "code": "52345",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with ureteroscopy; With treatment of ureteropelvic junction stricture (e.g., balloon dilation, laser, electrocautery, and incision)"
+    },
+    {
+      "code": "52346",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy with ureteroscopy; With treatment of intra-renal stricture (e.g., balloon dilation, laser, electrocautery, and incision)"
+    },
+    {
+      "code": "52351",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteroscopy and/or pyeloscopy; Diagnostic"
+    },
+    {
+      "code": "52354",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteroscopy and/or pyeloscopy; With biopsy and/or fulguration of ureteral or renal pelvic lesion"
+    },
+    {
+      "code": "52355",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cystourethroscopy, with ureteroscopy and/or pyeloscopy; With resection of ureteral or renal pelvic tumor"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9497638944339661,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.736453185015901,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7988869309029833,
+      "description": "General"
+    },
+    {
+      "code": "82365",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7097071740297645,
+      "description": "Calculus; Infrared spectroscopy"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.45991368035574154,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.45991368035574154,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "C2617",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7907505816594849,
+      "description": "Stent, non-coronary, temporary, without delivery system"
+    },
+    {
+      "code": "J0585",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, onabotulinumtoxina, 1 unit"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J3301",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Injection, triamcinolone acetonide, not otherwise specified, 10 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8786396739953467,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00910",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.92802,
+      "description": "Anesthesia for transurethral procedures (including urethrocystoscopy); Not otherwise specified"
+    },
+    {
+      "code": "00912",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.968234,
+      "description": "Anesthesia for transurethral procedures (including urethrocystoscopy); Transurethral resection of bladder tumor(s)"
+    },
+    {
+      "code": "00918",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.65,
+      "description": "Anesthesia for transurethral procedures (including urethrocystoscopy); With fragmentation, manipulation and/or removal of ureteral calculus"
+    },
+    {
+      "code": "74420",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.554268,
+      "description": "Urography, retrograde, with or without kub"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.655172,
+      "description": "Office or other outpatient visit, established patient; Moderate complexity medical decision making, 30-39 min"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

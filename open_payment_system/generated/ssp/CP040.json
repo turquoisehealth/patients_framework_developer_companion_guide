@@ -1,0 +1,112 @@
+{
+  "id": "CP040",
+  "version": "2.0",
+  "title": "Leadless pacemaker insertion",
+  "patient_description": "A leadless pacemaker insertion is a procedure to place a tiny, self-contained pacemaker directly inside your heart without wires (leads) or a pocket under the skin. Your doctor may recommend it if your heart beats too slowly. Your cardiologist or electrophysiologist performs it in a cardiac procedure lab, guiding the device through a vein in your groin to your heart with X-ray imaging. You typically receive numbing medicine and sedation, and the procedure usually takes about 30 to 60 minutes. Your care team tests the device and monitors your heart rhythm before you go home.",
+  "physician_description": "This package covers placement or replacement of a small leadless pacemaker inserted into the heart through a vein in the groin. Contents include all services provided during the procedure: the professional and facility components and imaging. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 2.5,
+  "apc": "5224",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 30629.2,
+    "facility_carveouts": 11596.45,
+    "professional": 779.88,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 13.5
+  },
+  "anchor_codes": [
+    {
+      "code": "33274",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "33274",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Leadless cardiac pacemaker insertion, single-chamber rv"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1786",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Pacemaker, single chamber, rate-responsive (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1644",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, heparin sodium, per 1000 units"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    },
+    {
+      "code": "93010",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.536709,
+      "description": "Electrocardiogram, routine ECG; Interpretation & report only"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

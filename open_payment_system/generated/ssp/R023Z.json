@@ -1,0 +1,161 @@
+{
+  "id": "R023Z",
+  "version": "2.0",
+  "title": "Barium X-ray",
+  "patient_description": "A barium X-ray is an imaging test that uses a chalky liquid called barium to coat your digestive tract so it shows clearly on X-ray. Your doctor may order it to look into trouble swallowing, heartburn, belly pain, or changes in bowel habits. A radiologist and technologist take moving X-ray images (fluoroscopy) while you swallow the barium, or after it is gently placed into your rectum for a barium enema. The test typically takes 30 to 60 minutes, and you may generally feel fullness or pressure. Most patients undergo a swallow and upper digestive tract X-ray, but other types such as a barium enema may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a barium X-ray study of the swallowing tract, stomach, or large bowel. Contents include the full service, both technical and professional components, plus any contrast agent where applicable. Variants are based on the area examined (swallow and upper digestive tract, or large bowel).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.47,
+  "apc": "5571",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1002.12,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 148.61
+  },
+  "anchor_codes": [
+    {
+      "code": "74210",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74220",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74230",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74240",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74246",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74270",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74280",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0231",
+      "name": "Swallow and upper GI X-ray",
+      "anchor_codes": [
+        {
+          "code": "74210",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74220",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74230",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74240",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74246",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0232",
+      "name": "Barium enema",
+      "anchor_codes": [
+        {
+          "code": "74270",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74280",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "74210",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radiologic examination, pharynx and/or cervical esophagus, including scout neck radiograph(s) and delayed image(s), when performed, contrast (e.g., barium) study"
+    },
+    {
+      "code": "74220",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "X-ray, esophagus, single-contrast (e.g., barium) study"
+    },
+    {
+      "code": "74230",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radiologic examination, swallowing function, with cineradiography/videoradiography, including scout neck radiograph(s) and delayed image(s), when performed, contrast (e.g., barium) study"
+    },
+    {
+      "code": "74240",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "X-ray, upper gastrointestinal tract; Single-contrast (e.g., barium) study"
+    },
+    {
+      "code": "74246",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radiologic examination, upper gastrointestinal tract, including scout abdominal radiograph(s) and delayed image(s), when performed; Double-contrast (e.g., high-density barium and effervescent agent) study, including glucagon, when administered"
+    },
+    {
+      "code": "74270",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radiologic examination, colon, including scout abdominal radiograph(s) and delayed image(s), when performed; Single-contrast (e.g., barium) study"
+    },
+    {
+      "code": "74280",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Radiologic examination, colon, including scout abdominal radiograph(s) and delayed image(s), when performed; Double-contrast (e.g., high density barium and air) study, including glucagon, when administered"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

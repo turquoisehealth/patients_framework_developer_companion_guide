@@ -1,0 +1,257 @@
+{
+  "id": "JP02Z",
+  "version": "2.0",
+  "title": "Outpatient mastectomy",
+  "patient_description": "An outpatient mastectomy is surgery to remove part or all of the breast tissue to treat or lower the risk of breast cancer, with most people going home the same day. A breast surgeon performs it in a hospital or surgery center while you are asleep under general anesthesia. Depending on your situation, nearby lymph nodes may also be checked or removed. Your care team manages pain, teaches you how to care for any drains, and supports you through recovery. Most patients undergo a partial mastectomy, but other types such as a complete mastectomy may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an outpatient mastectomy, the surgical removal of part or all of the breast tissue, sometimes with nearby lymph nodes. Contents include all services provided during the procedure: the professional and facility components, anesthesia, pathology, and imaging. Variants are based on extent of removal (partial or complete).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Oncology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.0,
+  "apc": "5091",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 21962.77,
+    "facility_carveouts": null,
+    "professional": 1334.14,
+    "anesthesia": 227.76,
+    "lab_pathology": 548.82,
+    "radiology": 44.93
+  },
+  "anchor_codes": [
+    {
+      "code": "19301",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19302",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19303",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19307",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "JP021",
+      "name": "Partial",
+      "anchor_codes": [
+        {
+          "code": "19301",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19302",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "JP022",
+      "name": "Complete",
+      "anchor_codes": [
+        {
+          "code": "19303",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19307",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "19301",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Partial mastectomy (lumpectomy)"
+    },
+    {
+      "code": "19302",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Partial mastectomy with axillary lymphadenectomy"
+    },
+    {
+      "code": "19303",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Mastectomy, simple, complete"
+    },
+    {
+      "code": "19307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Mastectomy, modified radical, including axillary lymph node dissection"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9800128870679489,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9455339014990335,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "76098",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5425455606482439,
+      "description": "Radiological examination, surgical specimen"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8940585753711111,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88342",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8940585753711111,
+      "description": "Immunohistochemistry, initial single antibody stain"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9850826109685968,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.694766,
+      "description": "Anesthesia for procedures on the integumentary system on the extremities, anterior trunk and perineum; Not otherwise specified"
+    },
+    {
+      "code": "00404",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.625,
+      "description": "Anesthesia for procedures on the integumentary system on the extremities, anterior trunk and perineum; Radical or modified radical procedures on breast"
+    },
+    {
+      "code": "01610",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of shoulder and axilla"
+    },
+    {
+      "code": "38900",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.685714,
+      "description": "Intraoperative identification (e.g., mapping) of sentinel lymph node(s) includes injection of non-radioactive dye, when performed (list separately in addition to code for primary procedure)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

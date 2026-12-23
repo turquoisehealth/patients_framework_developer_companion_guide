@@ -1,0 +1,225 @@
+{
+  "id": "DP02Z",
+  "version": "2.0",
+  "title": "Cyst aspiration",
+  "patient_description": "A cyst aspiration is a procedure to drain fluid from a cyst, a closed sac of fluid that can form in the breast, thyroid, kidney, or scrotum, or on an ovary. Your doctor may recommend it when a cyst causes pain, pressure, or swelling, or when the fluid needs to be tested. For most cysts, your doctor numbs the skin and draws the fluid out with a thin needle, often using ultrasound to guide it; this typically takes 15 to 30 minutes, and you may generally feel a brief pinch or pressure. Most patients undergo an organ cyst aspiration with a needle, but other types such as a laparoscopic ovarian cyst procedure may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers draining fluid from a cyst with a needle or laparoscope, most often a breast, kidney, or ovarian cyst. Contents include all services provided during the procedure: the professional and facility components, anesthesia, pathology, labs, and imaging. Variants are based on cyst site (ovarian cyst by laparoscope, or other organ cysts).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.87,
+  "apc": "5071",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 7169.09,
+    "facility_carveouts": null,
+    "professional": 223.0,
+    "anesthesia": 24.08,
+    "lab_pathology": 44.54,
+    "radiology": 100.06
+  },
+  "anchor_codes": [
+    {
+      "code": "19000",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49322",
+      "code_type": "CPT"
+    },
+    {
+      "code": "50390",
+      "code_type": "CPT"
+    },
+    {
+      "code": "60300",
+      "code_type": "CPT"
+    },
+    {
+      "code": "55000",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "DP021",
+      "name": "Laparoscopic ovarian cyst",
+      "anchor_codes": [
+        {
+          "code": "49322",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP022",
+      "name": "Organ cyst aspiration",
+      "anchor_codes": [
+        {
+          "code": "19000",
+          "code_type": "CPT"
+        },
+        {
+          "code": "50390",
+          "code_type": "CPT"
+        },
+        {
+          "code": "55000",
+          "code_type": "CPT"
+        },
+        {
+          "code": "60300",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "19000",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Puncture aspiration of cyst of breast"
+    },
+    {
+      "code": "49322",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical; With aspiration of cavity or cyst (e.g., ovarian cyst)"
+    },
+    {
+      "code": "50390",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Aspiration and/or injection of renal cyst or pelvis by needle, percutaneous"
+    },
+    {
+      "code": "60300",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Aspiration and/or injection, thyroid cyst"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4477040816326531,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.45471938775510207,
+      "description": "Sterile"
+    },
+    {
+      "code": "76942",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9343909438775511,
+      "description": "Ultrasonic guidance for needle placement (e.g., biopsy, aspiration, injection, localization device), imaging supervision and interpretation"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4178890306122449,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4178890306122449,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4178890306122449,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4178890306122449,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4178890306122449,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4178890306122449,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "55000",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Puncture aspiration of hydrocele, tunica vaginalis, with or without injection of medication"
+    },
+    {
+      "code": "00840",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for intraperitoneal procedures in lower abdomen including laparoscopy; Not otherwise specified"
+    },
+    {
+      "code": "85610",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.089172,
+      "description": "Prothrombin time (pt)"
+    },
+    {
+      "code": "88173",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.745763,
+      "description": "Cytopathology, evaluation of fine needle aspirate; Interpretation and report"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

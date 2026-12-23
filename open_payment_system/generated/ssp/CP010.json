@@ -1,0 +1,96 @@
+{
+  "id": "CP010",
+  "version": "2.0",
+  "title": "Cardiac biopsy",
+  "patient_description": "A cardiac biopsy is a procedure to remove a few tiny samples of heart muscle so they can be examined under a microscope. Your doctor may recommend it to diagnose inflammation of the heart muscle (myocarditis), certain heart muscle diseases, or to check for rejection after a heart transplant. A cardiologist performs it in a cardiac catheterization lab, guiding a thin tube with a small biopsy tool through a vein in your neck or groin to your heart. You are awake with numbing medicine and light sedation, and you generally feel pressure rather than pain. The results help your care team choose the right treatment.",
+  "physician_description": "This package covers a heart muscle biopsy, taking small tissue samples through a catheter, often to check for transplant rejection or unexplained heart disease. Contents include all services provided during the procedure: the professional and facility components, pathology, and labs. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 2.5,
+  "apc": "5183",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 9656.85,
+    "facility_carveouts": null,
+    "professional": 786.8,
+    "anesthesia": null,
+    "lab_pathology": 277.46,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "93505",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "93505",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endomyocardial biopsy"
+    },
+    {
+      "code": "80053",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8832102603964244,
+      "description": "Comprehensive metabolic panel (CMP, 14 analytes)"
+    },
+    {
+      "code": "80197",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8832102603964244,
+      "description": "Tacrolimus"
+    },
+    {
+      "code": "83735",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8832102603964244,
+      "description": "Magnesium"
+    },
+    {
+      "code": "85025",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8832102603964244,
+      "description": "CBC with automated differential WBC count"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370384764865916,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "C1894",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Introducer/sheath, other than guiding, other than intracardiac electrophysiological, non-laser"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

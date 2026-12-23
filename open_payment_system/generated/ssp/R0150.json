@@ -1,0 +1,116 @@
+{
+  "id": "R0150",
+  "version": "2.0",
+  "title": "PET scan",
+  "patient_description": "A positron emission tomography (PET) scan is a nuclear imaging test that shows how your organs and tissues are working by tracking a small amount of radioactive tracer. Your doctor may order it to find cancer, see whether it has spread, check how well treatment is working, or evaluate some heart and brain conditions. A nuclear medicine technologist injects the tracer through an IV, and after about an hour of resting, you lie on a table while the scanner takes pictures, often combined with a CT scan. The visit typically takes two to three hours. A radiologist reviews the images to help your care team plan the right treatment.",
+  "physician_description": "This package covers a positron emission tomography (PET) scan, most often combined with a CT scan of the body from skull to thigh. Contents include the full service, both technical and professional components, plus the radiotracer where applicable. Newer specialty tracers with separate Medicare payment may be billed separately.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5594",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 12176.5,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 184.91
+  },
+  "anchor_codes": [
+    {
+      "code": "78608",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78812",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78813",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78814",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78815",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78816",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "78608",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Brain imaging, positron emission tomography (PET); Metabolic evaluation"
+    },
+    {
+      "code": "78812",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Positron emission tomography (PET) imaging; Skull base to mid-thigh"
+    },
+    {
+      "code": "78813",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Positron emission tomography (PET) imaging; Whole body"
+    },
+    {
+      "code": "78814",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Positron emission tomography (PET) with concurrently acquired computed tomography (CT) (CT) for attenuation correction and anatomical localization imaging; Limited area (e.g., chest, head/neck)"
+    },
+    {
+      "code": "78815",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Positron emission tomography (PET) with concurrently acquired computed tomography (CT) (CT) for attenuation correction and anatomical localization imaging; Skull base to mid-thigh"
+    },
+    {
+      "code": "78816",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Positron emission tomography (PET) with concurrently acquired computed tomography (CT) (CT) for attenuation correction and anatomical localization imaging; Whole body"
+    },
+    {
+      "code": "A9552",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.936885029193002,
+      "description": "Fluorodeoxyglucose f-18 fdg, diagnostic, per study dose, up to 45 millicuries"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

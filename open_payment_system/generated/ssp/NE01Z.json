@@ -1,0 +1,189 @@
+{
+  "id": "NE01Z",
+  "version": "2.0",
+  "title": "Sleep study (polysomnography)",
+  "patient_description": "A sleep study (polysomnography) is a test that records your breathing, oxygen level, heart rate, and other body signals while you sleep. Your doctor may order one if you snore loudly, stop breathing during sleep, or feel very tired during the day, to check for conditions such as sleep apnea. Depending on the test, you sleep at home with a small portable monitor or overnight in a sleep lab, where a technologist attaches sensors and watches the recordings. The test is non-invasive and generally causes little discomfort. A sleep specialist reviews the results. Most patients undergo home sleep testing with standard parameters, but other types such as home testing with limited parameters or an in-lab sleep study with or without sleep staging may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an overnight sleep study to diagnose sleep apnea or other sleep disorders, done at home or in a sleep lab. Contents include the full service, both technical and professional components. Variants are based on the setting (home or sleep lab) and the number of signals monitored.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Neurology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5724",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 7620.98,
+    "facility_carveouts": null,
+    "professional": 675.77,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "95800",
+      "code_type": "CPT"
+    },
+    {
+      "code": "95801",
+      "code_type": "CPT"
+    },
+    {
+      "code": "95806",
+      "code_type": "CPT"
+    },
+    {
+      "code": "95807",
+      "code_type": "CPT"
+    },
+    {
+      "code": "95808",
+      "code_type": "CPT"
+    },
+    {
+      "code": "95810",
+      "code_type": "CPT"
+    },
+    {
+      "code": "95811",
+      "code_type": "CPT"
+    },
+    {
+      "code": "G0399",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "NE011",
+      "name": "Home sleep testing, limited parameters",
+      "anchor_codes": [
+        {
+          "code": "95801",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NE012",
+      "name": "Home sleep testing, standard parameters",
+      "anchor_codes": [
+        {
+          "code": "95800",
+          "code_type": "CPT"
+        },
+        {
+          "code": "95806",
+          "code_type": "CPT"
+        },
+        {
+          "code": "G0399",
+          "code_type": "HCPCS"
+        }
+      ]
+    },
+    {
+      "id": "NE013",
+      "name": "In-lab sleep study without sleep staging",
+      "anchor_codes": [
+        {
+          "code": "95807",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NE014",
+      "name": "In-lab sleep study with sleep staging",
+      "anchor_codes": [
+        {
+          "code": "95808",
+          "code_type": "CPT"
+        },
+        {
+          "code": "95810",
+          "code_type": "CPT"
+        },
+        {
+          "code": "95811",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "95800",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Home sleep apnea testing (hst) with cardiovascular, respiratory, sleep staging"
+    },
+    {
+      "code": "95801",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Home sleep apnea testing (hst) with cardiovascular, respiratory, sleep staging"
+    },
+    {
+      "code": "95806",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Home sleep testing with airflow"
+    },
+    {
+      "code": "95807",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.9591136017231465,
+      "description": "Polysomnography; Any age, sleep staging with 4+ additional parameters of sleep, attended by a technologist"
+    },
+    {
+      "code": "95808",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.9591136017231465,
+      "description": "Polysomnography; Any age, sleep staging with 1-3 additional parameters of sleep, attended by a technologist"
+    },
+    {
+      "code": "95810",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.9591136017231465,
+      "description": "Attended polysomnography for age ³6 with sleep staging and ³4 parameters"
+    },
+    {
+      "code": "95811",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.9591136017231465,
+      "description": "Polysomnography; Age 6 years or older, sleep staging with 4 or more additional parameters of sleep, with initiation of continuous positive airway pressure therapy or bilevel ventilation, attended by a technologist"
+    },
+    {
+      "code": "G0399",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Home sleep test, type III portable monitor"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

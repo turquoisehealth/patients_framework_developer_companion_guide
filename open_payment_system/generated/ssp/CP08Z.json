@@ -1,0 +1,89 @@
+{
+  "id": "CP08Z",
+  "version": "2.0",
+  "title": "Cardiac rhythm monitor",
+  "patient_description": "A cardiac rhythm monitor procedure places or removes a small recording device, often called an implantable loop recorder, just under the skin of your chest. The device continuously tracks your heart rhythm, sometimes for up to a few years, to catch irregular beats that shorter tests may miss. Your cardiologist or electrophysiologist inserts it through a tiny incision using numbing medicine, and the procedure usually takes about 15 minutes. You generally feel brief pressure, and you go home the same day. Most patients undergo monitor insertion, but other types such as monitor removal may be performed, which could affect your total cost.",
+  "physician_description": "This package covers insertion or removal of an implantable heart rhythm monitor (loop recorder) placed under the skin of the chest. Contents include all services provided during the procedure: the professional and facility components. The cost of the implant is carved out by default. Variants are based on whether the monitor is inserted or removed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5222",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 16436.82,
+    "facility_carveouts": 10782.22,
+    "professional": 260.29,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "33285",
+      "code_type": "CPT"
+    },
+    {
+      "code": "33286",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "CP081",
+      "name": "Removal",
+      "anchor_codes": [
+        {
+          "code": "33286",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "CP082",
+      "name": "Insertion",
+      "anchor_codes": [
+        {
+          "code": "33285",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "33285",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Insertion of subcutaneous cardiac rhythm monitor, including programming"
+    },
+    {
+      "code": "33286",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal of subcutaneous cardiac rhythm monitor"
+    },
+    {
+      "code": "C1764",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Event recorder, cardiac (implantable)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,1343 @@
+{
+  "version": "2.0",
+  "ssps": [
+    {
+      "id": "AE02Z",
+      "title": "Outpatient clinic visit",
+      "type": "item_service",
+      "disease_area": "General Medicine",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "AE021",
+        "AE022",
+        "AE023"
+      ],
+      "file": "ssp/AE02Z.json"
+    },
+    {
+      "id": "BE010",
+      "title": "Outpatient psychiatric evaluation",
+      "type": "item_service",
+      "disease_area": "Behavioral Health",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/BE010.json"
+    },
+    {
+      "id": "BT010",
+      "title": "Electroconvulsive therapy (ECT)",
+      "type": "encounter",
+      "disease_area": "Behavioral Health",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/BT010.json"
+    },
+    {
+      "id": "BT03Z",
+      "title": "Outpatient psychotherapy",
+      "type": "item_service",
+      "disease_area": "Behavioral Health",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "BT031",
+        "BT032"
+      ],
+      "file": "ssp/BT03Z.json"
+    },
+    {
+      "id": "CE01Z",
+      "title": "Heart rhythm (electrophysiology) study",
+      "type": "item_service",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "CE011",
+        "CE012",
+        "CE013"
+      ],
+      "file": "ssp/CE01Z.json"
+    },
+    {
+      "id": "CE02Z",
+      "title": "Cardiac function testing",
+      "type": "item_service",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "CE021",
+        "CE022"
+      ],
+      "file": "ssp/CE02Z.json"
+    },
+    {
+      "id": "CP010",
+      "title": "Cardiac biopsy",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/CP010.json"
+    },
+    {
+      "id": "CP020",
+      "title": "Cardiac catheterization",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/CP020.json"
+    },
+    {
+      "id": "CP040",
+      "title": "Leadless pacemaker insertion",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/CP040.json"
+    },
+    {
+      "id": "CP05Z",
+      "title": "Pacemaker insertion",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "CP052",
+        "CP053"
+      ],
+      "file": "ssp/CP05Z.json"
+    },
+    {
+      "id": "CP060",
+      "title": "Pacemaker replacement",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/CP060.json"
+    },
+    {
+      "id": "CP08Z",
+      "title": "Cardiac rhythm monitor",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "CP081",
+        "CP082"
+      ],
+      "file": "ssp/CP08Z.json"
+    },
+    {
+      "id": "CP10Z",
+      "title": "Varicose vein treatment",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "CP101",
+        "CP102"
+      ],
+      "file": "ssp/CP10Z.json"
+    },
+    {
+      "id": "CP120",
+      "title": "AV node ablation",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/CP120.json"
+    },
+    {
+      "id": "CP140",
+      "title": "Vascular embolization",
+      "type": "encounter",
+      "disease_area": "Cardiac & Vascular",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/CP140.json"
+    },
+    {
+      "id": "DP02Z",
+      "title": "Cyst aspiration",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "DP021",
+        "DP022"
+      ],
+      "file": "ssp/DP02Z.json"
+    },
+    {
+      "id": "DP03Z",
+      "title": "Fine needle biopsy",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "DP031",
+        "DP032"
+      ],
+      "file": "ssp/DP03Z.json"
+    },
+    {
+      "id": "DP05Z",
+      "title": "Percutaneous (core needle) biopsy",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "DP052"
+      ],
+      "file": "ssp/DP05Z.json"
+    },
+    {
+      "id": "DP06Z",
+      "title": "Skin lesion localization",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "DP061",
+        "DP062"
+      ],
+      "file": "ssp/DP06Z.json"
+    },
+    {
+      "id": "DP090",
+      "title": "Pilonidal cyst excision",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/DP090.json"
+    },
+    {
+      "id": "DP11Z",
+      "title": "Skin lesion removal",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "DP111",
+        "DP112",
+        "DP113",
+        "DP114",
+        "DP115",
+        "DP116"
+      ],
+      "file": "ssp/DP11Z.json"
+    },
+    {
+      "id": "DP130",
+      "title": "Radical tumor resection",
+      "type": "encounter",
+      "disease_area": "Dermatology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/DP130.json"
+    },
+    {
+      "id": "EE01Z",
+      "title": "Emergency room visit",
+      "type": "item_service",
+      "disease_area": "Emergency / Trauma",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "EE011",
+        "EE012",
+        "EE013",
+        "EE014"
+      ],
+      "file": "ssp/EE01Z.json"
+    },
+    {
+      "id": "EE02Z",
+      "title": "Cut or wound repair (stitches)",
+      "type": "item_service",
+      "disease_area": "Emergency / Trauma",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "EE021",
+        "EE022",
+        "EE023"
+      ],
+      "file": "ssp/EE02Z.json"
+    },
+    {
+      "id": "EM010",
+      "title": "Critical care (outpatient)",
+      "type": "item_service",
+      "disease_area": "Emergency / Trauma",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/EM010.json"
+    },
+    {
+      "id": "GP01Z",
+      "title": "Appendectomy",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "GP011",
+        "GP012"
+      ],
+      "file": "ssp/GP01Z.json"
+    },
+    {
+      "id": "GP02Z",
+      "title": "Cholecystectomy",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "GP022"
+      ],
+      "file": "ssp/GP02Z.json"
+    },
+    {
+      "id": "GP03Z",
+      "title": "Colonoscopy",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "GP031",
+        "GP032",
+        "GP033",
+        "GP034"
+      ],
+      "file": "ssp/GP03Z.json"
+    },
+    {
+      "id": "GP04Z",
+      "title": "Upper endoscopy (EGD)",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "GP041",
+        "GP042",
+        "GP043",
+        "GP044"
+      ],
+      "file": "ssp/GP04Z.json"
+    },
+    {
+      "id": "GP05Z",
+      "title": "Hernia repair",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "GP051",
+        "GP053",
+        "GP054",
+        "GP055"
+      ],
+      "file": "ssp/GP05Z.json"
+    },
+    {
+      "id": "GP060",
+      "title": "Image-guided liver biopsy",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/GP060.json"
+    },
+    {
+      "id": "GP10Z",
+      "title": "Endoscopic retrograde cholangiopancreatography (ERCP)",
+      "type": "encounter",
+      "disease_area": "Gastroenterology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "GP101",
+        "GP102"
+      ],
+      "file": "ssp/GP10Z.json"
+    },
+    {
+      "id": "HP01Z",
+      "title": "Lymph node biopsy",
+      "type": "encounter",
+      "disease_area": "Hematology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "HP011",
+        "HP012"
+      ],
+      "file": "ssp/HP01Z.json"
+    },
+    {
+      "id": "JP02Z",
+      "title": "Outpatient mastectomy",
+      "type": "encounter",
+      "disease_area": "Oncology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "JP021",
+        "JP022"
+      ],
+      "file": "ssp/JP02Z.json"
+    },
+    {
+      "id": "KP010",
+      "title": "Arthrocentesis",
+      "type": "item_service",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP010.json"
+    },
+    {
+      "id": "KP03Z",
+      "title": "Cervical disc replacement",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP032"
+      ],
+      "file": "ssp/KP03Z.json"
+    },
+    {
+      "id": "KP04Z",
+      "title": "Hip reconstruction / replacement",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP043",
+        "KP044"
+      ],
+      "file": "ssp/KP04Z.json"
+    },
+    {
+      "id": "KP06Z",
+      "title": "Knee replacement",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP061",
+        "KP062",
+        "KP063"
+      ],
+      "file": "ssp/KP06Z.json"
+    },
+    {
+      "id": "KP070",
+      "title": "Lumbar laminectomy",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP070.json"
+    },
+    {
+      "id": "KP08Z",
+      "title": "Non-surgical ankle fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP081",
+        "KP082"
+      ],
+      "file": "ssp/KP08Z.json"
+    },
+    {
+      "id": "KP09Z",
+      "title": "Non-surgical upper arm fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP091",
+        "KP092"
+      ],
+      "file": "ssp/KP09Z.json"
+    },
+    {
+      "id": "KP120",
+      "title": "Non-surgical foot fracture treatment (with / without manipulation)",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP120.json"
+    },
+    {
+      "id": "KP13Z",
+      "title": "Non-surgical hand fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP131",
+        "KP132"
+      ],
+      "file": "ssp/KP13Z.json"
+    },
+    {
+      "id": "KP140",
+      "title": "Non-surgical hip fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP140.json"
+    },
+    {
+      "id": "KP160",
+      "title": "Non-surgical knee fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP160.json"
+    },
+    {
+      "id": "KP17Z",
+      "title": "Non-surgical nasal fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP171",
+        "KP172"
+      ],
+      "file": "ssp/KP17Z.json"
+    },
+    {
+      "id": "KP180",
+      "title": "Non-surgical pelvic fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP180.json"
+    },
+    {
+      "id": "KP19Z",
+      "title": "Non-surgical shoulder fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP191",
+        "KP192"
+      ],
+      "file": "ssp/KP19Z.json"
+    },
+    {
+      "id": "KP200",
+      "title": "Non-surgical spine fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP200.json"
+    },
+    {
+      "id": "KP22Z",
+      "title": "Non-surgical thigh (femur) fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP221",
+        "KP222"
+      ],
+      "file": "ssp/KP22Z.json"
+    },
+    {
+      "id": "KP23Z",
+      "title": "Non-surgical lower leg fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP231",
+        "KP232"
+      ],
+      "file": "ssp/KP23Z.json"
+    },
+    {
+      "id": "KP24Z",
+      "title": "Non-surgical forearm or wrist fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP241",
+        "KP242"
+      ],
+      "file": "ssp/KP24Z.json"
+    },
+    {
+      "id": "KP250",
+      "title": "Lumbar spine fusion",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP250.json"
+    },
+    {
+      "id": "KP260",
+      "title": "ACL repair / reconstruction",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP260.json"
+    },
+    {
+      "id": "KP27Z",
+      "title": "Surgical ankle repair",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP271",
+        "KP272",
+        "KP273",
+        "KP274"
+      ],
+      "file": "ssp/KP27Z.json"
+    },
+    {
+      "id": "KP280",
+      "title": "Ankle replacement",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP280.json"
+    },
+    {
+      "id": "KP31Z",
+      "title": "Surgical hip fracture repair",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP312"
+      ],
+      "file": "ssp/KP31Z.json"
+    },
+    {
+      "id": "KP32Z",
+      "title": "Surgical knee repair",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP321",
+        "KP322"
+      ],
+      "file": "ssp/KP32Z.json"
+    },
+    {
+      "id": "KP33Z",
+      "title": "Surgical shoulder repair",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP331",
+        "KP332"
+      ],
+      "file": "ssp/KP33Z.json"
+    },
+    {
+      "id": "KP34Z",
+      "title": "Shoulder replacement",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP341",
+        "KP342"
+      ],
+      "file": "ssp/KP34Z.json"
+    },
+    {
+      "id": "KP350",
+      "title": "Trigger point injection",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/KP350.json"
+    },
+    {
+      "id": "KP36Z",
+      "title": "Vertebral compression fracture treatment",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP361",
+        "KP362"
+      ],
+      "file": "ssp/KP36Z.json"
+    },
+    {
+      "id": "KP40Z",
+      "title": "Carpal tunnel release",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP401",
+        "KP402"
+      ],
+      "file": "ssp/KP40Z.json"
+    },
+    {
+      "id": "KP46Z",
+      "title": "Toe surgery",
+      "type": "encounter",
+      "disease_area": "Musculoskeletal",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "KP461",
+        "KP462"
+      ],
+      "file": "ssp/KP46Z.json"
+    },
+    {
+      "id": "L003Z",
+      "title": "Pathology / tissue analysis",
+      "type": "item_service",
+      "disease_area": "Lab / Pathology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "L0031",
+        "L0032",
+        "L0033",
+        "L0034"
+      ],
+      "file": "ssp/L003Z.json"
+    },
+    {
+      "id": "NE01Z",
+      "title": "Sleep study (polysomnography)",
+      "type": "item_service",
+      "disease_area": "Neurology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "NE011",
+        "NE012",
+        "NE013",
+        "NE014"
+      ],
+      "file": "ssp/NE01Z.json"
+    },
+    {
+      "id": "NM01Z",
+      "title": "Spine and nerve injections for pain",
+      "type": "item_service",
+      "disease_area": "Neurology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "NM011",
+        "NM012"
+      ],
+      "file": "ssp/NM01Z.json"
+    },
+    {
+      "id": "NP03Z",
+      "title": "SNS device insertion",
+      "type": "encounter",
+      "disease_area": "Neurology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "NP031",
+        "NP032",
+        "NP034"
+      ],
+      "file": "ssp/NP03Z.json"
+    },
+    {
+      "id": "NP04Z",
+      "title": "Spinal cord stimulator implantation",
+      "type": "encounter",
+      "disease_area": "Neurology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "NP041",
+        "NP042",
+        "NP043",
+        "NP044",
+        "NP045"
+      ],
+      "file": "ssp/NP04Z.json"
+    },
+    {
+      "id": "OE010",
+      "title": "Fetal biophysical profile / non-stress test",
+      "type": "item_service",
+      "disease_area": "Obstetrics / Newborns",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/OE010.json"
+    },
+    {
+      "id": "OP54Z",
+      "title": "Inpatient delivery",
+      "type": "encounter",
+      "disease_area": "Obstetrics / Newborns",
+      "place_of_service": "inpatient",
+      "sub_variant_ids": [
+        "OP541",
+        "OP542"
+      ],
+      "file": "ssp/OP54Z.json"
+    },
+    {
+      "id": "PE01Z",
+      "title": "Pulmonary function testing",
+      "type": "item_service",
+      "disease_area": "Pulmonology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "PE011",
+        "PE012",
+        "PE013",
+        "PE014",
+        "PE015"
+      ],
+      "file": "ssp/PE01Z.json"
+    },
+    {
+      "id": "PP01Z",
+      "title": "Bronchoscopy",
+      "type": "encounter",
+      "disease_area": "Pulmonology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "PP011",
+        "PP012",
+        "PP013",
+        "PP014",
+        "PP017"
+      ],
+      "file": "ssp/PP01Z.json"
+    },
+    {
+      "id": "QE01Z",
+      "title": "Audiological testing",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "QE011",
+        "QE012",
+        "QE013"
+      ],
+      "file": "ssp/QE01Z.json"
+    },
+    {
+      "id": "QP01Z",
+      "title": "Laryngoscopy",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "QP011",
+        "QP012"
+      ],
+      "file": "ssp/QP01Z.json"
+    },
+    {
+      "id": "QP020",
+      "title": "Parotid gland excision",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/QP020.json"
+    },
+    {
+      "id": "QP03Z",
+      "title": "Tonsil and adenoid removal",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "QP031",
+        "QP032",
+        "QP033"
+      ],
+      "file": "ssp/QP03Z.json"
+    },
+    {
+      "id": "QP06Z",
+      "title": "Surgical nasal repair",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "QP061",
+        "QP062",
+        "QP063",
+        "QP064"
+      ],
+      "file": "ssp/QP06Z.json"
+    },
+    {
+      "id": "QP07Z",
+      "title": "Cleft palate repair (palatoplasty)",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "QP071",
+        "QP072"
+      ],
+      "file": "ssp/QP07Z.json"
+    },
+    {
+      "id": "QP08Z",
+      "title": "Nasal endoscopy",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "QP081",
+        "QP082"
+      ],
+      "file": "ssp/QP08Z.json"
+    },
+    {
+      "id": "QP090",
+      "title": "Cerumen (earwax) removal",
+      "type": "item_service",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/QP090.json"
+    },
+    {
+      "id": "QP150",
+      "title": "Sleep apnea and snoring surgery (palatopharyngoplasty)",
+      "type": "encounter",
+      "disease_area": "Ear, Nose & Throat",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/QP150.json"
+    },
+    {
+      "id": "R0020",
+      "title": "CT angiogram (non-cardiac)",
+      "type": "encounter",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R0020.json"
+    },
+    {
+      "id": "R003Z",
+      "title": "CT scan",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0031",
+        "R0032",
+        "R0033",
+        "R0034",
+        "R0035"
+      ],
+      "file": "ssp/R003Z.json"
+    },
+    {
+      "id": "R004Z",
+      "title": "Heart CT and coronary CTA",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0041",
+        "R0042"
+      ],
+      "file": "ssp/R004Z.json"
+    },
+    {
+      "id": "R0050",
+      "title": "Dual-Energy X-ray Absorptiometry (DEXA) scan",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R0050.json"
+    },
+    {
+      "id": "R006Z",
+      "title": "Echocardiogram",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0061",
+        "R0062",
+        "R0063"
+      ],
+      "file": "ssp/R006Z.json"
+    },
+    {
+      "id": "R0080",
+      "title": "Mammogram",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R0080.json"
+    },
+    {
+      "id": "R0090",
+      "title": "Myocardial perfusion imaging (MPI)",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R0090.json"
+    },
+    {
+      "id": "R010Z",
+      "title": "MRA (magnetic resonance angiography)",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0101",
+        "R0102"
+      ],
+      "file": "ssp/R010Z.json"
+    },
+    {
+      "id": "R013Z",
+      "title": "MRI scan",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0131",
+        "R0132",
+        "R0133",
+        "R0134"
+      ],
+      "file": "ssp/R013Z.json"
+    },
+    {
+      "id": "R0150",
+      "title": "PET scan",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R0150.json"
+    },
+    {
+      "id": "R017Z",
+      "title": "Ultrasound",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0171",
+        "R0172",
+        "R0173"
+      ],
+      "file": "ssp/R017Z.json"
+    },
+    {
+      "id": "R019Z",
+      "title": "X-ray",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0191",
+        "R0192",
+        "R0193",
+        "R0194",
+        "R0195"
+      ],
+      "file": "ssp/R019Z.json"
+    },
+    {
+      "id": "R020Z",
+      "title": "Cardiac PET scan",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R020Z.json"
+    },
+    {
+      "id": "R0220",
+      "title": "Parathyroid scan",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/R0220.json"
+    },
+    {
+      "id": "R023Z",
+      "title": "Barium X-ray",
+      "type": "item_service",
+      "disease_area": "Radiology / Imaging",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "R0231",
+        "R0232"
+      ],
+      "file": "ssp/R023Z.json"
+    },
+    {
+      "id": "SP03Z",
+      "title": "Hysterectomy",
+      "type": "encounter",
+      "disease_area": "Gynecology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "SP031",
+        "SP032",
+        "SP033"
+      ],
+      "file": "ssp/SP03Z.json"
+    },
+    {
+      "id": "SP04Z",
+      "title": "Hysteroscopy",
+      "type": "encounter",
+      "disease_area": "Gynecology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "SP041",
+        "SP042"
+      ],
+      "file": "ssp/SP04Z.json"
+    },
+    {
+      "id": "SP060",
+      "title": "Ovary or fallopian tube surgery (cystectomy)",
+      "type": "encounter",
+      "disease_area": "Gynecology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/SP060.json"
+    },
+    {
+      "id": "SP10Z",
+      "title": "Colposcopy & cervical biopsy",
+      "type": "encounter",
+      "disease_area": "Gynecology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "SP101",
+        "SP102",
+        "SP103",
+        "SP104"
+      ],
+      "file": "ssp/SP10Z.json"
+    },
+    {
+      "id": "SP130",
+      "title": "Tubal ligation",
+      "type": "encounter",
+      "disease_area": "Gynecology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/SP130.json"
+    },
+    {
+      "id": "UP01Z",
+      "title": "Bladder neck or urinary sphincter surgery",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UP012"
+      ],
+      "file": "ssp/UP01Z.json"
+    },
+    {
+      "id": "UP020",
+      "title": "Circumcision",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/UP020.json"
+    },
+    {
+      "id": "UP03Z",
+      "title": "Cystourethroscopy / ureteroscopy",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UP031",
+        "UP032",
+        "UP033",
+        "UP034",
+        "UP035"
+      ],
+      "file": "ssp/UP03Z.json"
+    },
+    {
+      "id": "UP040",
+      "title": "Hydrocelectomy",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/UP040.json"
+    },
+    {
+      "id": "UP06Z",
+      "title": "Urethra repair and reconstruction (urethroplasty)",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UP061",
+        "UP063"
+      ],
+      "file": "ssp/UP06Z.json"
+    },
+    {
+      "id": "UP08Z",
+      "title": "Kidney and ureter stone treatment (lithotripsy)",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UP081",
+        "UP082",
+        "UP083"
+      ],
+      "file": "ssp/UP08Z.json"
+    },
+    {
+      "id": "UP11Z",
+      "title": "Prostate biopsy",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UP112"
+      ],
+      "file": "ssp/UP11Z.json"
+    },
+    {
+      "id": "UP12Z",
+      "title": "Prostatectomy",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UP123"
+      ],
+      "file": "ssp/UP12Z.json"
+    },
+    {
+      "id": "UT01Z",
+      "title": "AV access for dialysis",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UT011",
+        "UT012",
+        "UT013"
+      ],
+      "file": "ssp/UT01Z.json"
+    },
+    {
+      "id": "UT02Z",
+      "title": "Dialysis",
+      "type": "encounter",
+      "disease_area": "Urology / Nephrology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "UT021",
+        "UT022"
+      ],
+      "file": "ssp/UT02Z.json"
+    },
+    {
+      "id": "VE010",
+      "title": "Eye exam",
+      "type": "item_service",
+      "disease_area": "Ophthalmology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/VE010.json"
+    },
+    {
+      "id": "VP01Z",
+      "title": "Cataract surgery",
+      "type": "encounter",
+      "disease_area": "Ophthalmology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "VP011",
+        "VP012"
+      ],
+      "file": "ssp/VP01Z.json"
+    },
+    {
+      "id": "VP020",
+      "title": "Retinal repair surgery",
+      "type": "encounter",
+      "disease_area": "Ophthalmology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/VP020.json"
+    },
+    {
+      "id": "VP03Z",
+      "title": "Glaucoma surgery",
+      "type": "encounter",
+      "disease_area": "Ophthalmology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [
+        "VP031",
+        "VP032",
+        "VP033"
+      ],
+      "file": "ssp/VP03Z.json"
+    },
+    {
+      "id": "VP040",
+      "title": "YAG laser capsulotomy",
+      "type": "encounter",
+      "disease_area": "Ophthalmology",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/VP040.json"
+    },
+    {
+      "id": "WT010",
+      "title": "Cardiac rehabilitation",
+      "type": "encounter",
+      "disease_area": "Rehabilitation",
+      "place_of_service": "outpatient",
+      "sub_variant_ids": [],
+      "file": "ssp/WT010.json"
+    }
+  ]
+}

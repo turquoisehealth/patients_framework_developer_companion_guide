@@ -1,0 +1,148 @@
+{
+  "id": "QP150",
+  "version": "2.0",
+  "title": "Sleep apnea and snoring surgery (palatopharyngoplasty)",
+  "patient_description": "A sleep apnea and snoring surgery (palatopharyngoplasty) is a procedure that removes or reshapes extra soft tissue at the back of your mouth and throat, such as the soft palate, uvula (the small tissue hanging at the back of the throat), and sometimes the tonsils, to widen your airway. Your ear, nose, and throat (ENT) surgeon may recommend it for obstructive sleep apnea or loud snoring when a breathing machine (continuous positive airway pressure, CPAP) hasn't worked for you. The surgery is done under general anesthesia, typically in about one to two hours. Your care team monitors your breathing closely afterward.",
+  "physician_description": "This package covers throat surgery to reshape the soft palate and widen the airway, most often for obstructive sleep apnea or snoring. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ear, Nose & Throat",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5165",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 19603.65,
+    "facility_carveouts": null,
+    "professional": 1131.19,
+    "anesthesia": 184.07,
+    "lab_pathology": 84.96,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "42145",
+      "code_type": "CPT"
+    },
+    {
+      "code": "42950",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "42145",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Palatopharyngoplasty (e.g., uvulopalatopharyngoplasty, uvulopharyngoplasty)"
+    },
+    {
+      "code": "42950",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Pharyngoplasty (plastic or reconstructive operation on pharynx)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8794037940379403,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "88304",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5989159891598916,
+      "description": "Level III - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9471544715447154,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9471544715447154,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9471544715447154,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9471544715447154,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9471544715447154,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00170",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for intraoral procedures, including biopsy; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

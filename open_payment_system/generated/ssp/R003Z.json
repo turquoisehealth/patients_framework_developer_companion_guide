@@ -1,0 +1,811 @@
+{
+  "id": "R003Z",
+  "version": "2.0",
+  "title": "CT scan",
+  "patient_description": "A computed tomography (CT) scan is an imaging test that uses X-rays and a computer to create detailed cross-section pictures of your organs, bones, and blood vessels. Your doctor may order it to look for injury, infection, tumors, or other problems, or to check how a condition is responding to treatment. A radiologic technologist positions you on a table that slides through a ring-shaped scanner, and the scan itself is painless and typically takes only a few minutes. A radiologist reviews the images and sends results to your doctor. Most patients undergo a CT scan without contrast, but other types such as a CT scan with contrast, a low-dose lung cancer screening CT, a CT colonography, or a bone density study may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers a computed tomography (CT) scan, most often of the abdomen and pelvis, chest, or head. Contents include the full service, both technical and professional components, plus any contrast agent where applicable. Variants are based on contrast use or a dedicated protocol, such as lung cancer screening or CT colonography.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 3.32,
+  "apc": "5522",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3669.94,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 292.23
+  },
+  "anchor_codes": [
+    {
+      "code": "70450",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70460",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70470",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70480",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70481",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70482",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70486",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70487",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70488",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70490",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70491",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70492",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71250",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71260",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71270",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71271",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72125",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72126",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72127",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72128",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72129",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72130",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72131",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72132",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72133",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72192",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72193",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72194",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73200",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73201",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73202",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73700",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73701",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73702",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74150",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74160",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74170",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74176",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74177",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74178",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74261",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74262",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74263",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76380",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76497",
+      "code_type": "CPT"
+    },
+    {
+      "code": "77078",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0031",
+      "name": "Bone density study",
+      "anchor_codes": [
+        {
+          "code": "77078",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0032",
+      "name": "without contrast",
+      "anchor_codes": [
+        {
+          "code": "70450",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70480",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70486",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70490",
+          "code_type": "CPT"
+        },
+        {
+          "code": "71250",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72125",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72128",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72131",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72192",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73200",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73700",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74150",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74176",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76380",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76497",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0033",
+      "name": "with contrast",
+      "anchor_codes": [
+        {
+          "code": "70460",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70470",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70481",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70482",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70487",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70488",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70491",
+          "code_type": "CPT"
+        },
+        {
+          "code": "70492",
+          "code_type": "CPT"
+        },
+        {
+          "code": "71260",
+          "code_type": "CPT"
+        },
+        {
+          "code": "71270",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72126",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72127",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72129",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72130",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72132",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72133",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72193",
+          "code_type": "CPT"
+        },
+        {
+          "code": "72194",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73201",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73202",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73701",
+          "code_type": "CPT"
+        },
+        {
+          "code": "73702",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74160",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74170",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74177",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74178",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0034",
+      "name": "Low-dose lung cancer screening CT",
+      "anchor_codes": [
+        {
+          "code": "71271",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0035",
+      "name": "CT colonography",
+      "anchor_codes": [
+        {
+          "code": "74261",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74262",
+          "code_type": "CPT"
+        },
+        {
+          "code": "74263",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "70450",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), head or brain; Without contrast material"
+    },
+    {
+      "code": "70460",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), head or brain; With contrast material(s)"
+    },
+    {
+      "code": "70470",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), head or brain; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "70480",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), orbit, sella, or posterior fossa or outer, middle, or inner ear; Without contrast material"
+    },
+    {
+      "code": "70481",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), orbit, sella, or posterior fossa or outer, middle, or inner ear; With contrast material(s)"
+    },
+    {
+      "code": "70482",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), orbit, sella, or posterior fossa or outer, middle, or inner ear; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "70486",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), maxillofacial area; Without contrast material"
+    },
+    {
+      "code": "70487",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), maxillofacial area; With contrast material(s)"
+    },
+    {
+      "code": "70488",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), maxillofacial area; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "70490",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), soft tissue neck; Without contrast material"
+    },
+    {
+      "code": "70491",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), soft tissue neck; With contrast material(s)"
+    },
+    {
+      "code": "70492",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), soft tissue neck; Without contrast material followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "71250",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT thorax w/o dye"
+    },
+    {
+      "code": "71260",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT thorax w/dye"
+    },
+    {
+      "code": "71270",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT thorax w/o & w/dye"
+    },
+    {
+      "code": "71271",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), thorax, low dose for lung cancer screening, without contrast material(s)"
+    },
+    {
+      "code": "72125",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), cervical spine; Without contrast material"
+    },
+    {
+      "code": "72126",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), cervical spine; With contrast material"
+    },
+    {
+      "code": "72127",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), cervical spine; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "72128",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), thoracic spine; Without contrast material"
+    },
+    {
+      "code": "72129",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), thoracic spine; With contrast material"
+    },
+    {
+      "code": "72130",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), thoracic spine; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "72131",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), lumbar spine; Without contrast material"
+    },
+    {
+      "code": "72132",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), lumbar spine; With contrast material"
+    },
+    {
+      "code": "72133",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), lumbar spine; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "72192",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), pelvis; Without contrast material"
+    },
+    {
+      "code": "72193",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), pelvis; With contrast material(s)"
+    },
+    {
+      "code": "72194",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), pelvis; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "73200",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), upper extremity; Without contrast material"
+    },
+    {
+      "code": "73201",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), upper extremity; With contrast material(s)"
+    },
+    {
+      "code": "73202",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), upper extremity; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "73700",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), lower extremity; Without contrast material"
+    },
+    {
+      "code": "73701",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), lower extremity; With contrast material(s)"
+    },
+    {
+      "code": "73702",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), lower extremity; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "74150",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), abdomen; Without contrast material"
+    },
+    {
+      "code": "74160",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), abdomen; With contrast material(s)"
+    },
+    {
+      "code": "74170",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), abdomen; Without contrast material, followed by contrast material(s) and further sections"
+    },
+    {
+      "code": "74176",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT scan of abdomen and pelvis without contrast"
+    },
+    {
+      "code": "74177",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT scan of abdomen and pelvis with contrast material"
+    },
+    {
+      "code": "74178",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), abdomen and pelvis; Without contrast material in one or both body regions, followed by contrast material(s) and further sections in one or both body regions"
+    },
+    {
+      "code": "74261",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) (CT) colonography, diagnostic, including image postprocessing; Without contrast material"
+    },
+    {
+      "code": "74262",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) (CT) colonography, diagnostic, including image postprocessing; With contrast material(s) including non-contrast images, if performed"
+    },
+    {
+      "code": "74263",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) (CT) colonography, screening, including image postprocessing"
+    },
+    {
+      "code": "76380",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), limited or localized follow-up study"
+    },
+    {
+      "code": "76497",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT procedure"
+    },
+    {
+      "code": "77078",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomography (CT), bone mineral density study, 1 or more sites; Axial skeleton (e.g., hips, pelvis, spine)"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4428269806918453,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

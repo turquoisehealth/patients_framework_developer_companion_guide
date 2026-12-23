@@ -1,0 +1,264 @@
+{
+  "id": "CP020",
+  "version": "2.0",
+  "title": "Cardiac catheterization",
+  "patient_description": "A cardiac catheterization is a procedure that guides a thin, flexible tube (catheter) through a blood vessel in your wrist or groin to your heart. Your cardiologist uses it to look for blockages in your heart arteries, measure pressures inside your heart, and check how well your heart and valves work. It takes place in a cardiac catheterization lab while you are awake with numbing medicine and light sedation, and you generally feel pressure rather than pain. Contrast dye and X-ray imaging show your arteries in detail. The results help your care team plan the best treatment for you.",
+  "physician_description": "This package covers a diagnostic cardiac catheterization, using a catheter to image the heart arteries and measure pressures inside the heart. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and labs. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 4.0,
+  "apc": "5191",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 22330.75,
+    "facility_carveouts": null,
+    "professional": 1335.42,
+    "anesthesia": 250.8,
+    "lab_pathology": 23.07,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "93451",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93453",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93454",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93456",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93458",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93459",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93460",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93461",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93597",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "93451",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Right heart catheterization, hemodynamic measurements and pressures only"
+    },
+    {
+      "code": "93453",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Combined right and left heart catheterization including intraprocedural injection(s) for left ventriculography"
+    },
+    {
+      "code": "93454",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheter placement, coronary angiography, injection, imaging, interpretation"
+    },
+    {
+      "code": "93456",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheter placement for coronary angiography with imaging and right heart catheterization"
+    },
+    {
+      "code": "93458",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheter placement in coronary artery(s) for angiography, imaging, and injection for angiography/ventriculography"
+    },
+    {
+      "code": "93459",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheter placement in coronary artery for coronary angiography, left heart catheterization and bypass graft angiography"
+    },
+    {
+      "code": "93460",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheterization of coronary artery for angiography with imaging and interpretation"
+    },
+    {
+      "code": "93461",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Catheter placement for coronary angiography with right/left heart cath, graft angiography, intraprocedural injection"
+    },
+    {
+      "code": "93597",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Right and left heart catheterization for congenital heart defect(s) including imaging guidance by the proceduralist to advance the catheter to the target zone(s); Abnormal native connections"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8837112260943664,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6533606247748895,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.3894367187019581,
+      "description": "General"
+    },
+    {
+      "code": "82330",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7130950603076437,
+      "description": "Calcium; Ionized"
+    },
+    {
+      "code": "93567",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection procedure during cardiac catheterization including imaging supervision, interpretation, and report; For supravalvular aortography (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "99152",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6533606247748895,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Initial 15 minutes of intraservice time, patient age 5 years or older"
+    },
+    {
+      "code": "99153",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6533606247748895,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Each additional 15 minutes intraservice time (list separately in addition to code for primary service)"
+    },
+    {
+      "code": "C1769",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Guide wire"
+    },
+    {
+      "code": "C1894",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Introducer/sheath, other than guiding, other than intracardiac electrophysiological, non-laser"
+    },
+    {
+      "code": "J1644",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.931432449289749,
+      "description": "Injection, heparin sodium, per 1000 units"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.931432449289749,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.931432449289749,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.931432449289749,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.931432449289749,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    },
+    {
+      "code": "01920",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for cardiac catheterization including coronary angiography and ventriculography (not to include swan-ganz catheter)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

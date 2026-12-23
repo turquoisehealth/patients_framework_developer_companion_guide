@@ -1,0 +1,137 @@
+{
+  "id": "KP40Z",
+  "version": "2.0",
+  "title": "Carpal tunnel release",
+  "patient_description": "A carpal tunnel release is surgery that relieves pressure on the median nerve in your wrist, the nerve affected in carpal tunnel syndrome. Your doctor may recommend it if numbness, tingling, weakness, or pain in your hand hasn't improved with splints, medicine, or injections. Your hand surgeon cuts the tight ligament that forms the roof of the carpal tunnel, giving the nerve more room. The procedure is done as an outpatient with numbing medicine or light sedation and typically takes 15 to 30 minutes. Most patients undergo an open release through a small incision in the palm, but other types such as an endoscopic release using a tiny camera may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgery to cut a wrist ligament and relieve pressure on the main nerve to the hand in carpal tunnel syndrome. Contents include all services provided during the procedure: the professional and facility components and anesthesia. Variants are based on approach (open or endoscopic).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5431",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 11502.31,
+    "facility_carveouts": null,
+    "professional": 810.99,
+    "anesthesia": 63.35,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "29848",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64721",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP401",
+      "name": "Open",
+      "anchor_codes": [
+        {
+          "code": "64721",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP402",
+      "name": "Endoscopic",
+      "anchor_codes": [
+        {
+          "code": "29848",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "29848",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endoscopy, wrist, surgical, with release of transverse carpal ligament"
+    },
+    {
+      "code": "64721",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Neuroplasty and/or transposition; Median nerve at carpal tunnel"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9023792636533625,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7648093733592476,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7835726720890175,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9430376831885633,
+      "description": "General"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8258338476276448,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8258338476276448,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01810",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.794724,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of forearm, wrist, and hand"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "id": "GP05Z",
+  "version": "2.0",
+  "title": "Hernia repair",
+  "patient_description": "A hernia repair is surgery to fix a hernia, which happens when tissue or part of an organ pushes through a weak spot in the muscle wall of your groin or belly. Your doctor may recommend it when a hernia causes a bulge or pain, or when tissue becomes trapped. A general surgeon performs the repair, usually under general anesthesia, through one larger incision (open) or a few small ones with a camera (laparoscopic or robotic). The surgeon moves the tissue back into place and closes or reinforces the weak area, often with surgical mesh, and many people go home the same day. Most patients undergo an open groin hernia repair, but other types such as a laparoscopic groin hernia repair, an abdominal wall hernia repair, or a groin hernia repair for a young child may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers repair of a groin or abdominal wall hernia, such as inguinal, umbilical, or incisional, done open or laparoscopically. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on hernia location, patient age, surgical approach, and whether the hernia is trapped.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gastroenterology",
+  "place_of_service": "outpatient",
+  "shoppability": 3.87,
+  "apc": "5361",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 23302.87,
+    "facility_carveouts": 2235.35,
+    "professional": 876.33,
+    "anesthesia": 147.52,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "49491",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49495",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49505",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49507",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49520",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49521",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49550",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49553",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49591",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49592",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49593",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49594",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49595",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49596",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49613",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49614",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49615",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49616",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49617",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49618",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49650",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49651",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "GP051",
+      "name": "Open groin hernia",
+      "anchor_codes": [
+        {
+          "code": "49505",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49507",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49520",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49521",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49550",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49553",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP053",
+      "name": "Abdominal wall hernia, reducible",
+      "anchor_codes": [
+        {
+          "code": "49591",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49593",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49595",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49613",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49615",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49617",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP054",
+      "name": "Abdominal wall hernia, trapped or strangulated",
+      "anchor_codes": [
+        {
+          "code": "49592",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49594",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49596",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49614",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49616",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49618",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "GP055",
+      "name": "Laparoscopic groin hernia",
+      "anchor_codes": [
+        {
+          "code": "49650",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49651",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "49491",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, initial inguinal hernia, preterm infant (younger than 37 weeks gestation at birth), performed from birth up to 50 weeks postconception age, with or without hydrocelectomy; Reducible"
+    },
+    {
+      "code": "49495",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, initial inguinal hernia, full term infant younger than age 6 months, or preterm infant older than 50 weeks postconception age and younger than age 6 months at the time of surgery, with or without hydrocelectomy; Reducible"
+    },
+    {
+      "code": "49500",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair initial inguinal hernia, age 6 months to younger than 5 years, with or without hydrocelectomy; Reducible"
+    },
+    {
+      "code": "49505",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of reducible inguinal hernia in patient 5+ years"
+    },
+    {
+      "code": "49507",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of incarcerated/strangulated inguinal hernia in ³ 5yo"
+    },
+    {
+      "code": "49520",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair recurrent hernia of inguinal region, reducible, any age"
+    },
+    {
+      "code": "49521",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair recurrent inguinal hernia, any age; Incarcerated or strangulated"
+    },
+    {
+      "code": "49550",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of initial femoral hernia, any approach; Reducible"
+    },
+    {
+      "code": "49553",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of initial femoral hernia, any approach; Incarcerated or strangulated"
+    },
+    {
+      "code": "49591",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of reducible anterior abdominal hernia, any approach, implantation of mesh or prosthesis"
+    },
+    {
+      "code": "49592",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), initial, including implantation of mesh or other prosthesis when performed, total length of defect(s); Less than 3 CM, incarcerated or strangulated"
+    },
+    {
+      "code": "49593",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), initial, including implantation of mesh or other prosthesis when performed, total length of defect(s); 3 CM to 10 CM, reducible"
+    },
+    {
+      "code": "49594",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), initial, including implantation of mesh or other prosthesis when performed, total length of defect(s); 3 CM to 10 CM, incarcerated or strangulated"
+    },
+    {
+      "code": "49595",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), initial, including implantation of mesh or other prosthesis when performed, total length of defect(s); Greater than 10 CM, reducible"
+    },
+    {
+      "code": "49596",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), initial, including implantation of mesh or other prosthesis when performed, total length of defect(s); Greater than 10 CM, incarcerated or strangulated"
+    },
+    {
+      "code": "49613",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), recurrent, including implantation of mesh or other prosthesis when performed, total length of defect(s); Less than 3 CM, reducible"
+    },
+    {
+      "code": "49614",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), recurrent, including implantation of mesh or other prosthesis when performed, total length of defect(s); Less than 3 CM, incarcerated or strangulated"
+    },
+    {
+      "code": "49615",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), recurrent, including implantation of mesh or other prosthesis when performed, total length of defect(s); 3 CM to 10 CM, reducible"
+    },
+    {
+      "code": "49616",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), recurrent, including implantation of mesh or other prosthesis when performed, total length of defect(s); 3 CM to 10 CM, incarcerated or strangulated"
+    },
+    {
+      "code": "49617",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), recurrent, including implantation of mesh or other prosthesis when performed, total length of defect(s); Greater than 10 CM, reducible"
+    },
+    {
+      "code": "49618",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of anterior abdominal hernia(s) (i.e., epigastric, incisional, ventral, umbilical, spigelian), any approach (i.e., open, laparoscopic, robotic), recurrent, including implantation of mesh or other prosthesis when performed, total length of defect(s); Greater than 10 CM, incarcerated or strangulated"
+    },
+    {
+      "code": "49650",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair of hernia through laparoscopic surgical incision"
+    },
+    {
+      "code": "49651",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopic surgical repair of hernia recurrence in inguinal area"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1781",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Mesh (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9696702588128768,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00752",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.596835,
+      "description": "Anesthesia for hernia repairs in upper abdomen; Lumbar and ventral (incisional) hernias and/or wound dehiscence"
+    },
+    {
+      "code": "00830",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.852573,
+      "description": "Anesthesia for hernia repairs in lower abdomen; Not otherwise specified"
+    },
+    {
+      "code": "00834",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.822086,
+      "description": "Anesthesia for hernia repairs in the lower abdomen not otherwise specified, younger than 1 year of age"
+    },
+    {
+      "code": "00836",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.638889,
+      "description": "Anesthesia for hernia repairs in the lower abdomen not otherwise specified, infants younger than 37 weeks gestational age at birth and younger than 50 weeks gestational age at time of surgery"
+    },
+    {
+      "code": "00840",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.756719,
+      "description": "Anesthesia for intraperitoneal procedures in lower abdomen including laparoscopy; Not otherwise specified"
+    },
+    {
+      "code": "62322",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.509202,
+      "description": "Injection(s), of diagnostic or therapeutic substance(s) (e.g., anesthetic, antispasmodic, opioid, steroid, other solution), not including neurolytic substances, including needle or catheter placement, interlaminar epidural or subarachnoid, lumbar or sacral (caudal); Without imaging guidance"
+    },
+    {
+      "code": "99100",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.588957,
+      "description": "Anesthesia for patient of extreme age, younger than 1 year and older than 70 (list separately in addition to code for primary anesthesia procedure)"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.555556,
+      "description": "Office or other outpatient visit, established patient; Moderate complexity medical decision making, 30-39 min"
+    },
+    {
+      "code": "99391",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.555556,
+      "description": "Periodic comprehensive preventive medicine reevaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/diagnostic procedures, established patient; Infant (age younger than 1 year)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "BT03Z",
+  "version": "2.0",
+  "title": "Outpatient psychotherapy",
+  "patient_description": "Outpatient psychotherapy is talk therapy you attend at a clinic or office, or by video, and then return home. Your therapist, psychologist, or licensed counselor helps you work through concerns such as depression, anxiety, stress, grief, trauma, or relationship challenges. Sessions typically last about 45 to 60 minutes and are often scheduled weekly or every other week. Together you set goals and practice skills that support change in your daily life. Most patients attend individual or family therapy, but other types such as group therapy may be provided, which could affect your total cost.",
+  "physician_description": "This package covers an outpatient psychotherapy (talk therapy) session for conditions such as depression, anxiety, or posttraumatic stress disorder (PTSD). Contents include the full service, both technical and professional components. Variants are based on session format (group, or individual or family).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Behavioral Health",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5823",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 352.99,
+    "facility_carveouts": null,
+    "professional": 134.59,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "90832",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90834",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90837",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90839",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90846",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90847",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90853",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "BT031",
+      "name": "Group therapy",
+      "anchor_codes": [
+        {
+          "code": "90853",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "BT032",
+      "name": "Individual or family therapy",
+      "anchor_codes": [
+        {
+          "code": "90832",
+          "code_type": "CPT"
+        },
+        {
+          "code": "90834",
+          "code_type": "CPT"
+        },
+        {
+          "code": "90837",
+          "code_type": "CPT"
+        },
+        {
+          "code": "90839",
+          "code_type": "CPT"
+        },
+        {
+          "code": "90846",
+          "code_type": "CPT"
+        },
+        {
+          "code": "90847",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "90832",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Psychotherapy for patient, 30 minutes session time"
+    },
+    {
+      "code": "90834",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "45-minute individual psychotherapy session with patient"
+    },
+    {
+      "code": "90837",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Prolonged face-to-face psychotherapy session, 60 minutes"
+    },
+    {
+      "code": "90839",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Psychotherapy for crisis; First 60 minutes"
+    },
+    {
+      "code": "90846",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Telephone counseling session with family (50 minutes) without patient"
+    },
+    {
+      "code": "90847",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Family psychotherapy session of 50 minutes with all members present"
+    },
+    {
+      "code": "90853",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Group therapy for multiple individuals simultaneously"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

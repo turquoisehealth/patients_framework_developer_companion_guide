@@ -1,0 +1,375 @@
+{
+  "id": "DP05Z",
+  "version": "2.0",
+  "title": "Percutaneous (core needle) biopsy",
+  "patient_description": "A percutaneous (core needle) biopsy is a procedure in which your doctor passes a hollow needle through your skin to take small cylinders of tissue for testing. It is used to find out whether a lump or abnormal area seen on imaging is non-cancerous or cancerous. A radiologist or surgeon typically uses ultrasound or computed tomography (CT) to guide the needle, with numbing medicine and sometimes light sedation. Most biopsies take about 30 to 60 minutes, and you usually go home the same day. Most patients undergo a biopsy of the breast, chest, abdomen, kidney, or muscle, but other types such as a biopsy of a head or neck gland, the spine, or the testis may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a core needle biopsy through the skin, most often of the breast, lung, or another organ or soft tissue. Contents include all services provided during the procedure: the professional and facility components, pathology, labs, and imaging. Variants are based on body site (head and neck gland, breast or trunk organs, spine, or testis).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5072",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 8034.3,
+    "facility_carveouts": null,
+    "professional": 574.14,
+    "anesthesia": null,
+    "lab_pathology": 131.82,
+    "radiology": 213.14
+  },
+  "anchor_codes": [
+    {
+      "code": "19081",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19083",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19085",
+      "code_type": "CPT"
+    },
+    {
+      "code": "20206",
+      "code_type": "CPT"
+    },
+    {
+      "code": "32400",
+      "code_type": "CPT"
+    },
+    {
+      "code": "32408",
+      "code_type": "CPT"
+    },
+    {
+      "code": "42400",
+      "code_type": "CPT"
+    },
+    {
+      "code": "48102",
+      "code_type": "CPT"
+    },
+    {
+      "code": "49180",
+      "code_type": "CPT"
+    },
+    {
+      "code": "50200",
+      "code_type": "CPT"
+    },
+    {
+      "code": "60100",
+      "code_type": "CPT"
+    },
+    {
+      "code": "62267",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19100",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "DP052",
+      "name": "Breast, chest, abdomen, kidney or muscle",
+      "anchor_codes": [
+        {
+          "code": "19081",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19083",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19085",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19100",
+          "code_type": "CPT"
+        },
+        {
+          "code": "20206",
+          "code_type": "CPT"
+        },
+        {
+          "code": "32400",
+          "code_type": "CPT"
+        },
+        {
+          "code": "32408",
+          "code_type": "CPT"
+        },
+        {
+          "code": "48102",
+          "code_type": "CPT"
+        },
+        {
+          "code": "49180",
+          "code_type": "CPT"
+        },
+        {
+          "code": "50200",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "19081",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy, breast, with placement of breast localization device(s) (e.g., clip, metallic pellet), when performed, and imaging of the biopsy specimen, when performed, percutaneous; First lesion, including stereotactic guidance"
+    },
+    {
+      "code": "19083",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy, breast, with placement of breast localization device(s) (e.g., clip, metallic pellet), when performed, and imaging of the biopsy specimen, when performed, percutaneous; First lesion, including ultrasound guidance"
+    },
+    {
+      "code": "19085",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy, breast, with placement of breast localization device(s) (e.g., clip, metallic pellet), when performed, and imaging of the biopsy specimen, when performed, percutaneous; First lesion, including magnetic resonance guidance"
+    },
+    {
+      "code": "20206",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy, muscle, percutaneous needle"
+    },
+    {
+      "code": "32400",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous biopsy, pleura/lung"
+    },
+    {
+      "code": "32408",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Core needle biopsy, lung or mediastinum, percutaneous, including imaging guidance, when performed"
+    },
+    {
+      "code": "42400",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous biopsy, salivary gland"
+    },
+    {
+      "code": "48102",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous biopsy, pancreas"
+    },
+    {
+      "code": "49180",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous biopsy, abdominal mass"
+    },
+    {
+      "code": "50200",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Renal biopsy; Percutaneous, by trocar or needle"
+    },
+    {
+      "code": "60100",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy thyroid, percutaneous core needle"
+    },
+    {
+      "code": "62267",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous biopsy, nucleus pulposus"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Sterile"
+    },
+    {
+      "code": "76942",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8020750753704872,
+      "description": "Ultrasonic guidance for needle placement (e.g., biopsy, aspiration, injection, localization device), imaging supervision and interpretation"
+    },
+    {
+      "code": "77065",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8020750753704872,
+      "description": "Diagnostic mammography with CAD, unilateral workup"
+    },
+    {
+      "code": "88173",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Cytopathology, evaluation of fine needle aspirate; Interpretation and report"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88313",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Special stain including interpretation and report; Group II, all other (e.g., iron, trichrome), except stain for microorganisms, stains for enzyme constituents, or immunocytochemistry and immunohistochemistry"
+    },
+    {
+      "code": "88341",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Immunohistochemistry or immunocytochemistry, per specimen; Each additional single antibody stain procedure (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "88342",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Immunohistochemistry, initial single antibody stain"
+    },
+    {
+      "code": "A4648",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Tissue marker, implantable, any type, each"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5220498457870646,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5220498457870646,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "19100",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy of breast; Percutaneous, needle core, not using imaging guidance (separate procedure)"
+    },
+    {
+      "code": "71045",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.9308,
+      "description": "X-ray of chest for viewing single structure"
+    },
+    {
+      "code": "77012",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.783161,
+      "description": "Computed tomography (CT) guidance for needle placement (e.g., biopsy, aspiration, injection, localization device), radiological supervision and interpretation"
+    },
+    {
+      "code": "85610",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.095293,
+      "description": "Prothrombin time (pt)"
+    },
+    {
+      "code": "87070",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.109091,
+      "description": "Culture, bacterial; Any other source except urine, blood or stool, aerobic, with isolation and presumptive identification of isolates"
+    },
+    {
+      "code": "87205",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.090909,
+      "description": "Smear, primary source with interpretation; Gram or giemsa stain for bacteria, fungi, or cell types"
+    },
+    {
+      "code": "99152",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.612936,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Initial 15 minutes of intraservice time, patient age 5 years or older"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

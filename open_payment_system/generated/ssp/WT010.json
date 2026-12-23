@@ -1,0 +1,108 @@
+{
+  "id": "WT010",
+  "version": "2.0",
+  "title": "Cardiac rehabilitation",
+  "patient_description": "Cardiac rehabilitation is a supervised outpatient program that helps you recover and build strength after a heart attack, heart surgery, a stent procedure, or a diagnosis of heart failure. Your program is led by a team that may include nurses, exercise physiologists, and dietitians, working with your cardiologist. Sessions combine monitored exercise with education on heart-healthy eating, medicines, and managing stress, typically two to three times a week for about 12 weeks. Your heart rate and blood pressure are checked during exercise. Cardiac rehab can help you build confidence, improve fitness, and lower your risk of future heart problems.",
+  "physician_description": "This package covers outpatient cardiac rehabilitation, standard or intensive, with supervised exercise sessions, often with heart monitoring. Contents include all services provided during the procedure: the professional and facility components and labs.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Rehabilitation",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5771",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 383.98,
+    "facility_carveouts": null,
+    "professional": 43.91,
+    "anesthesia": null,
+    "lab_pathology": 27.12,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "93797",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93798",
+      "code_type": "CPT"
+    },
+    {
+      "code": "G0422",
+      "code_type": "HCPCS"
+    },
+    {
+      "code": "G0423",
+      "code_type": "HCPCS"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "93797",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac rehabilitation; Without continuous ECG monitoring"
+    },
+    {
+      "code": "93798",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Physician or other qualified health care professional services for outpatient cardiac rehabilitation; With continuous ECG monitoring (per session)"
+    },
+    {
+      "code": "G0422",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac rehabilitation; Intensive"
+    },
+    {
+      "code": "G0423",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiac rehabilitation; Intensive"
+    },
+    {
+      "code": "80061",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.783939,
+      "description": "Lipid panel (total cholesterol, HDL, triglycerides)"
+    },
+    {
+      "code": "83036",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.752418,
+      "description": "Hemoglobin; Glycosylated (A1C)"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.925532,
+      "description": "Office or other outpatient visit, established patient; Moderate complexity medical decision making, 30-39 min"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

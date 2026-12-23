@@ -1,0 +1,223 @@
+{
+  "id": "R006Z",
+  "version": "2.0",
+  "title": "Echocardiogram",
+  "patient_description": "An echocardiogram is an ultrasound of your heart that uses sound waves to create moving pictures of its chambers, valves, and pumping strength. Your doctor may order it to check for heart murmurs, shortness of breath, chest pain, or to follow a known heart condition. For most echocardiograms, a trained technician (sonographer) moves a small probe with gel across your chest while you lie on your side; the test is painless and uses no radiation. A cardiologist reviews the images and shares results with your doctor. Most patients undergo a transthoracic echocardiogram with Doppler, but other types such as a transthoracic echocardiogram without Doppler or a transesophageal echocardiogram may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an echocardiogram (heart ultrasound), most often a complete study through the chest wall with Doppler blood flow imaging. Contents include the full service, both technical and professional components. Variants are based on approach (through the chest or through the esophagus) and use of Doppler.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.46,
+  "apc": "5524",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2884.25,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 331.04
+  },
+  "anchor_codes": [
+    {
+      "code": "93303",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93304",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93306",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93307",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93308",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93312",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93315",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93350",
+      "code_type": "CPT"
+    },
+    {
+      "code": "93351",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0061",
+      "name": "Transthoracic",
+      "anchor_codes": [
+        {
+          "code": "93303",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93304",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93308",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93350",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93351",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0062",
+      "name": "Doppler transthoracic",
+      "anchor_codes": [
+        {
+          "code": "93306",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93307",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0063",
+      "name": "Transesophageal",
+      "anchor_codes": [
+        {
+          "code": "93312",
+          "code_type": "CPT"
+        },
+        {
+          "code": "93315",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "93303",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiography, congenital cardiac anomalies; Complete"
+    },
+    {
+      "code": "93304",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiography, congenital cardiac anomalies; Follow-up or limited"
+    },
+    {
+      "code": "93306",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiography (tte), complete, with 2d, m-mode, spectral doppler, and color flow doppler"
+    },
+    {
+      "code": "93307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiography, complete, without doppler"
+    },
+    {
+      "code": "93308",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiography, limited or follow-up"
+    },
+    {
+      "code": "93312",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transesophageal echocardiography (tee) for congenital cardiac anomalies; Complete"
+    },
+    {
+      "code": "93315",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transesophageal echocardiography (tee) for congenital cardiac anomalies; Complete"
+    },
+    {
+      "code": "93350",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiogram (tte) performed during a cardiovascular stress test"
+    },
+    {
+      "code": "93351",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transthoracic echocardiogram (tte) performed during a cardiovascular stress test; With monitoring & supervision"
+    },
+    {
+      "code": "93320",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Doppler echocardiography, pulsed or continuous wave, spectral display"
+    },
+    {
+      "code": "93321",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Doppler echocardiography, follow-up or limited study"
+    },
+    {
+      "code": "93325",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Doppler echocardiography color flow velocity mapping"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

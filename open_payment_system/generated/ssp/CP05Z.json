@@ -1,0 +1,233 @@
+{
+  "id": "CP05Z",
+  "version": "2.0",
+  "title": "Pacemaker insertion",
+  "patient_description": "A pacemaker insertion is a procedure to place a small device that helps your heart keep a steady rhythm when it beats too slowly or pauses. Your cardiologist or electrophysiologist performs it in a cardiac procedure lab, usually with numbing medicine and sedation. Thin wires (leads) are guided through a vein into your heart and connected to a device placed under the skin of your upper chest, which is tested and programmed to your needs. Your care team monitors your heart rhythm throughout. Most patients undergo a permanent transvenous pacemaker insertion, but other types such as a temporary pacing wire, placement of new leads only, or a newer emerging technology may be performed, which could affect your total cost.",
+  "physician_description": "This package covers insertion of a pacemaker or pacing lead, most often a permanent pacemaker placed through a vein for a slow heart rhythm. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. The cost of the implant is carved out by default. Variants are based on device type (temporary pacing wire, lead only, permanent transvenous pacemaker, or newer technology).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 3.92,
+  "apc": "5223",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 35172.19,
+    "facility_carveouts": 5648.94,
+    "professional": 860.29,
+    "anesthesia": 3.74,
+    "lab_pathology": null,
+    "radiology": 54.28
+  },
+  "anchor_codes": [
+    {
+      "code": "33206",
+      "code_type": "CPT"
+    },
+    {
+      "code": "33207",
+      "code_type": "CPT"
+    },
+    {
+      "code": "33208",
+      "code_type": "CPT"
+    },
+    {
+      "code": "33216",
+      "code_type": "CPT"
+    },
+    {
+      "code": "33217",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "CP052",
+      "name": "Permanent lead-only pacemaker",
+      "anchor_codes": [
+        {
+          "code": "33216",
+          "code_type": "CPT"
+        },
+        {
+          "code": "33217",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "CP053",
+      "name": "Permanent transvenous pacemaker",
+      "anchor_codes": [
+        {
+          "code": "33206",
+          "code_type": "CPT"
+        },
+        {
+          "code": "33207",
+          "code_type": "CPT"
+        },
+        {
+          "code": "33208",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "33206",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.8342511013215859,
+      "description": "Pacemaker insertion with atrial electrode only; Epicardial electrode insertion; Temporary pacemaker codes; Single/dual transvenous lead insertion (without generator)"
+    },
+    {
+      "code": "33207",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Permanent pacemaker insertion/replacement with transvenous ventricular electrodes"
+    },
+    {
+      "code": "33208",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Insertion of transvenous permanent pacemaker with atrial and ventricular leads"
+    },
+    {
+      "code": "33216",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Pacemaker insertion with atrial electrode only; Epicardial electrode insertion; Temporary pacemaker codes; Single/dual transvenous lead insertion (without generator)"
+    },
+    {
+      "code": "33217",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Pacemaker insertion with atrial electrode only; Epicardial electrode insertion; Temporary pacemaker codes; Single/dual transvenous lead insertion (without generator)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8316201664219285,
+      "description": "General"
+    },
+    {
+      "code": "71045",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "X-ray of chest for viewing single structure"
+    },
+    {
+      "code": "93005",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8055555555555556,
+      "description": "Electrocardiogram, routine ECG; Tracing only"
+    },
+    {
+      "code": "C1785",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Pacemaker, dual chamber, rate-responsive (implantable)"
+    },
+    {
+      "code": "C1786",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Pacemaker, single chamber, rate-responsive (implantable)"
+    },
+    {
+      "code": "C1898",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Lead, pacemaker, other than transvenous vdd single pass"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00530",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.636364,
+      "description": "Anesthesia for permanent transvenous pacemaker insertion"
+    },
+    {
+      "code": "93010",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.54989,
+      "description": "Electrocardiogram, routine ECG; Interpretation & report only"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "id": "EE02Z",
+  "version": "2.0",
+  "title": "Cut or wound repair (stitches)",
+  "patient_description": "A cut or wound repair is a procedure to clean and close an open injury in your skin so it can heal. It is used for cuts and lacerations from accidents, falls, or other injuries, and for wounds that have opened back up. A doctor or other clinician numbs the area with an injection, cleans and rinses the wound, and closes it with stitches, staples, or skin glue, and you may generally feel pressure. Most repairs are done in an emergency department, urgent care, or clinic and typically take 15 to 60 minutes. Most patients undergo a shallow wound repair (skin layer only), but other types such as a deeper wound stitched in layers or a complex repair with reshaping or extra tissue work may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers repair of a cut or open wound with stitches, staples, or skin glue. Contents include the full service, both technical and professional components. Variants are based on repair depth and complexity (skin layer only, layered, or complex).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Emergency / Trauma",
+  "place_of_service": "outpatient",
+  "shoppability": 1.52,
+  "apc": "5051",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1337.91,
+    "facility_carveouts": null,
+    "professional": 242.91,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "12001",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12002",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12004",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12005",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12006",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12011",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12013",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12014",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12015",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12031",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12032",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12034",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12035",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12036",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12041",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12042",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12044",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12045",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12051",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12052",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12053",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12054",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13131",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12020",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12021",
+      "code_type": "CPT"
+    },
+    {
+      "code": "12037",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13100",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13101",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13120",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13121",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13132",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13151",
+      "code_type": "CPT"
+    },
+    {
+      "code": "13152",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "EE021",
+      "name": "Shallow wound (skin layer only)",
+      "anchor_codes": [
+        {
+          "code": "12001",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12002",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12004",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12005",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12006",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12011",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12013",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12014",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12015",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12020",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12021",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "EE022",
+      "name": "Deeper wound (stitched in layers)",
+      "anchor_codes": [
+        {
+          "code": "12031",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12032",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12034",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12035",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12036",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12037",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12041",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12042",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12044",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12045",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12051",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12052",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12053",
+          "code_type": "CPT"
+        },
+        {
+          "code": "12054",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "EE023",
+      "name": "Complex repair (reshaping or extra tissue work)",
+      "anchor_codes": [
+        {
+          "code": "13100",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13101",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13120",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13121",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13131",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13132",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13151",
+          "code_type": "CPT"
+        },
+        {
+          "code": "13152",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "12001",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair, trunk/extremities, <=2.5cm"
+    },
+    {
+      "code": "12002",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of scalp, neck, axillae, external genitalia, trunk and/or extremities (including hands and feet); 2.6 CM to 7.5 CM"
+    },
+    {
+      "code": "12004",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of scalp, neck, axillae, external genitalia, trunk and/or extremities (including hands and feet); 7.6 CM to 12.5 CM"
+    },
+    {
+      "code": "12005",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of scalp, neck, axillae, external genitalia, trunk and/or extremities (including hands and feet); 12.6 CM to 20.0 CM"
+    },
+    {
+      "code": "12006",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of scalp, neck, axillae, external genitalia, trunk and/or extremities (including hands and feet); 20.1 CM to 30.0 CM"
+    },
+    {
+      "code": "12011",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair, face/ears/eyelids, <=2.5cm"
+    },
+    {
+      "code": "12013",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 2.6 CM to 5.0 CM"
+    },
+    {
+      "code": "12014",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 5.1 CM to 7.5 CM"
+    },
+    {
+      "code": "12015",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Simple repair of superficial wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 7.6 CM to 12.5 CM"
+    },
+    {
+      "code": "12031",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 2.5 CM or less"
+    },
+    {
+      "code": "12032",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 2.6 CM to 7.5 CM"
+    },
+    {
+      "code": "12034",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 7.6 CM to 12.5 CM"
+    },
+    {
+      "code": "12035",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 12.6 CM to 20.0 CM"
+    },
+    {
+      "code": "12036",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 20.1 CM to 30.0 CM"
+    },
+    {
+      "code": "12041",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of neck, hands, feet and/or external genitalia; 2.5 CM or less"
+    },
+    {
+      "code": "12042",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of neck, hands, feet and/or external genitalia; 2.6 CM to 7.5 CM"
+    },
+    {
+      "code": "12044",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of neck, hands, feet and/or external genitalia; 7.6 CM to 12.5 CM"
+    },
+    {
+      "code": "12045",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of neck, hands, feet and/or external genitalia; 12.6 CM to 20.0 CM"
+    },
+    {
+      "code": "12051",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 2.5 CM or less"
+    },
+    {
+      "code": "12052",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 2.6 CM to 5.0 CM"
+    },
+    {
+      "code": "12053",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 5.1 CM to 7.5 CM"
+    },
+    {
+      "code": "12054",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, intermediate, wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 7.6 CM to 12.5 CM"
+    },
+    {
+      "code": "13131",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, forehead, cheeks, chin, mouth, neck, axillae, genitalia, hands and/or feet; 1.1 CM to 2.5 CM"
+    },
+    {
+      "code": "12020",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Treatment of superficial wound dehiscence; Simple closure"
+    },
+    {
+      "code": "12021",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Treatment of superficial wound dehiscence; With packing"
+    },
+    {
+      "code": "12037",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 0.571429,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); Over 30.0 CM"
+    },
+    {
+      "code": "13100",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, trunk; 1.1 CM to 2.5 CM"
+    },
+    {
+      "code": "13101",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, trunk; 2.6 CM to 7.5 CM"
+    },
+    {
+      "code": "13120",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, scalp, arms, and/or legs; 1.1 CM to 2.5 CM"
+    },
+    {
+      "code": "13121",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, scalp, arms, and/or legs; 2.6 CM to 7.5 CM"
+    },
+    {
+      "code": "13132",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, forehead, cheeks, chin, mouth, neck, axillae, genitalia, hands and/or feet; 2.6 CM to 7.5 CM"
+    },
+    {
+      "code": "13151",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, eyelids, nose, ears and/or lips; 1.1 CM to 2.5 CM"
+    },
+    {
+      "code": "13152",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Repair, complex, eyelids, nose, ears and/or lips; 2.6 CM to 7.5 CM"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

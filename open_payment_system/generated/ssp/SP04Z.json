@@ -1,0 +1,249 @@
+{
+  "id": "SP04Z",
+  "version": "2.0",
+  "title": "Hysteroscopy",
+  "patient_description": "A hysteroscopy is a procedure in which your gynecologist passes a thin, lighted camera (hysteroscope) through your vagina and cervix to look inside your uterus. It may be used to find the cause of abnormal bleeding, fertility problems, or repeated miscarriage, and to treat growths such as polyps or fibroids. It is done in a clinic or outpatient surgery center with numbing medicine, sedation, or anesthesia, and typically takes 15 to 60 minutes. No cuts on your belly are needed, and most people go home the same day. Most patients undergo a diagnostic hysteroscopy, or one with a biopsy or polyp removal, but other types such as hysteroscopy with ablation or fibroid or scar tissue removal may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a scope exam of the inside of the uterus (hysteroscopy), often with a biopsy, polyp removal, or treatment. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. Variants are based on the most advanced procedure performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gynecology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5414",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 18378.39,
+    "facility_carveouts": null,
+    "professional": 635.07,
+    "anesthesia": 89.74,
+    "lab_pathology": 84.59,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "58555",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58558",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58559",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58560",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58561",
+      "code_type": "CPT"
+    },
+    {
+      "code": "58563",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "SP041",
+      "name": "Diagnostic, or with biopsy or polyp removal",
+      "anchor_codes": [
+        {
+          "code": "58555",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58558",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "SP042",
+      "name": "with treatment (ablation, fibroid or scar tissue removal)",
+      "anchor_codes": [
+        {
+          "code": "58559",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58560",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58561",
+          "code_type": "CPT"
+        },
+        {
+          "code": "58563",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "58555",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Diagnostic hysteroscopy"
+    },
+    {
+      "code": "58558",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Surgical hysteroscopy with biopsy, polypectomy, and d&c"
+    },
+    {
+      "code": "58559",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hysteroscopy, surgical; With lysis of intrauterine adhesions (any method)"
+    },
+    {
+      "code": "58560",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hysteroscopy, surgical; With division or resection of intrauterine septum (any method)"
+    },
+    {
+      "code": "58561",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hysteroscopy with endoscopic resection of uterine leiomyomata"
+    },
+    {
+      "code": "58563",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Surgical hysteroscopy with endometrial ablation"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9976139252884804,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434056978942564,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "81025",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6461568550752983,
+      "description": "Urine pregnancy test, by visual color comparison"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8677162787665428,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9642675532955213,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9642675532955213,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9642675532955213,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9642675532955213,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9642675532955213,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9642675532955213,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00952",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.997011,
+      "description": "Anesthesia for vaginal procedures (including biopsy of labia, vagina, cervix or endometrium); Hysteroscopy and/or hysterosalpingography"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

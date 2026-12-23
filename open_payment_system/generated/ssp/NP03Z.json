@@ -1,0 +1,239 @@
+{
+  "id": "NP03Z",
+  "version": "2.0",
+  "title": "SNS device insertion",
+  "patient_description": "Sacral nerve stimulation (SNS) device insertion is a procedure to implant a small device that sends mild electrical pulses to the sacral nerves near your tailbone, which help control your bladder and bowel. Your doctor may recommend it for overactive bladder, urinary retention, or bowel leakage when other treatments haven't helped enough. A urologist, urogynecologist, or colorectal surgeon places a thin wire (lead) near the nerves and, if a trial works well, connects it to a small battery under the skin of your upper buttock. Your care team programs the device to your needs. Most patients undergo electrode (lead) implantation, but other types such as pulse generator implantation, revision or removal, or a newer emerging technology may be performed, which could affect your total cost.",
+  "physician_description": "This package covers outpatient placement of a sacral nerve stimulator for bladder or bowel control, from lead placement and battery insertion to revision or removal. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. The cost of the implant is carved out by default. Variants are based on the step performed (lead placement, battery insertion, revision or removal, or newer technology).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Neurology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.07,
+  "apc": "5464",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 8031.98,
+    "facility_carveouts": 13658.54,
+    "professional": 734.4,
+    "anesthesia": 90.18,
+    "lab_pathology": null,
+    "radiology": 21.79
+  },
+  "anchor_codes": [
+    {
+      "code": "64561",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64581",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64585",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64590",
+      "code_type": "CPT"
+    },
+    {
+      "code": "64595",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "NP031",
+      "name": "Revision / removal",
+      "anchor_codes": [
+        {
+          "code": "64585",
+          "code_type": "CPT"
+        },
+        {
+          "code": "64595",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NP032",
+      "name": "Implantation, electrode array",
+      "anchor_codes": [
+        {
+          "code": "64561",
+          "code_type": "CPT"
+        },
+        {
+          "code": "64581",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NP034",
+      "name": "Implantation, pulse generator / definitive",
+      "anchor_codes": [
+        {
+          "code": "64590",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "64561",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous implantation of neurostimulator electrode array; Sacral nerve (transforaminal placement), including image guidance, if performed"
+    },
+    {
+      "code": "64581",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Open implantation of neurostimulator electrode array; Sacral nerve (transforaminal placement)"
+    },
+    {
+      "code": "64585",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision or removal of peripheral neurostimulator electrode array"
+    },
+    {
+      "code": "64590",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Surgical insertion/replacement of a neurostimulator pulse generator"
+    },
+    {
+      "code": "64595",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision or removal of peripheral or gastric neurostimulator pulse generator or receiver"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9867137355584082,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9446726572528883,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9931322207958921,
+      "description": "General"
+    },
+    {
+      "code": "C1778",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Lead, neurostimulator (implantable)"
+    },
+    {
+      "code": "C1897",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Lead, neurostimulator test kit (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9423620025673941,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9423620025673941,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9423620025673941,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9423620025673941,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9423620025673941,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00300",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.851529,
+      "description": "Anesthesia for all procedures on the integumentary system, muscles and nerves of head, neck, and posterior trunk, not otherwise specified"
+    },
+    {
+      "code": "00630",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.926702,
+      "description": "Anesthesia for procedures in lumbar region; Not otherwise specified"
+    },
+    {
+      "code": "76000",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.544503,
+      "description": "Fluoroscopy (separate procedure), up to 1 hour physician or other qualified health care professional time"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

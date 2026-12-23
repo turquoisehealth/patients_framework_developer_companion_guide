@@ -1,0 +1,184 @@
+{
+  "id": "R0020",
+  "version": "2.0",
+  "title": "CT angiogram (non-cardiac)",
+  "patient_description": "A CT angiogram or heart CT scan is an imaging test that uses X-rays and a computer to create detailed pictures of your blood vessels or heart. Your doctor may order it to check for narrowed or blocked arteries, aneurysms (bulging vessels), or blood clots, to look at your heart's structure, or to measure calcium buildup in your heart arteries. A radiologic technologist positions you on the scanner table and, for most scans, places a small IV line in your arm to give contrast dye. The scan typically takes a few minutes, and a radiologist reviews the images for your doctor. Most patients undergo a non-cardiac CT angiogram, but other types such as a coronary or cardiac CT angiogram or a calcium score may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a computed tomography angiogram (CTA) of blood vessels outside the heart, most often in the chest, abdomen and pelvis, or head. Contents include all services provided during the procedure: the professional and facility components, labs, and imaging.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 1.0,
+  "apc": "5571",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 4661.86,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": 23.28,
+    "radiology": 426.68
+  },
+  "anchor_codes": [
+    {
+      "code": "70496",
+      "code_type": "CPT"
+    },
+    {
+      "code": "70498",
+      "code_type": "CPT"
+    },
+    {
+      "code": "71275",
+      "code_type": "CPT"
+    },
+    {
+      "code": "72191",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73206",
+      "code_type": "CPT"
+    },
+    {
+      "code": "73706",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74174",
+      "code_type": "CPT"
+    },
+    {
+      "code": "74175",
+      "code_type": "CPT"
+    },
+    {
+      "code": "75635",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "70496",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CT angiography, head, with contrast material(s)"
+    },
+    {
+      "code": "70498",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) angiography, neck, with contrast material(s), including noncontrast images, if performed, and image postprocessing"
+    },
+    {
+      "code": "71275",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CTA chest, noncoronary, with contrast"
+    },
+    {
+      "code": "72191",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CTA pelvis, with contrast, including noncontrast images"
+    },
+    {
+      "code": "73206",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) angiography, upper extremity, with contrast material(s), including noncontrast images, if performed, and image postprocessing"
+    },
+    {
+      "code": "73706",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ctalower extremity with contrast material"
+    },
+    {
+      "code": "74174",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) angiography, abdomen and pelvis, with contrast material(s), including noncontrast images, if performed, and image postprocessing"
+    },
+    {
+      "code": "74175",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Computed tomographic (CT) angiography, abdomen, with contrast material(s), including noncontrast images, if performed, and image postprocessing"
+    },
+    {
+      "code": "75635",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "CTA aorto-iliofemoral runoff, no contrast"
+    },
+    {
+      "code": "84484",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6411996490586277,
+      "description": "Troponin, quantitative"
+    },
+    {
+      "code": "85025",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6411996490586277,
+      "description": "CBC with automated differential WBC count"
+    },
+    {
+      "code": "93005",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.3832011619507628,
+      "description": "Electrocardiogram, routine ECG; Tracing only"
+    },
+    {
+      "code": "Q9967",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.727334519672248,
+      "description": "Low osmolar contrast material, 300-399 MG/ML iodine concentration, per ML"
+    },
+    {
+      "code": "93010",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.644467,
+      "description": "Electrocardiogram, routine ECG; Interpretation & report only"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

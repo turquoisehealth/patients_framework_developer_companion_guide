@@ -1,0 +1,80 @@
+{
+  "id": "CP120",
+  "version": "2.0",
+  "title": "AV node ablation",
+  "patient_description": "An atrioventricular (AV) node ablation is a procedure to control a fast, irregular heart rhythm, usually atrial fibrillation, that hasn't responded well to other treatments. Your electrophysiologist guides a thin tube (catheter) through a vein in your groin to your heart and uses energy to block the AV node, the relay point that passes electrical signals from the upper to the lower chambers. Because this stops the fast signals from reaching the lower chambers, a pacemaker is placed to keep your heartbeat steady. The procedure takes place in a cardiac procedure lab with sedation or anesthesia. Many people notice their symptoms ease once their heart rate is controlled.",
+  "physician_description": "This package covers catheter ablation of the atrioventricular (AV) node to control a fast heart rate, usually in a patient with a pacemaker. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Cardiac & Vascular",
+  "place_of_service": "outpatient",
+  "shoppability": 2.5,
+  "apc": "5212",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 25133.76,
+    "facility_carveouts": null,
+    "professional": 1053.61,
+    "anesthesia": 186.73,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "93650",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "93650",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Intracardiac catheter ablation of atrioventricular node function, atrioventricular conduction for creation of complete heart block, with or without temporary pacemaker placement"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7887372013651878,
+      "description": "General"
+    },
+    {
+      "code": "C1894",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Introducer/sheath, other than guiding, other than intracardiac electrophysiological, non-laser"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9590443686006825,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00537",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.517879,
+      "description": "Anesthesia for cardiac electrophysiologic procedures including radiofrequency ablation"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

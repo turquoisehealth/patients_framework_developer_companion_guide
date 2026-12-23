@@ -1,0 +1,249 @@
+{
+  "id": "VP01Z",
+  "version": "2.0",
+  "title": "Cataract surgery",
+  "patient_description": "Cataract surgery is an outpatient procedure to remove the cloudy natural lens of your eye (a cataract) and replace it with a clear artificial lens (intraocular lens). Your ophthalmologist performs it in a surgery center, usually with numbing eye drops and light sedation, so you stay awake but relaxed. Through a tiny opening, your surgeon breaks up and removes the cloudy lens, then places the new lens. The surgery typically takes about 15 to 30 minutes, and you go home the same day. Most patients undergo a standard cataract extraction, but other types such as cataract surgery with a glaucoma drainage stent (minimally invasive glaucoma surgery, or MIGS) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers outpatient cataract surgery, most often standard cataract removal with a lens implant. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on whether glaucoma treatment is performed at the same time.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ophthalmology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5491",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 11239.58,
+    "facility_carveouts": 1251.29,
+    "professional": 856.56,
+    "anesthesia": 56.02,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "66940",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66982",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66983",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66984",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66988",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66989",
+      "code_type": "CPT"
+    },
+    {
+      "code": "66991",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "VP011",
+      "name": "Cataract removal (with or without lens implant)",
+      "anchor_codes": [
+        {
+          "code": "66940",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66982",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66983",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66984",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "VP012",
+      "name": "with glaucoma treatment (stent or laser)",
+      "anchor_codes": [
+        {
+          "code": "66988",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66989",
+          "code_type": "CPT"
+        },
+        {
+          "code": "66991",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "66940",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal of lens material, pars plana approach; Intracapsular cataract extraction with IOL; Cataract removal with insertion of intraocular aqueous drainage device"
+    },
+    {
+      "code": "66982",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Complex extracapsular cataract removal with insertion of IOL"
+    },
+    {
+      "code": "66983",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal of lens material, pars plana approach; Intracapsular cataract extraction with IOL; Cataract removal with insertion of intraocular aqueous drainage device"
+    },
+    {
+      "code": "66984",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Extracapsular cataract removal with intraocular lens insertion"
+    },
+    {
+      "code": "66988",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Extracapsular cataract removal with insertion of intraocular lens prosthesis (1 stage procedure), manual or mechanical technique (e.g., irrigation and aspiration or phacoemulsification); With endoscopic cyclophotocoagulation"
+    },
+    {
+      "code": "66989",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Extracapsular cataract removal with insertion of intraocular lens prosthesis (1-stage procedure), manual or mechanical technique (e.g., irrigation and aspiration or phacoemulsification), complex, requiring devices or techniques not generally used in routine cataract surgery (e.g., iris expansion device, suture support for intraocular lens, or primary posterior capsulorrhexis) or performed on patients in the amblyogenic developmental stage; With insertion of intraocular (e.g., trabecular meshwork, supraciliary, suprachoroidal) anterior segment aqueous drainage device, without extraocular reservoir, internal approach, one or more"
+    },
+    {
+      "code": "66991",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cataract removal with insertion of intraocular aqueous drainage device (migs,"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9686432821842463,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8851469056748558,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8368678551938288,
+      "description": "General"
+    },
+    {
+      "code": "C1783",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Ocular implant, aqueous drainage assist device"
+    },
+    {
+      "code": "J0171",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9686432821842463,
+      "description": "Injection, adrenalin, epinephrine, 0.1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8792177740495636,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8792177740495636,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "Z7610",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9686432821842463,
+      "description": ""
+    },
+    {
+      "code": "00140",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.894084,
+      "description": "Anesthesia for procedures on eye; Not otherwise specified"
+    },
+    {
+      "code": "00142",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on eye; Lens surgery"
+    },
+    {
+      "code": "99100",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.655172,
+      "description": "Anesthesia for patient of extreme age, younger than 1 year and older than 70 (list separately in addition to code for primary anesthesia procedure)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "id": "PE01Z",
+  "version": "2.0",
+  "title": "Pulmonary function testing",
+  "patient_description": "A pulmonary function test is a group of non-invasive breathing tests that measure how well your lungs work. Your doctor may order one to look into shortness of breath, cough, or wheezing, or to diagnose and monitor conditions such as asthma or chronic obstructive pulmonary disease (COPD). A respiratory therapist or technician coaches you to breathe into a mouthpiece connected to a machine, and the test typically takes about 15 to 60 minutes. A lung specialist (pulmonologist) reviews the results. Most patients undergo spirometry (baseline airflow), but other types such as lung volume testing, exercise testing, an asthma challenge test, or cardiopulmonary exercise testing (CPET) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers breathing tests that measure how well the lungs work, most often spirometry before and after an inhaled medicine. Contents include the full service, both technical and professional components. Variants are based on the type of test (spirometry, lung volumes, exercise testing, asthma challenge, or heart and lung exercise testing).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Pulmonology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.99,
+  "apc": "5723",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 686.98,
+    "facility_carveouts": null,
+    "professional": 73.04,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "94010",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94060",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94070",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94150",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94200",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94375",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94617",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94618",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94621",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94726",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94727",
+      "code_type": "CPT"
+    },
+    {
+      "code": "94728",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "PE011",
+      "name": "Spirometry (baseline airflow)",
+      "anchor_codes": [
+        {
+          "code": "94010",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94060",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94150",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94200",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94375",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PE012",
+      "name": "Lung volumes & mechanics",
+      "anchor_codes": [
+        {
+          "code": "94726",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94727",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94728",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PE013",
+      "name": "Exercise stress testing",
+      "anchor_codes": [
+        {
+          "code": "94618",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PE014",
+      "name": "Asthma challenge test (bronchoprovocation)",
+      "anchor_codes": [
+        {
+          "code": "94070",
+          "code_type": "CPT"
+        },
+        {
+          "code": "94617",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PE015",
+      "name": "Cardiopulmonary exercise testing (CPET)",
+      "anchor_codes": [
+        {
+          "code": "94621",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "94010",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Spirometry, including graphic record, total and timed vital capacity, expiratory flow rate measurement(s), with or without maximal voluntary ventilation"
+    },
+    {
+      "code": "94060",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchodilation responsiveness, spirometry as in 94010, pre- and post-bronchodilator administration"
+    },
+    {
+      "code": "94070",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchospasm provocation evaluation, multiple spirometric determinations as in 94010, with administered agents (e.g., antigen[s], cold air, methacholine)"
+    },
+    {
+      "code": "94150",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Vital capacity, total (separate procedure)"
+    },
+    {
+      "code": "94200",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Maximum breathing capacity, maximal voluntary ventilation"
+    },
+    {
+      "code": "94375",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Respiratory flow volume loop"
+    },
+    {
+      "code": "94617",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Exercise test for bronchospasm, including pre- and post-spirometry and pulse oximetry; With electrocardiographic recording(s)"
+    },
+    {
+      "code": "94618",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Pulmonary stress testing (e.g., 6-minute walk test), including measurement of heart rate, oximetry, and oxygen titration, when performed"
+    },
+    {
+      "code": "94621",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Cardiopulmonary exercise testing, including measurements of minute ventilation, CO2 production, O2 uptake, and electrocardiographic recordings"
+    },
+    {
+      "code": "94726",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Plethysmography for determination of lung volumes and, when performed, airway resistance"
+    },
+    {
+      "code": "94727",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Gas dilution or washout for determination of lung volumes and, when performed, distribution of ventilation and closing volumes"
+    },
+    {
+      "code": "94728",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Airway resistance by oscillometry"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

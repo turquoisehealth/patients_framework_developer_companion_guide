@@ -1,0 +1,176 @@
+{
+  "id": "DP090",
+  "version": "2.0",
+  "title": "Pilonidal cyst excision",
+  "patient_description": "A pilonidal cyst excision is surgery to remove a cyst near the top of the buttock crease, close to the tailbone, that keeps getting infected or painful. These cysts often contain hair and skin debris. A general or colorectal surgeon removes the cyst and surrounding affected tissue under local anesthesia with sedation or general anesthesia. The wound may be closed with stitches or left partly open to heal from the inside out. Removing the cyst can lower the chance of repeat infections.",
+  "physician_description": "This package covers removal of a pilonidal cyst or sinus near the tailbone, from simple excision to more extensive surgery. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5073",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 16570.65,
+    "facility_carveouts": null,
+    "professional": 824.66,
+    "anesthesia": 132.3,
+    "lab_pathology": 35.38,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "11770",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11771",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11772",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "11770",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of pilonidal cyst or sinus; Simple"
+    },
+    {
+      "code": "11771",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of pilonidal cyst or sinus; Extensive"
+    },
+    {
+      "code": "11772",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of pilonidal cyst or sinus; Complicated"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.791828793774319,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "88304",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6606882295719845,
+      "description": "Level III - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9521522373540856,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00300",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on the integumentary system, muscles and nerves of head, neck, and posterior trunk, not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

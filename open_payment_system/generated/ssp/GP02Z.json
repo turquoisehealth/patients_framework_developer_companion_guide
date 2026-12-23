@@ -1,0 +1,195 @@
+{
+  "id": "GP02Z",
+  "version": "2.0",
+  "title": "Cholecystectomy",
+  "patient_description": "A cholecystectomy is surgery to remove the gallbladder, a small organ under the liver that stores bile, most often because of painful gallstones or inflammation. A general surgeon performs it in an operating room under general anesthesia. The surgeon usually uses a few small incisions and a camera (laparoscopic surgery), or a larger incision (open surgery) when needed. You can digest food without a gallbladder because bile flows directly from the liver to the intestine. Most patients undergo a laparoscopic cholecystectomy, but other types such as an open cholecystectomy may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgical removal of the gallbladder (cholecystectomy), most often done laparoscopically through small incisions. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. Variants are based on approach (open or laparoscopic).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gastroenterology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.0,
+  "apc": "5361",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 26229.54,
+    "facility_carveouts": null,
+    "professional": 1291.46,
+    "anesthesia": 164.21,
+    "lab_pathology": 36.0,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "47562",
+      "code_type": "CPT"
+    },
+    {
+      "code": "47563",
+      "code_type": "CPT"
+    },
+    {
+      "code": "47564",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "GP022",
+      "name": "Laparoscopic",
+      "anchor_codes": [
+        {
+          "code": "47562",
+          "code_type": "CPT"
+        },
+        {
+          "code": "47563",
+          "code_type": "CPT"
+        },
+        {
+          "code": "47564",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "47562",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Minimally invasive removal of gallbladder via laparoscope"
+    },
+    {
+      "code": "47563",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopic cholecystectomy with cholangiography"
+    },
+    {
+      "code": "47564",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laparoscopy, surgical; Cholecystectomy with exploration of common duct"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9972925968867948,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "88304",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8564829661790463,
+      "description": "Level III - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9770518291930829,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "00790",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.857723,
+      "description": "Anesthesia for intraperitoneal procedures in upper abdomen including laparoscopy; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

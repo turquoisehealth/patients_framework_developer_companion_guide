@@ -17,7 +17,7 @@ For example, a patient may require a laparoscopic hernia repair:
 ## UCC Machine Readable Data
 
 - JSON: [Structured data listing each SSP and the related Universal Clinical Coverage rules associated with it](./ucc/ssp_ucc.json)
-- CSV: [List of SSPs, including descriptions, categories, and average payment amounts](../open_payment_system/ssps/ssp_list.csv)
+- CSV: [List of SSPs, including descriptions, categories, and average gross charges](../open_payment_system/ssps/ssp_list.csv)
 - CSV: [List of discrete healthcare services and fees associated with each SSP bundle](../open_payment_system/ssps/ssp_contents.csv)
 
 ## Quick Reference List of Universal Clinical Coverage Rule Sets

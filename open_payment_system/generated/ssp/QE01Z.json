@@ -1,0 +1,255 @@
+{
+  "id": "QE01Z",
+  "version": "2.0",
+  "title": "Audiological testing",
+  "patient_description": "An audiological testing visit is a set of tests that measure how well you hear and how your ears are working. Your doctor may recommend it if you notice hearing changes, ringing in your ears, or frequent ear infections, or to follow up on a hearing screening. An audiologist (a hearing specialist) performs the tests in a quiet room or sound booth. You may listen to tones and words through headphones, while other tests place a soft tip in your ear to measure how your eardrum moves. The tests are painless and typically take about 20 to 60 minutes, and your audiologist explains the results. Most patients have a hearing sensitivity test (audiometry and otoacoustic emissions), but other types such as a middle ear function test (tympanometry) may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers outpatient hearing tests, from a single middle ear pressure test to a full hearing evaluation. Contents include all services provided during the visit: the professional and facility components. Variants are based on the most comprehensive test performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Ear, Nose & Throat",
+  "place_of_service": "outpatient",
+  "shoppability": 5.0,
+  "apc": "5721",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 329.9,
+    "facility_carveouts": null,
+    "professional": 142.21,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "92550",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92551",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92552",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92553",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92555",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92557",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92567",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92570",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92582",
+      "code_type": "CPT"
+    },
+    {
+      "code": "92587",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "QE011",
+      "name": "Single test (tympanometry or reflex)",
+      "anchor_codes": [
+        {
+          "code": "92567",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "QE012",
+      "name": "Tympanometry with reflex testing",
+      "anchor_codes": [
+        {
+          "code": "92550",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92570",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "QE013",
+      "name": "Hearing sensitivity test (audiometry and OAE)",
+      "anchor_codes": [
+        {
+          "code": "92551",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92552",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92553",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92555",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92557",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92582",
+          "code_type": "CPT"
+        },
+        {
+          "code": "92587",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "92550",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Tympanometry and reflex threshold measurements"
+    },
+    {
+      "code": "92551",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Screening test, pure tone, air only"
+    },
+    {
+      "code": "92552",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Pure tone audiometry (threshold); Air only"
+    },
+    {
+      "code": "92553",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Pure tone audiometry (threshold); Air and bone"
+    },
+    {
+      "code": "92555",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Speech audiometry threshold"
+    },
+    {
+      "code": "92557",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Comprehensive audiometry threshold evaluation and speech recognition"
+    },
+    {
+      "code": "92567",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Tympanometry (impedance testing)"
+    },
+    {
+      "code": "92570",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Acoustic immittance testing, includes tympanometry (impedance testing), acoustic reflex threshold testing, and acoustic reflex decay testing"
+    },
+    {
+      "code": "92582",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Conditioning play audiometry"
+    },
+    {
+      "code": "92587",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Distortion product evoked otoacoustic emissions, limited"
+    },
+    {
+      "code": "99203",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.588521,
+      "description": "Office or other outpatient visit, new patient; Low complexity medical decision making, 30-44 min"
+    },
+    {
+      "code": "99204",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.544379,
+      "description": "Office or other outpatient visit, new patient; Moderate complexity medical decision making, 45-59 min"
+    },
+    {
+      "code": "99213",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Office or other outpatient visit, established patient; Low complexity medical decision making, 20-29 min"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.567433,
+      "description": "Office or other outpatient visit, established patient; Moderate complexity medical decision making, 30-39 min"
+    },
+    {
+      "code": "99393",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.664037,
+      "description": "Periodic comprehensive preventive medicine reevaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/diagnostic procedures, established patient; Late childhood (age 5 through 11 years)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

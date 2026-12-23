@@ -1,0 +1,4189 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "ssp",
+  "url": "https://open.forpatients.health/fhir/CodeSystem/ssp",
+  "version": "2.0",
+  "name": "StandardServicePackages",
+  "title": "Standard Service Packages (SSP)",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Standard Service Packages (SSP)</p><p>Standard Service Packages bundle the services, materials and fees billed with an anchor procedure code into one code. Child concepts are clinical sub-variants (complexity tiers).</p></div>"
+  },
+  "status": "draft",
+  "experimental": false,
+  "publisher": "Turquoise",
+  "description": "Standard Service Packages bundle the services, materials and fees billed with an anchor procedure code into one code. Child concepts are clinical sub-variants (complexity tiers).",
+  "caseSensitive": true,
+  "valueSet": "https://open.forpatients.health/fhir/ValueSet/ssp-all",
+  "hierarchyMeaning": "is-a",
+  "content": "complete",
+  "count": 318,
+  "property": [
+    {
+      "code": "type",
+      "description": "Level of care: item_service, encounter or episode.",
+      "type": "string"
+    },
+    {
+      "code": "disease-area",
+      "description": "Clinical grouping, e.g. Musculoskeletal.",
+      "type": "string"
+    },
+    {
+      "code": "place-of-service",
+      "description": "outpatient or inpatient.",
+      "type": "string"
+    },
+    {
+      "code": "shoppability",
+      "description": "Turquoise Shoppability score.",
+      "type": "decimal"
+    },
+    {
+      "code": "apc",
+      "description": "CMS Ambulatory Payment Classification, outpatient SSPs.",
+      "type": "string"
+    },
+    {
+      "code": "ms-drg",
+      "description": "CMS MS-DRG, inpatient SSPs.",
+      "type": "string"
+    }
+  ],
+  "concept": [
+    {
+      "code": "AE02Z",
+      "display": "Outpatient clinic visit",
+      "definition": "An outpatient clinic visit is a scheduled appointment with your doctor or another clinician in an office or clinic. During the visit, your clinician reviews your symptoms and history, examines you, and may order tests or adjust your medicines. Visits typically last about 15 to 60 minutes, depending on how many concerns you have and how complex they are. You leave with a care plan and any follow-up steps. Most patients have a moderate-complexity visit, but other types such as a low-complexity or high-complexity visit may be provided, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "General Medicine"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.96
+        },
+        {
+          "code": "apc",
+          "valueString": "5012"
+        }
+      ],
+      "concept": [
+        {
+          "code": "AE021",
+          "display": "Outpatient clinic visit: Low complexity (new or established)"
+        },
+        {
+          "code": "AE022",
+          "display": "Outpatient clinic visit: Moderate complexity (new or established)"
+        },
+        {
+          "code": "AE023",
+          "display": "Outpatient clinic visit: High complexity (new or established)"
+        }
+      ]
+    },
+    {
+      "code": "BE010",
+      "display": "Outpatient psychiatric evaluation",
+      "definition": "An outpatient psychiatric evaluation is a detailed assessment in which a psychiatrist or other mental health professional learns about your emotional and mental health. During the visit, your clinician asks about your symptoms, history, relationships, substance use, and daily life, and may use questionnaires. The visit typically lasts about 60 to 90 minutes in an office or by video, and you go home afterward. Together you discuss a possible diagnosis and treatment options, such as therapy, medicine, or other support. This evaluation is the first step toward care that fits your needs.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Behavioral Health"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5823"
+        }
+      ]
+    },
+    {
+      "code": "BT010",
+      "display": "Electroconvulsive therapy (ECT)",
+      "definition": "Electroconvulsive therapy (ECT) is a treatment in which your psychiatrist passes brief, controlled electrical pulses through your scalp to trigger a short seizure while you are asleep under anesthesia. It is often used for severe depression, bipolar disorder, or catatonia when medicines and therapy have not helped enough, or when symptoms need to improve quickly. Each session takes about 5 to 10 minutes of treatment time, with your anesthesia team monitoring you throughout. Treatments are usually given two or three times a week for a series of about 6 to 12 sessions. Many people notice their symptoms improve over the course of treatment.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Behavioral Health"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5724"
+        }
+      ]
+    },
+    {
+      "code": "BT03Z",
+      "display": "Outpatient psychotherapy",
+      "definition": "Outpatient psychotherapy is talk therapy you attend at a clinic or office, or by video, and then return home. Your therapist, psychologist, or licensed counselor helps you work through concerns such as depression, anxiety, stress, grief, trauma, or relationship challenges. Sessions typically last about 45 to 60 minutes and are often scheduled weekly or every other week. Together you set goals and practice skills that support change in your daily life. Most patients attend individual or family therapy, but other types such as group therapy may be provided, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Behavioral Health"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5823"
+        }
+      ],
+      "concept": [
+        {
+          "code": "BT031",
+          "display": "Outpatient psychotherapy: Group therapy"
+        },
+        {
+          "code": "BT032",
+          "display": "Outpatient psychotherapy: Individual or family therapy"
+        }
+      ]
+    },
+    {
+      "code": "CE01Z",
+      "display": "Heart rhythm (electrophysiology) study",
+      "definition": "A heart rhythm (electrophysiology) study is a test that maps your heart's electrical signals to find the cause of an abnormal heart rhythm. Your electrophysiologist performs it in a cardiac procedure lab, guiding thin, flexible tubes (catheters) through a vein in your groin to your heart. If a problem area is found, it can often be treated in the same procedure with catheter ablation, which uses heat or cold to block the faulty signal. You typically receive numbing medicine and sedation, so you generally feel pressure rather than pain. Most patients undergo catheter ablation for atrial fibrillation (AFib), but other types such as a diagnostic study with no ablation or catheter ablation for supraventricular tachycardia (SVT) or ventricular tachycardia (VT) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.47
+        },
+        {
+          "code": "apc",
+          "valueString": "5213"
+        }
+      ],
+      "concept": [
+        {
+          "code": "CE011",
+          "display": "Heart rhythm (electrophysiology) study: Diagnostic electrophysiology study with no ablation"
+        },
+        {
+          "code": "CE012",
+          "display": "Heart rhythm (electrophysiology) study: Catheter ablation for SVT or ventricular tachycardia (VT)"
+        },
+        {
+          "code": "CE013",
+          "display": "Heart rhythm (electrophysiology) study: Catheter ablation for atrial fibrillation (AFib)"
+        }
+      ]
+    },
+    {
+      "code": "CE02Z",
+      "display": "Cardiac function testing",
+      "definition": "A cardiac function testing visit checks how your heart's electrical system and pumping respond at rest or during exercise. Your doctor may order it if you have chest pain, palpitations, shortness of breath, or dizziness, or before surgery. A technician places small sticky pads (electrodes) on your chest to record your heart's activity with an electrocardiogram (ECG), which typically takes 5 to 10 minutes. A cardiologist reviews the results, and you can usually return to normal activities right away. Most patients undergo an ECG, but other types such as a cardiac stress test may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.58
+        },
+        {
+          "code": "apc",
+          "valueString": "5733"
+        }
+      ],
+      "concept": [
+        {
+          "code": "CE021",
+          "display": "Cardiac function testing: ECG"
+        },
+        {
+          "code": "CE022",
+          "display": "Cardiac function testing: Cardiac stress test"
+        }
+      ]
+    },
+    {
+      "code": "CP010",
+      "display": "Cardiac biopsy",
+      "definition": "A cardiac biopsy is a procedure to remove a few tiny samples of heart muscle so they can be examined under a microscope. Your doctor may recommend it to diagnose inflammation of the heart muscle (myocarditis), certain heart muscle diseases, or to check for rejection after a heart transplant. A cardiologist performs it in a cardiac catheterization lab, guiding a thin tube with a small biopsy tool through a vein in your neck or groin to your heart. You are awake with numbing medicine and light sedation, and you generally feel pressure rather than pain. The results help your care team choose the right treatment.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5183"
+        }
+      ]
+    },
+    {
+      "code": "CP020",
+      "display": "Cardiac catheterization",
+      "definition": "A cardiac catheterization is a procedure that guides a thin, flexible tube (catheter) through a blood vessel in your wrist or groin to your heart. Your cardiologist uses it to look for blockages in your heart arteries, measure pressures inside your heart, and check how well your heart and valves work. It takes place in a cardiac catheterization lab while you are awake with numbing medicine and light sedation, and you generally feel pressure rather than pain. Contrast dye and X-ray imaging show your arteries in detail. The results help your care team plan the best treatment for you.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5191"
+        }
+      ]
+    },
+    {
+      "code": "CP040",
+      "display": "Leadless pacemaker insertion",
+      "definition": "A leadless pacemaker insertion is a procedure to place a tiny, self-contained pacemaker directly inside your heart without wires (leads) or a pocket under the skin. Your doctor may recommend it if your heart beats too slowly. Your cardiologist or electrophysiologist performs it in a cardiac procedure lab, guiding the device through a vein in your groin to your heart with X-ray imaging. You typically receive numbing medicine and sedation, and the procedure usually takes about 30 to 60 minutes. Your care team tests the device and monitors your heart rhythm before you go home.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5224"
+        }
+      ]
+    },
+    {
+      "code": "CP05Z",
+      "display": "Pacemaker insertion",
+      "definition": "A pacemaker insertion is a procedure to place a small device that helps your heart keep a steady rhythm when it beats too slowly or pauses. Your cardiologist or electrophysiologist performs it in a cardiac procedure lab, usually with numbing medicine and sedation. Thin wires (leads) are guided through a vein into your heart and connected to a device placed under the skin of your upper chest, which is tested and programmed to your needs. Your care team monitors your heart rhythm throughout. Most patients undergo a permanent transvenous pacemaker insertion, but other types such as a temporary pacing wire, placement of new leads only, or a newer emerging technology may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.92
+        },
+        {
+          "code": "apc",
+          "valueString": "5223"
+        }
+      ],
+      "concept": [
+        {
+          "code": "CP052",
+          "display": "Pacemaker insertion: Permanent lead-only pacemaker"
+        },
+        {
+          "code": "CP053",
+          "display": "Pacemaker insertion: Permanent transvenous pacemaker"
+        }
+      ]
+    },
+    {
+      "code": "CP060",
+      "display": "Pacemaker replacement",
+      "definition": "A pacemaker replacement is a procedure to replace the battery unit (generator) of your existing pacemaker when device checks show it is running low. Your cardiologist or electrophysiologist performs it in a cardiac procedure lab using numbing medicine and sedation. The old generator is removed through a small incision over the device, your existing wires (leads) are tested, and a new generator is connected and programmed. The procedure typically takes about one hour. Most people go home the same day, and your care team continues regular device checks afterward.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5223"
+        }
+      ]
+    },
+    {
+      "code": "CP08Z",
+      "display": "Cardiac rhythm monitor",
+      "definition": "A cardiac rhythm monitor procedure places or removes a small recording device, often called an implantable loop recorder, just under the skin of your chest. The device continuously tracks your heart rhythm, sometimes for up to a few years, to catch irregular beats that shorter tests may miss. Your cardiologist or electrophysiologist inserts it through a tiny incision using numbing medicine, and the procedure usually takes about 15 minutes. You generally feel brief pressure, and you go home the same day. Most patients undergo monitor insertion, but other types such as monitor removal may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5222"
+        }
+      ],
+      "concept": [
+        {
+          "code": "CP081",
+          "display": "Cardiac rhythm monitor: Removal"
+        },
+        {
+          "code": "CP082",
+          "display": "Cardiac rhythm monitor: Insertion"
+        }
+      ]
+    },
+    {
+      "code": "CP10Z",
+      "display": "Varicose vein treatment",
+      "definition": "A varicose vein treatment is an outpatient procedure to close off enlarged, twisted veins in your legs so blood reroutes through healthier veins. Your doctor may recommend it for leg aching, swelling, heaviness, or skin changes caused by veins that don't move blood well. A vein specialist performs it in a clinic, typically using numbing medicine and ultrasound guidance. The treatment usually takes under an hour, and you can typically walk right afterward. Most patients undergo vein ablation, but other types such as sclerotherapy may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5183"
+        }
+      ],
+      "concept": [
+        {
+          "code": "CP101",
+          "display": "Varicose vein treatment: Sclerotherapy"
+        },
+        {
+          "code": "CP102",
+          "display": "Varicose vein treatment: Ablation"
+        }
+      ]
+    },
+    {
+      "code": "CP120",
+      "display": "AV node ablation",
+      "definition": "An atrioventricular (AV) node ablation is a procedure to control a fast, irregular heart rhythm, usually atrial fibrillation, that hasn't responded well to other treatments. Your electrophysiologist guides a thin tube (catheter) through a vein in your groin to your heart and uses energy to block the AV node, the relay point that passes electrical signals from the upper to the lower chambers. Because this stops the fast signals from reaching the lower chambers, a pacemaker is placed to keep your heartbeat steady. The procedure takes place in a cardiac procedure lab with sedation or anesthesia. Many people notice their symptoms ease once their heart rate is controlled.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5212"
+        }
+      ]
+    },
+    {
+      "code": "CP140",
+      "display": "Vascular embolization",
+      "definition": "A vascular embolization is a minimally invasive procedure to block blood flow through a specific blood vessel. Your doctor may recommend it to stop bleeding, shrink a tumor or fibroid, or treat an abnormal vessel such as an aneurysm. An interventional radiologist guides a thin tube (catheter) through a small puncture in your groin or wrist to the target vessel, then releases tiny particles, coils, or other materials to close it. The procedure takes place in an imaging suite with numbing medicine and sedation. Your care team monitors you closely during and after the procedure.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Cardiac & Vascular"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5193"
+        }
+      ]
+    },
+    {
+      "code": "DP02Z",
+      "display": "Cyst aspiration",
+      "definition": "A cyst aspiration is a procedure to drain fluid from a cyst, a closed sac of fluid that can form in the breast, thyroid, kidney, or scrotum, or on an ovary. Your doctor may recommend it when a cyst causes pain, pressure, or swelling, or when the fluid needs to be tested. For most cysts, your doctor numbs the skin and draws the fluid out with a thin needle, often using ultrasound to guide it; this typically takes 15 to 30 minutes, and you may generally feel a brief pinch or pressure. Most patients undergo an organ cyst aspiration with a needle, but other types such as a laparoscopic ovarian cyst procedure may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.87
+        },
+        {
+          "code": "apc",
+          "valueString": "5071"
+        }
+      ],
+      "concept": [
+        {
+          "code": "DP021",
+          "display": "Cyst aspiration: Laparoscopic ovarian cyst"
+        },
+        {
+          "code": "DP022",
+          "display": "Cyst aspiration: Organ cyst aspiration"
+        }
+      ]
+    },
+    {
+      "code": "DP03Z",
+      "display": "Fine needle biopsy",
+      "definition": "A fine needle biopsy, also called fine needle aspiration (FNA), is a procedure in which your doctor uses a very thin needle to collect cells from a lump or abnormal area. It helps find out whether the area is non-cancerous (benign) or cancerous. Your doctor numbs the skin, inserts the needle into the lump, and draws out a small sample, which a pathologist examines under a microscope. You generally feel a brief pinch or pressure, and the procedure typically takes 10 to 30 minutes. Most patients undergo a fine needle aspiration guided by touch, but other types such as an image-guided fine needle aspiration using ultrasound or computed tomography (CT) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.51
+        },
+        {
+          "code": "apc",
+          "valueString": "5071"
+        }
+      ],
+      "concept": [
+        {
+          "code": "DP031",
+          "display": "Fine needle biopsy: Non-guided FNA"
+        },
+        {
+          "code": "DP032",
+          "display": "Fine needle biopsy: Image-guided FNA"
+        }
+      ]
+    },
+    {
+      "code": "DP05Z",
+      "display": "Percutaneous (core needle) biopsy",
+      "definition": "A percutaneous (core needle) biopsy is a procedure in which your doctor passes a hollow needle through your skin to take small cylinders of tissue for testing. It is used to find out whether a lump or abnormal area seen on imaging is non-cancerous or cancerous. A radiologist or surgeon typically uses ultrasound or computed tomography (CT) to guide the needle, with numbing medicine and sometimes light sedation. Most biopsies take about 30 to 60 minutes, and you usually go home the same day. Most patients undergo a biopsy of the breast, chest, abdomen, kidney, or muscle, but other types such as a biopsy of a head or neck gland, the spine, or the testis may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5072"
+        }
+      ],
+      "concept": [
+        {
+          "code": "DP052",
+          "display": "Percutaneous (core needle) biopsy: Breast, chest, abdomen, kidney or muscle"
+        }
+      ]
+    },
+    {
+      "code": "DP06Z",
+      "display": "Skin lesion localization",
+      "definition": "Skin lesion localization is a procedure in which a radiologist uses imaging to mark the exact spot of a small abnormal area, often in the breast, so a surgeon can find and remove it. It is used when the area is too small to feel. After numbing the skin, the radiologist uses ultrasound, magnetic resonance imaging (MRI), stereotactic (3D X-ray), or mammogram guidance to place a thin wire, tiny marker, or seed at the site. You generally feel pressure, and the procedure typically takes 30 to 60 minutes. Most patients undergo localization using ultrasound, MRI, or stereotactic guidance, but other types such as localization using mammogram guidance may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5071"
+        }
+      ],
+      "concept": [
+        {
+          "code": "DP061",
+          "display": "Skin lesion localization: Ultrasound, MRI or stereotactic guidance"
+        },
+        {
+          "code": "DP062",
+          "display": "Skin lesion localization: Mammographic guidance"
+        }
+      ]
+    },
+    {
+      "code": "DP090",
+      "display": "Pilonidal cyst excision",
+      "definition": "A pilonidal cyst excision is surgery to remove a cyst near the top of the buttock crease, close to the tailbone, that keeps getting infected or painful. These cysts often contain hair and skin debris. A general or colorectal surgeon removes the cyst and surrounding affected tissue under local anesthesia with sedation or general anesthesia. The wound may be closed with stitches or left partly open to heal from the inside out. Removing the cyst can lower the chance of repeat infections.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5073"
+        }
+      ]
+    },
+    {
+      "code": "DP11Z",
+      "display": "Skin lesion removal",
+      "definition": "A skin lesion removal is an outpatient procedure to cut out a growth on your skin, such as a mole, cyst, or skin cancer, along with a small border of healthy skin. Your dermatologist or surgeon may recommend it when a growth looks unusual, is changing, or is bothersome. After numbing the area, your doctor removes the growth and closes the wound, often with stitches, typically in 15 to 60 minutes. The tissue is sent to a lab so your care team can confirm what it is. Most patients undergo removal of a small non-cancerous (benign) lesion, but other types such as medium or large benign lesions, or cancerous (malignant) lesions of any size may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.95
+        },
+        {
+          "code": "apc",
+          "valueString": "5071"
+        }
+      ],
+      "concept": [
+        {
+          "code": "DP111",
+          "display": "Skin lesion removal: Benign, small (<2cm)"
+        },
+        {
+          "code": "DP112",
+          "display": "Skin lesion removal: Benign, medium (2-4cm)"
+        },
+        {
+          "code": "DP113",
+          "display": "Skin lesion removal: Benign, large (>4cm)"
+        },
+        {
+          "code": "DP114",
+          "display": "Skin lesion removal: Malignant, small (<2cm)"
+        },
+        {
+          "code": "DP115",
+          "display": "Skin lesion removal: Malignant, medium (2-4cm)"
+        },
+        {
+          "code": "DP116",
+          "display": "Skin lesion removal: Malignant, large (>4cm)"
+        }
+      ]
+    },
+    {
+      "code": "DP130",
+      "display": "Radical tumor resection",
+      "definition": "A radical tumor resection is surgery to remove a cancerous tumor along with a wide border of surrounding tissue, and sometimes nearby muscle or lymph nodes. It is used when a tumor, such as a soft-tissue sarcoma, needs a wide margin to lower the chance of it coming back. A surgical oncologist performs the procedure in a hospital under general anesthesia. The area may be rebuilt with a tissue flap or graft, and you are closely monitored as you recover. Your care team may also plan additional treatment, such as radiation, based on the results.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Dermatology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5073"
+        }
+      ]
+    },
+    {
+      "code": "EE01Z",
+      "display": "Emergency room visit",
+      "definition": "An emergency room visit is care you receive in a hospital emergency department for a sudden or urgent medical problem. An emergency physician and nursing team assess your symptoms, check your vital signs, and decide what testing and treatment you need. Depending on your condition, you may have blood tests, imaging, medicines, or a procedure. The team then sends you home with instructions or admits you to the hospital for more care. Most patients undergo a moderate-complexity visit, but other types such as low, moderate-high, or high complexity visits may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Emergency / Trauma"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5023"
+        }
+      ],
+      "concept": [
+        {
+          "code": "EE011",
+          "display": "Emergency room visit: Low complexity"
+        },
+        {
+          "code": "EE012",
+          "display": "Emergency room visit: Moderate complexity"
+        },
+        {
+          "code": "EE013",
+          "display": "Emergency room visit: Moderate-high complexity"
+        },
+        {
+          "code": "EE014",
+          "display": "Emergency room visit: High complexity"
+        }
+      ]
+    },
+    {
+      "code": "EE02Z",
+      "display": "Cut or wound repair (stitches)",
+      "definition": "A cut or wound repair is a procedure to clean and close an open injury in your skin so it can heal. It is used for cuts and lacerations from accidents, falls, or other injuries, and for wounds that have opened back up. A doctor or other clinician numbs the area with an injection, cleans and rinses the wound, and closes it with stitches, staples, or skin glue, and you may generally feel pressure. Most repairs are done in an emergency department, urgent care, or clinic and typically take 15 to 60 minutes. Most patients undergo a shallow wound repair (skin layer only), but other types such as a deeper wound stitched in layers or a complex repair with reshaping or extra tissue work may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Emergency / Trauma"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.52
+        },
+        {
+          "code": "apc",
+          "valueString": "5051"
+        }
+      ],
+      "concept": [
+        {
+          "code": "EE021",
+          "display": "Cut or wound repair (stitches): Shallow wound (skin layer only)"
+        },
+        {
+          "code": "EE022",
+          "display": "Cut or wound repair (stitches): Deeper wound (stitched in layers)"
+        },
+        {
+          "code": "EE023",
+          "display": "Cut or wound repair (stitches): Complex repair (reshaping or extra tissue work)"
+        }
+      ]
+    },
+    {
+      "code": "EM010",
+      "display": "Critical care (outpatient)",
+      "definition": "Critical care is intensive, hands-on treatment for a life-threatening illness or injury, such as severe breathing problems, shock, or a major heart rhythm problem. In this outpatient setting, it is usually given in the emergency department before you are admitted, transferred, or stabilized. An emergency or critical care physician leads a team that closely monitors your vital signs and gives treatments such as oxygen, fluids, and medicines by vein (IV). The team works to stabilize your condition as quickly and safely as possible.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Emergency / Trauma"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5041"
+        }
+      ]
+    },
+    {
+      "code": "GP01Z",
+      "display": "Appendectomy",
+      "definition": "An appendectomy is surgery to remove the appendix, a small pouch attached to the large intestine, most often because it is inflamed or infected (appendicitis). A general surgeon performs it in an operating room under general anesthesia. The surgeon typically uses a few small incisions and a camera (laparoscopic surgery), or one larger incision (open surgery) when needed. The operation usually takes about one hour, and your care team monitors you closely afterward. Most patients undergo a laparoscopic appendectomy, but other types such as an open appendectomy may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5361"
+        }
+      ],
+      "concept": [
+        {
+          "code": "GP011",
+          "display": "Appendectomy: Open"
+        },
+        {
+          "code": "GP012",
+          "display": "Appendectomy: Laparoscopic"
+        }
+      ]
+    },
+    {
+      "code": "GP02Z",
+      "display": "Cholecystectomy",
+      "definition": "A cholecystectomy is surgery to remove the gallbladder, a small organ under the liver that stores bile, most often because of painful gallstones or inflammation. A general surgeon performs it in an operating room under general anesthesia. The surgeon usually uses a few small incisions and a camera (laparoscopic surgery), or a larger incision (open surgery) when needed. You can digest food without a gallbladder because bile flows directly from the liver to the intestine. Most patients undergo a laparoscopic cholecystectomy, but other types such as an open cholecystectomy may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5361"
+        }
+      ],
+      "concept": [
+        {
+          "code": "GP022",
+          "display": "Cholecystectomy: Laparoscopic"
+        }
+      ]
+    },
+    {
+      "code": "GP03Z",
+      "display": "Colonoscopy",
+      "definition": "A colonoscopy is a procedure in which a gastroenterologist uses a long, thin, flexible camera to look inside your large intestine (colon) and rectum. It is used to screen for colon cancer and to look for causes of bleeding, pain, or changes in bowel habits. You receive sedation, so you are generally relaxed or asleep, and the exam typically takes 30 to 60 minutes. Your doctor can take tissue samples or remove polyps during the same procedure. Most patients undergo a simple diagnostic colonoscopy, but other types such as a colonoscopy with biopsy or endoscopic ultrasound, a simple therapeutic colonoscopy, or one with removal of larger or flat growths (mucosal resection) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5312"
+        }
+      ],
+      "concept": [
+        {
+          "code": "GP031",
+          "display": "Colonoscopy: Diagnostic, simple"
+        },
+        {
+          "code": "GP032",
+          "display": "Colonoscopy: Diagnostic, with endoscopic ultrasound and/or biopsy"
+        },
+        {
+          "code": "GP033",
+          "display": "Colonoscopy: Therapeutic, simple"
+        },
+        {
+          "code": "GP034",
+          "display": "Colonoscopy: Therapeutic, with mucosal resection"
+        }
+      ]
+    },
+    {
+      "code": "GP04Z",
+      "display": "Upper endoscopy (EGD)",
+      "definition": "An upper endoscopy, also called esophagogastroduodenoscopy (EGD), is a procedure in which a gastroenterologist uses a thin, flexible camera to look inside your esophagus, stomach, and the first part of your small intestine. It may be recommended for heartburn, trouble swallowing, belly pain, bleeding, or low blood counts. You receive sedation, so you are generally relaxed or asleep, and the exam typically takes 15 to 30 minutes. Your doctor can take tissue samples or treat problems during the same procedure. Most patients undergo a diagnostic upper endoscopy, with or without biopsy, but other types such as therapeutic endoscopy with treatment, endoscopy with ultrasound, or therapeutic endoscopy with specialized treatment may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.49
+        },
+        {
+          "code": "apc",
+          "valueString": "5301"
+        }
+      ],
+      "concept": [
+        {
+          "code": "GP041",
+          "display": "Upper endoscopy (EGD): Diagnostic, with or without biopsy"
+        },
+        {
+          "code": "GP042",
+          "display": "Upper endoscopy (EGD): Therapeutic endoscopy with treatment"
+        },
+        {
+          "code": "GP043",
+          "display": "Upper endoscopy (EGD): Endoscopy with ultrasound"
+        },
+        {
+          "code": "GP044",
+          "display": "Upper endoscopy (EGD): Therapeutic endoscopy with specialized treatment"
+        }
+      ]
+    },
+    {
+      "code": "GP05Z",
+      "display": "Hernia repair",
+      "definition": "A hernia repair is surgery to fix a hernia, which happens when tissue or part of an organ pushes through a weak spot in the muscle wall of your groin or belly. Your doctor may recommend it when a hernia causes a bulge or pain, or when tissue becomes trapped. A general surgeon performs the repair, usually under general anesthesia, through one larger incision (open) or a few small ones with a camera (laparoscopic or robotic). The surgeon moves the tissue back into place and closes or reinforces the weak area, often with surgical mesh, and many people go home the same day. Most patients undergo an open groin hernia repair, but other types such as a laparoscopic groin hernia repair, an abdominal wall hernia repair, or a groin hernia repair for a young child may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.87
+        },
+        {
+          "code": "apc",
+          "valueString": "5361"
+        }
+      ],
+      "concept": [
+        {
+          "code": "GP051",
+          "display": "Hernia repair: Open groin hernia"
+        },
+        {
+          "code": "GP053",
+          "display": "Hernia repair: Abdominal wall hernia, reducible"
+        },
+        {
+          "code": "GP054",
+          "display": "Hernia repair: Abdominal wall hernia, trapped or strangulated"
+        },
+        {
+          "code": "GP055",
+          "display": "Hernia repair: Laparoscopic groin hernia"
+        }
+      ]
+    },
+    {
+      "code": "GP060",
+      "display": "Image-guided liver biopsy",
+      "definition": "An image-guided liver biopsy is a procedure to take a small sample of liver tissue using a thin needle guided by ultrasound or CT (computed tomography) imaging. It helps your doctor diagnose liver conditions, such as fatty liver disease, hepatitis, or a liver spot, and decide on treatment. A radiologist or liver specialist performs it in an outpatient setting with numbing medicine and often light sedation. The needle part takes only a few seconds, and you are monitored for a few hours afterward. A pathologist examines the sample to guide your care plan.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5072"
+        }
+      ]
+    },
+    {
+      "code": "GP10Z",
+      "display": "Endoscopic retrograde cholangiopancreatography (ERCP)",
+      "definition": "Endoscopic retrograde cholangiopancreatography (ERCP) is a procedure that uses a flexible camera tube (endoscope) and X-rays to examine and treat your bile and pancreatic ducts. Your doctor may recommend it for gallstones stuck in the bile duct, a narrowed duct, or jaundice (yellowing of the skin). A gastroenterologist guides the endoscope through your mouth into your small intestine while you are sedated or asleep, then injects dye to see the ducts. Your care team monitors you closely during and after the procedure, which typically takes 30 to 90 minutes. Most patients undergo a standard ERCP, but other types such as ERCP with stent placement or exchange may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gastroenterology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5303"
+        }
+      ],
+      "concept": [
+        {
+          "code": "GP101",
+          "display": "Endoscopic retrograde cholangiopancreatography (ERCP): Standard ERCP"
+        },
+        {
+          "code": "GP102",
+          "display": "Endoscopic retrograde cholangiopancreatography (ERCP): Stent placement or exchange"
+        }
+      ]
+    },
+    {
+      "code": "HP01Z",
+      "display": "Lymph node biopsy",
+      "definition": "A lymph node biopsy is a procedure to remove some or all of a lymph node so it can be examined under a microscope. Your doctor may recommend it if a lymph node stays swollen, feels hard, or shows changes on imaging, to check for infection, inflammation, or cancer such as lymphoma. A radiologist or surgeon performs the biopsy, often in an outpatient setting with numbing medicine and sometimes sedation. The tissue is sent to a lab (pathology), and your care team reviews the results with you. Most patients undergo a needle biopsy, but other types such as an open surgical biopsy may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Hematology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.25
+        },
+        {
+          "code": "apc",
+          "valueString": "5072"
+        }
+      ],
+      "concept": [
+        {
+          "code": "HP011",
+          "display": "Lymph node biopsy: Needle biopsy"
+        },
+        {
+          "code": "HP012",
+          "display": "Lymph node biopsy: Open"
+        }
+      ]
+    },
+    {
+      "code": "JP02Z",
+      "display": "Outpatient mastectomy",
+      "definition": "An outpatient mastectomy is surgery to remove part or all of the breast tissue to treat or lower the risk of breast cancer, with most people going home the same day. A breast surgeon performs it in a hospital or surgery center while you are asleep under general anesthesia. Depending on your situation, nearby lymph nodes may also be checked or removed. Your care team manages pain, teaches you how to care for any drains, and supports you through recovery. Most patients undergo a partial mastectomy, but other types such as a complete mastectomy may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Oncology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5091"
+        }
+      ],
+      "concept": [
+        {
+          "code": "JP021",
+          "display": "Outpatient mastectomy: Partial"
+        },
+        {
+          "code": "JP022",
+          "display": "Outpatient mastectomy: Complete"
+        }
+      ]
+    },
+    {
+      "code": "KP010",
+      "display": "Arthrocentesis",
+      "definition": "An arthrocentesis is a procedure in which your doctor uses a thin needle to remove fluid from a joint, inject medicine into it, or both. It is often done on the knee, shoulder, hip, elbow, or ankle to relieve pressure from swelling, test fluid for infection or gout, or deliver medicine such as a steroid. An orthopedic, rheumatology, or primary care doctor performs it in a clinic, sometimes using ultrasound to guide the needle. The skin is numbed first, and you may generally feel brief pressure. The procedure typically takes about 15 to 30 minutes, and you go home the same day.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5441"
+        }
+      ]
+    },
+    {
+      "code": "KP03Z",
+      "display": "Cervical disc replacement",
+      "definition": "A cervical disc replacement is surgery to remove a damaged disc in your neck and replace it with an artificial disc designed to keep movement at that level. It may be recommended for neck or arm pain, numbness, or weakness caused by a disc pressing on nerves, as an alternative to fusion for some people. A spine surgeon performs it through a small incision in the front of your neck under general anesthesia, using X-ray imaging to position the implant. Many people go home the same day or the next day. Most patients undergo a total disc replacement, but other types such as revision or removal of an existing artificial disc may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.49
+        },
+        {
+          "code": "apc",
+          "valueString": "5116"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP032",
+          "display": "Cervical disc replacement: Total"
+        }
+      ]
+    },
+    {
+      "code": "KP04Z",
+      "display": "Hip reconstruction / replacement",
+      "definition": "A hip reconstruction or replacement is surgery to repair or replace the parts of your hip joint damaged by arthritis, injury, or other conditions. Depending on the problem, your orthopedic surgeon may reshape the hip socket, replace the ball of the joint, or replace both the ball and socket with artificial parts. The surgery is done in a hospital or surgery center under general or spinal anesthesia and typically takes about one to two hours. Physical therapy usually begins the same day or the next day to help you walk. Most patients undergo a total hip replacement, but other types such as a partial replacement (hemiarthroplasty) or reshaping of the hip socket (acetabuloplasty) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.47
+        },
+        {
+          "code": "apc",
+          "valueString": "5115"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP043",
+          "display": "Hip reconstruction / replacement: Total"
+        },
+        {
+          "code": "KP044",
+          "display": "Hip reconstruction / replacement: Revision"
+        }
+      ]
+    },
+    {
+      "code": "KP06Z",
+      "display": "Knee replacement",
+      "definition": "A knee replacement is surgery to replace the damaged surfaces of your knee joint with metal and plastic parts (an implant). It is used when arthritis or injury causes knee pain and stiffness that limit your daily activities and haven't improved with other treatments. An orthopedic surgeon performs it in a hospital or surgery center under general or spinal anesthesia, and surgery typically takes one to two hours. Your care team manages pain and closely monitors you, and physical therapy usually begins the same day or the next day. Most patients undergo a total knee replacement, but other types such as a partial knee replacement or a revision of an existing knee replacement may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.47
+        },
+        {
+          "code": "apc",
+          "valueString": "5115"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP061",
+          "display": "Knee replacement: Partial replacement"
+        },
+        {
+          "code": "KP062",
+          "display": "Knee replacement: Total replacement"
+        },
+        {
+          "code": "KP063",
+          "display": "Knee replacement: Revision"
+        }
+      ]
+    },
+    {
+      "code": "KP070",
+      "display": "Lumbar laminectomy",
+      "definition": "A lumbar laminectomy is surgery to remove part of a bone at the back of your spine (the lamina) in your lower back to relieve pressure on your spinal nerves. It is often used for spinal stenosis, a narrowing of the spinal canal that can cause back pain and pain, numbness, or weakness in the legs. A spine surgeon performs it under general anesthesia through an incision in your lower back, and the surgery typically takes one to three hours. Many people go home the same day or after a short hospital stay. Walking is usually encouraged soon after surgery to support recovery.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5114"
+        }
+      ]
+    },
+    {
+      "code": "KP08Z",
+      "display": "Non-surgical ankle fracture treatment",
+      "definition": "A non-surgical ankle fracture treatment is care for a broken ankle, including the lower ends of the shin bone (tibia) and the outer leg bone (fibula), without an operation. It is used when the bones are stable or can be lined up without surgery. Your orthopedic doctor examines your ankle, reviews X-rays, and, if needed, gently moves the bones back into place using numbing medicine or sedation. Your ankle is then held still with a cast, splint, boot, or brace while it heals, and your care team checks healing at follow-up visits. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.18
+        },
+        {
+          "code": "apc",
+          "valueString": "5112"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP081",
+          "display": "Non-surgical ankle fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP082",
+          "display": "Non-surgical ankle fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP09Z",
+      "display": "Non-surgical upper arm fracture treatment",
+      "definition": "A non-surgical upper arm fracture treatment is care for a broken upper arm bone (humerus), including breaks near the shoulder or elbow, without an operation. It is used when the break is stable or can be lined up without surgery. Your orthopedic doctor examines your arm, reviews X-rays, and, if needed, gently moves the bone back into line using numbing medicine or sedation. Your arm is then supported with a sling, splint, cast, or functional brace while it heals, and your care team checks progress at follow-up visits. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.6
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP091",
+          "display": "Non-surgical upper arm fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP092",
+          "display": "Non-surgical upper arm fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP120",
+      "display": "Non-surgical foot fracture treatment (with / without manipulation)",
+      "definition": "A non-surgical foot fracture treatment is care for a broken bone in your foot or toes that heals without an operation. It covers breaks in the heel, the middle of the foot, the long bones leading to the toes (metatarsals), and the toes themselves. Your doctor examines your foot, reviews X-rays, and, if needed, gently moves the bone back into place using numbing medicine. Your foot is then protected with a walking boot, cast, splint, stiff-soled shoe, or toe taping while it heals. Your care team checks healing at follow-up visits and guides you on when to put weight on your foot.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ]
+    },
+    {
+      "code": "KP13Z",
+      "display": "Non-surgical hand fracture treatment",
+      "definition": "A non-surgical hand fracture treatment is care for a broken bone in your hand, finger, or thumb that can heal without an operation. It is used when the break is stable, or when the bone can be put back in line without surgery. Your doctor, often an orthopedic or hand specialist, examines your hand and reviews X-rays. If needed, your doctor numbs the area and gently moves the bone back into place, then holds it still with a cast, splint, or buddy taping. Your care team checks healing with follow-up visits and X-rays. Most patients undergo treatment without manipulation, using a cast, splint, or sling, but other types such as treatment with fracture realignment may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.8
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP131",
+          "display": "Non-surgical hand fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP132",
+          "display": "Non-surgical hand fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP140",
+      "display": "Non-surgical hip fracture treatment",
+      "definition": "A non-surgical hip fracture treatment is care for a broken hip that is managed without an operation. Most hip fractures are treated with surgery, but non-surgical care may be used for certain stable or partial breaks, or when surgery isn't safe because of other health conditions. Your orthopedic doctor examines your hip, reviews X-rays or an MRI (magnetic resonance imaging) scan, and creates a plan for pain control and protected movement. Physical therapists help you move safely, often with a walker or crutches. Your care team checks healing closely with follow-up visits and imaging.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ]
+    },
+    {
+      "code": "KP160",
+      "display": "Non-surgical knee fracture treatment",
+      "definition": "A non-surgical knee fracture treatment is care for a broken bone in or around your knee, such as the kneecap (patella) or the top of the shin bone, without an operation. It is used when the break is stable and the bone pieces haven't shifted much. Your orthopedic doctor examines your knee, reviews X-rays or a CT (computed tomography) scan, and places your leg in a brace, splint, or cast to keep the knee steady. Your care team explains how much weight to put on your leg and may provide crutches. Follow-up visits and X-rays check healing, and physical therapy helps restore motion.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ]
+    },
+    {
+      "code": "KP17Z",
+      "display": "Non-surgical nasal fracture treatment",
+      "definition": "A non-surgical nasal fracture treatment is care for a broken nose that doesn't involve open surgery. It is used when a break affects how your nose looks or how well you breathe through it. Your doctor, often an ear, nose, and throat (ENT) specialist, examines your nose once swelling goes down and, if needed, gently moves the bones back into place with instruments after numbing medicine or sedation. A splint or packing may be used to hold the bones steady while they heal. Most patients undergo treatment without stabilization, but other types such as treatment with stabilization may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.4
+        },
+        {
+          "code": "apc",
+          "valueString": "5164"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP171",
+          "display": "Non-surgical nasal fracture treatment: without stabilization"
+        },
+        {
+          "code": "KP172",
+          "display": "Non-surgical nasal fracture treatment: with stabilization"
+        }
+      ]
+    },
+    {
+      "code": "KP180",
+      "display": "Non-surgical pelvic fracture treatment",
+      "definition": "A non-surgical pelvic fracture treatment is care for a broken pelvic bone that heals without an operation. It is used for stable breaks, often caused by falls in older adults or by stress on the bone. Your orthopedic doctor examines you, reviews X-rays or a CT (computed tomography) scan, and creates a plan for pain control and protected movement. Physical therapists help you walk safely, often with a walker or crutches. Healing typically takes several weeks to a few months, and your care team checks progress at follow-up visits.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ]
+    },
+    {
+      "code": "KP19Z",
+      "display": "Non-surgical shoulder fracture treatment",
+      "definition": "A non-surgical shoulder fracture treatment is care for a broken bone around the shoulder, such as the shoulder blade (scapula) or top of the upper arm bone, without an operation. Many shoulder breaks heal well this way when the bones are stable. Your orthopedic doctor examines your shoulder, reviews X-rays, and, if needed, gently moves the bone back into line using numbing medicine or sedation. Your arm is then supported with a sling or brace, and your care team guides you on when to begin gentle movement. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.95
+        },
+        {
+          "code": "apc",
+          "valueString": "5112"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP191",
+          "display": "Non-surgical shoulder fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP192",
+          "display": "Non-surgical shoulder fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP200",
+      "display": "Non-surgical spine fracture treatment",
+      "definition": "A non-surgical spine fracture treatment is care for a broken bone in your spine (vertebra) that heals without an operation. It is used for stable breaks that don't press on the spinal cord or nerves, such as many compression fractures caused by osteoporosis or minor falls. Your spine or orthopedic doctor examines you, reviews X-rays, CT (computed tomography), or MRI (magnetic resonance imaging) scans, and may fit you with a back brace. Your care team manages pain and helps you stay active safely with physical therapy. Healing typically takes several weeks to a few months, with follow-up imaging to check progress.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ]
+    },
+    {
+      "code": "KP22Z",
+      "display": "Non-surgical thigh (femur) fracture treatment",
+      "definition": "A non-surgical thigh (femur) fracture treatment is care for a broken thighbone (femur) without an operation. It is used for certain stable breaks, and more often in young children, whose bones heal faster. Your orthopedic doctor examines your leg, reviews X-rays, and, if needed, gently moves the bone back into line using sedation or anesthesia. Your leg is then held steady with a cast, splint, brace, or traction, and your care team checks healing at follow-up visits. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.76
+        },
+        {
+          "code": "apc",
+          "valueString": "5112"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP221",
+          "display": "Non-surgical thigh (femur) fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP222",
+          "display": "Non-surgical thigh (femur) fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP23Z",
+      "display": "Non-surgical lower leg fracture treatment",
+      "definition": "A non-surgical lower leg fracture treatment is care for a broken shin bone (tibia) or outer leg bone (fibula) without an operation. It is used when the break is stable or can be lined up from the outside. Your orthopedic doctor examines your leg and reviews X-rays, and if the bone has shifted, may gently move it back into place with numbing medicine or sedation. Your leg is then held still in a cast, splint, or brace, and your care team checks healing at follow-up visits. Most patients undergo treatment without manipulation using a cast, splint, or brace, but other types such as treatment with manipulation (realigning the bone) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.27
+        },
+        {
+          "code": "apc",
+          "valueString": "5111"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP231",
+          "display": "Non-surgical lower leg fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP232",
+          "display": "Non-surgical lower leg fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP24Z",
+      "display": "Non-surgical forearm or wrist fracture treatment",
+      "definition": "A non-surgical forearm or wrist fracture treatment is care for a broken forearm bone (radius or ulna), including breaks near the wrist, without an operation. It is used when the break is stable or can be lined up from the outside. Your orthopedic doctor examines your arm and reviews X-rays, and if the bone has shifted, may gently move it back into place with numbing medicine or sedation. Your arm is then held still in a cast, splint, or sling, and follow-up X-rays check that the bone stays in position. Most patients undergo treatment without manipulation using a cast, splint, or sling, but other types such as treatment with manipulation (realigning the bone) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.65
+        },
+        {
+          "code": "apc",
+          "valueString": "5112"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP241",
+          "display": "Non-surgical forearm or wrist fracture treatment: without manipulation (cast, splint or sling)"
+        },
+        {
+          "code": "KP242",
+          "display": "Non-surgical forearm or wrist fracture treatment: with manipulation (fracture realignment)"
+        }
+      ]
+    },
+    {
+      "code": "KP250",
+      "display": "Lumbar spine fusion",
+      "definition": "A lumbar spine fusion is surgery that joins two or more vertebrae (the bones of your spine) in your lower back so they heal into one solid piece. Your doctor may recommend it for instability, slipped vertebrae, or worn discs causing back or leg pain that hasn't improved with other treatment. Your spine surgeon performs the procedure in an operating room under general anesthesia, often removing a damaged disc and placing bone graft with screws, rods, or a spacer to hold the bones steady. Your care team manages your pain and helps you start walking soon after surgery, and the fused area can provide lasting stability.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5117"
+        }
+      ]
+    },
+    {
+      "code": "KP260",
+      "display": "ACL repair / reconstruction",
+      "definition": "An ACL repair or reconstruction is surgery to fix or rebuild a torn anterior cruciate ligament (ACL), a key ligament that keeps your knee stable. Your doctor may recommend it if your knee gives way, you want to return to sports, or other knee structures are also injured. Your orthopedic surgeon usually works through small incisions using a camera (arthroscopy), replacing the torn ligament with a tendon graft from your own body or a donor. The procedure typically takes one to two hours under anesthesia, and most people go home the same day. A guided rehabilitation program helps you rebuild strength and confidence in your knee.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5114"
+        }
+      ]
+    },
+    {
+      "code": "KP27Z",
+      "display": "Surgical ankle repair",
+      "definition": "A surgical ankle repair is an operation to fix damaged ligaments, tendons, or bones in your ankle. Your doctor may recommend it for a broken ankle, a torn Achilles tendon or ligament, repeated ankle sprains, or joint damage that hasn't healed with other care. Your orthopedic or foot and ankle surgeon performs it in an operating room under anesthesia, often with a nerve block, through small incisions with a camera or through an open incision, using stitches, anchors, plates, or screws as needed. Many people go home the same day. Most patients undergo open fracture fixation with plates or screws (ORIF), but other types such as arthroscopic surgery, open ligament or tendon repair, or open treatment of a break at the bottom of the shinbone (pilon fracture) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.42
+        },
+        {
+          "code": "apc",
+          "valueString": "5114"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP271",
+          "display": "Surgical ankle repair: Arthroscopic"
+        },
+        {
+          "code": "KP272",
+          "display": "Surgical ankle repair: Open ligament or tendon repair"
+        },
+        {
+          "code": "KP273",
+          "display": "Surgical ankle repair: Open fracture fixation (ORIF)"
+        },
+        {
+          "code": "KP274",
+          "display": "Surgical ankle repair: Open treatment of pilon fracture"
+        }
+      ]
+    },
+    {
+      "code": "KP280",
+      "display": "Ankle replacement",
+      "definition": "An ankle replacement is surgery that removes the worn surfaces of your ankle joint and replaces them with metal and plastic parts. Your doctor may recommend it for severe ankle arthritis that causes pain and stiffness and hasn't improved with bracing, medicine, or injections. Your foot and ankle surgeon performs the procedure in an operating room under anesthesia, through an incision at the front of your ankle. Surgery typically takes about two to three hours, and you may go home the same day or after a short hospital stay. Unlike fusion, a replacement aims to keep motion in your ankle, which can make walking feel more natural.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5117"
+        }
+      ]
+    },
+    {
+      "code": "KP31Z",
+      "display": "Surgical hip fracture repair",
+      "definition": "A surgical hip fracture repair is an operation to put a broken hip bone back in place and hold it steady with metal hardware such as screws, plates, or a rRX. Most hip fractures need surgery so you can stand and walk again safely. Your orthopedic surgeon performs the procedure in an operating room under general or spinal anesthesia, and your care team works to get you moving, often the day after surgery. Physical therapy helps you regain strength and balance. Most patients undergo open reduction and internal fixation (ORIF), where the bone is realigned through an incision and held with hardware, but other types such as an arthroscopic repair through small incisions may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5114"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP312",
+          "display": "Surgical hip fracture repair: Arthroscopic"
+        }
+      ]
+    },
+    {
+      "code": "KP32Z",
+      "display": "Surgical knee repair",
+      "definition": "A surgical knee repair is a procedure to fix damaged structures inside your knee, such as a torn meniscus (the cushion between your thigh and shin bones), injured cartilage, loose fragments, or inflamed joint lining. Your doctor may recommend it when knee pain, locking, or swelling hasn't improved with rest, therapy, or injections. Your orthopedic surgeon performs the procedure under anesthesia, usually as an outpatient, and most people go home the same day. Physical therapy helps you rebuild strength and motion. Most patients undergo an arthroscopic repair using a small camera and instruments, but other types such as an open repair through a larger incision (arthrotomy) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5113"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP321",
+          "display": "Surgical knee repair: Arthrotomy (open)"
+        },
+        {
+          "code": "KP322",
+          "display": "Surgical knee repair: Arthroscopic"
+        }
+      ]
+    },
+    {
+      "code": "KP33Z",
+      "display": "Surgical shoulder repair",
+      "definition": "A surgical shoulder repair is surgery to treat problems inside your shoulder joint, such as a torn rotator cuff (the tendons that help lift and turn your arm), a torn labrum (the rim of cartilage around the socket), an unstable shoulder, or bone spurs that pinch tendons. Your doctor may recommend it when pain, weakness, or instability hasn't improved with physical therapy or injections. An orthopedic surgeon performs it under general anesthesia, often with a nerve block to numb the arm, and you typically go home the same day in a sling. Physical therapy helps you regain motion and strength. Most patients undergo an arthroscopic repair, but other types such as arthroscopic debridement and release or an open repair may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5114"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP331",
+          "display": "Surgical shoulder repair: Arthroscopic debridement and release"
+        },
+        {
+          "code": "KP332",
+          "display": "Surgical shoulder repair: Arthroscopic repair"
+        }
+      ]
+    },
+    {
+      "code": "KP34Z",
+      "display": "Shoulder replacement",
+      "definition": "A shoulder replacement is surgery that removes damaged bone and cartilage in your shoulder and replaces it with metal and plastic parts. Your doctor may recommend it for severe arthritis, a large rotator cuff tear with arthritis, or a complex fracture that causes pain and limits motion. Your orthopedic surgeon performs the procedure in an operating room under anesthesia, and surgery typically takes about two hours. You may go home the same day or after a short hospital stay, with your arm in a sling. Most patients undergo a total shoulder replacement, but other types such as a partial shoulder replacement may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.47
+        },
+        {
+          "code": "apc",
+          "valueString": "5116"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP341",
+          "display": "Shoulder replacement: Partial"
+        },
+        {
+          "code": "KP342",
+          "display": "Shoulder replacement: Total"
+        }
+      ]
+    },
+    {
+      "code": "KP350",
+      "display": "Trigger point injection",
+      "definition": "A trigger point injection is an office procedure to relieve pain from a trigger point, a tight, tender knot in a muscle that can cause pain in the area or elsewhere in your body. Your doctor may recommend it for muscle pain in your neck, shoulders, or back that hasn't improved with stretching, therapy, or medicine. Your doctor feels for the knot and uses a thin needle to inject a numbing medicine, sometimes with a steroid, directly into it. The visit typically takes 10 to 30 minutes, and you can usually return to normal activities the same day. The injection may help the muscle relax so you can take part in stretching and therapy.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5441"
+        }
+      ]
+    },
+    {
+      "code": "KP36Z",
+      "display": "Vertebral compression fracture treatment",
+      "definition": "A vertebral compression fracture treatment is a procedure to stabilize a collapsed spine bone (vertebra), most often caused by thinning bones (osteoporosis). Your doctor may recommend it when back pain from the fracture hasn't improved with rest, bracing, or medicine. A spine specialist or interventional radiologist uses X-ray guidance to pass a needle through your back into the broken bone and fill it with medical bone cement. The procedure typically takes about an hour, and many people go home the same day. Many people notice less pain within days. Most patients undergo kyphoplasty, which uses a small balloon to create space before the cement is placed, but other types such as vertebroplasty may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.37
+        },
+        {
+          "code": "apc",
+          "valueString": "5114"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP361",
+          "display": "Vertebral compression fracture treatment: Vertebroplasty"
+        },
+        {
+          "code": "KP362",
+          "display": "Vertebral compression fracture treatment: Kyphoplasty"
+        }
+      ]
+    },
+    {
+      "code": "KP40Z",
+      "display": "Carpal tunnel release",
+      "definition": "A carpal tunnel release is surgery that relieves pressure on the median nerve in your wrist, the nerve affected in carpal tunnel syndrome. Your doctor may recommend it if numbness, tingling, weakness, or pain in your hand hasn't improved with splints, medicine, or injections. Your hand surgeon cuts the tight ligament that forms the roof of the carpal tunnel, giving the nerve more room. The procedure is done as an outpatient with numbing medicine or light sedation and typically takes 15 to 30 minutes. Most patients undergo an open release through a small incision in the palm, but other types such as an endoscopic release using a tiny camera may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5431"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP401",
+          "display": "Carpal tunnel release: Open"
+        },
+        {
+          "code": "KP402",
+          "display": "Carpal tunnel release: Endoscopic"
+        }
+      ]
+    },
+    {
+      "code": "KP46Z",
+      "display": "Toe surgery",
+      "definition": "A toe surgery is an operation to correct problems in your toes and the long bones just behind them, such as a hammertoe (a toe bent at the middle joint), a stiff or arthritic big toe, or a bone causing pain in the ball of your foot. Your foot and ankle surgeon performs the procedure as an outpatient with anesthesia and typically finishes in about one hour. You usually go home the same day in a special shoe. Most patients undergo a toe or forefoot correction without an implant or joint fusion, but other types such as a big toe joint implant or fusion may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Musculoskeletal"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5113"
+        }
+      ],
+      "concept": [
+        {
+          "code": "KP461",
+          "display": "Toe surgery: Toe or forefoot correction (without implant or joint fusion)"
+        },
+        {
+          "code": "KP462",
+          "display": "Toe surgery: Big toe joint implant or fusion"
+        }
+      ]
+    },
+    {
+      "code": "L003Z",
+      "display": "Pathology / tissue analysis",
+      "definition": "Pathology and tissue analysis is the laboratory exam of tissue removed during a biopsy or surgery to find out what is happening in your body. Your doctor sends the sample to a pathologist, a doctor who specializes in diagnosing disease by examining tissue under a microscope. The pathologist describes the sample, prepares thin slices of the tissue, studies the cells, and writes a report for your doctor, typically within a few days. This exam does not require a separate visit from you. Most patients have a level III or IV exam, such as for a skin or colon biopsy, but other types such as a level I or II exam of a simple specimen or a level V or VI exam of a larger or more complex specimen may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Lab / Pathology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5672"
+        }
+      ],
+      "concept": [
+        {
+          "code": "L0031",
+          "display": "Pathology / tissue analysis: Level I/II"
+        },
+        {
+          "code": "L0032",
+          "display": "Pathology / tissue analysis: Level III/IV"
+        },
+        {
+          "code": "L0033",
+          "display": "Pathology / tissue analysis: Level V"
+        },
+        {
+          "code": "L0034",
+          "display": "Pathology / tissue analysis: Level VI"
+        }
+      ]
+    },
+    {
+      "code": "NE01Z",
+      "display": "Sleep study (polysomnography)",
+      "definition": "A sleep study (polysomnography) is a test that records your breathing, oxygen level, heart rate, and other body signals while you sleep. Your doctor may order one if you snore loudly, stop breathing during sleep, or feel very tired during the day, to check for conditions such as sleep apnea. Depending on the test, you sleep at home with a small portable monitor or overnight in a sleep lab, where a technologist attaches sensors and watches the recordings. The test is non-invasive and generally causes little discomfort. A sleep specialist reviews the results. Most patients undergo home sleep testing with standard parameters, but other types such as home testing with limited parameters or an in-lab sleep study with or without sleep staging may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Neurology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5724"
+        }
+      ],
+      "concept": [
+        {
+          "code": "NE011",
+          "display": "Sleep study (polysomnography): Home sleep testing, limited parameters"
+        },
+        {
+          "code": "NE012",
+          "display": "Sleep study (polysomnography): Home sleep testing, standard parameters"
+        },
+        {
+          "code": "NE013",
+          "display": "Sleep study (polysomnography): In-lab sleep study without sleep staging"
+        },
+        {
+          "code": "NE014",
+          "display": "Sleep study (polysomnography): In-lab sleep study with sleep staging"
+        }
+      ]
+    },
+    {
+      "code": "NM01Z",
+      "display": "Spine and nerve injections for pain",
+      "definition": "Spine and nerve injections for pain are procedures in which numbing medicine, often combined with a steroid to reduce inflammation, is injected into or near the spine or close to a specific nerve. Your doctor may recommend one for back, neck, or nerve pain, such as sciatica, that hasn't improved with other treatment. A pain specialist or anesthesiologist cleans and numbs the skin and uses X-ray or ultrasound imaging to guide a thin needle to the right spot. You may generally feel a brief pinch and pressure, and the injection typically takes 15 to 30 minutes. Most patients undergo a spinal injection, such as an epidural or facet joint injection, but other types such as a peripheral nerve block may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Neurology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5442"
+        }
+      ],
+      "concept": [
+        {
+          "code": "NM011",
+          "display": "Spine and nerve injections for pain: Peripheral nerve block"
+        },
+        {
+          "code": "NM012",
+          "display": "Spine and nerve injections for pain: Spinal injection"
+        }
+      ]
+    },
+    {
+      "code": "NP03Z",
+      "display": "SNS device insertion",
+      "definition": "Sacral nerve stimulation (SNS) device insertion is a procedure to implant a small device that sends mild electrical pulses to the sacral nerves near your tailbone, which help control your bladder and bowel. Your doctor may recommend it for overactive bladder, urinary retention, or bowel leakage when other treatments haven't helped enough. A urologist, urogynecologist, or colorectal surgeon places a thin wire (lead) near the nerves and, if a trial works well, connects it to a small battery under the skin of your upper buttock. Your care team programs the device to your needs. Most patients undergo electrode (lead) implantation, but other types such as pulse generator implantation, revision or removal, or a newer emerging technology may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Neurology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.07
+        },
+        {
+          "code": "apc",
+          "valueString": "5464"
+        }
+      ],
+      "concept": [
+        {
+          "code": "NP031",
+          "display": "SNS device insertion: Revision / removal"
+        },
+        {
+          "code": "NP032",
+          "display": "SNS device insertion: Implantation, electrode array"
+        },
+        {
+          "code": "NP034",
+          "display": "SNS device insertion: Implantation, pulse generator / definitive"
+        }
+      ]
+    },
+    {
+      "code": "NP04Z",
+      "display": "Spinal cord stimulator implantation",
+      "definition": "A spinal cord stimulator implantation is a procedure that places thin wires (leads) near your spinal cord and connects them to a small battery-powered device that sends mild electrical pulses to change how pain signals reach your brain. Your doctor may recommend it for long-term back or leg pain, nerve pain, or pain that continues after spine surgery. A pain specialist or neurosurgeon performs it in an operating room or procedure suite, using X-ray guidance, numbing medicine, and sedation or anesthesia. A trial period with temporary leads usually comes first to see how well it helps. Most patients undergo lead placement with a needle (percutaneous), but other types such as lead placement through a spinal opening (laminectomy), battery insertion, lead revision, or device revision or removal may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Neurology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5462"
+        }
+      ],
+      "concept": [
+        {
+          "code": "NP041",
+          "display": "Spinal cord stimulator implantation: Revision / removal"
+        },
+        {
+          "code": "NP042",
+          "display": "Spinal cord stimulator implantation: Needle insertion (percutaneous)"
+        },
+        {
+          "code": "NP043",
+          "display": "Spinal cord stimulator implantation: Spinal insertion (laminectomy)"
+        },
+        {
+          "code": "NP044",
+          "display": "Spinal cord stimulator implantation: Battery (pulse generator) insertion"
+        },
+        {
+          "code": "NP045",
+          "display": "Spinal cord stimulator implantation: Lead revisions"
+        }
+      ]
+    },
+    {
+      "code": "OE010",
+      "display": "Fetal biophysical profile / non-stress test",
+      "definition": "A fetal biophysical profile and non-stress test are pregnancy checks that look at how your baby is doing in the womb. The non-stress test records your baby's heart rate with sensors on your belly, and the biophysical profile adds an ultrasound to look at breathing movements, body movement, muscle tone, and the amount of fluid around the baby. Your obstetrician may order them later in pregnancy, especially if you are past your due date or have a condition such as diabetes or high blood pressure. A nurse or sonographer performs the tests in a clinic or hospital, and they typically take about 30 to 60 minutes. Both tests are painless and help your care team plan the safest timing for delivery.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Obstetrics / Newborns"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5411"
+        }
+      ]
+    },
+    {
+      "code": "OP54Z",
+      "display": "Inpatient delivery",
+      "definition": "An inpatient delivery is the hospital stay for the birth of your baby, including care during labor, the delivery itself, and recovery afterward. Your obstetrician or certified nurse-midwife leads your care, with nurses monitoring you and your baby's heart rate throughout labor. Pain relief options, such as an epidural, are available. After birth, your team checks your bleeding and recovery and helps you start feeding your baby. Most patients undergo a vaginal delivery (including vaginal birth after cesarean, or VBAC), but other types such as a cesarean delivery (C-section) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Obstetrics / Newborns"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "inpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "ms-drg",
+          "valueString": "788"
+        }
+      ],
+      "concept": [
+        {
+          "code": "OP541",
+          "display": "Inpatient delivery: Vaginal (incl. VBAC)"
+        },
+        {
+          "code": "OP542",
+          "display": "Inpatient delivery: C-section"
+        }
+      ]
+    },
+    {
+      "code": "PE01Z",
+      "display": "Pulmonary function testing",
+      "definition": "A pulmonary function test is a group of non-invasive breathing tests that measure how well your lungs work. Your doctor may order one to look into shortness of breath, cough, or wheezing, or to diagnose and monitor conditions such as asthma or chronic obstructive pulmonary disease (COPD). A respiratory therapist or technician coaches you to breathe into a mouthpiece connected to a machine, and the test typically takes about 15 to 60 minutes. A lung specialist (pulmonologist) reviews the results. Most patients undergo spirometry (baseline airflow), but other types such as lung volume testing, exercise testing, an asthma challenge test, or cardiopulmonary exercise testing (CPET) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Pulmonology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.99
+        },
+        {
+          "code": "apc",
+          "valueString": "5723"
+        }
+      ],
+      "concept": [
+        {
+          "code": "PE011",
+          "display": "Pulmonary function testing: Spirometry (baseline airflow)"
+        },
+        {
+          "code": "PE012",
+          "display": "Pulmonary function testing: Lung volumes & mechanics"
+        },
+        {
+          "code": "PE013",
+          "display": "Pulmonary function testing: Exercise stress testing"
+        },
+        {
+          "code": "PE014",
+          "display": "Pulmonary function testing: Asthma challenge test (bronchoprovocation)"
+        },
+        {
+          "code": "PE015",
+          "display": "Pulmonary function testing: Cardiopulmonary exercise testing (CPET)"
+        }
+      ]
+    },
+    {
+      "code": "PP01Z",
+      "display": "Bronchoscopy",
+      "definition": "A bronchoscopy is a procedure in which a lung specialist (pulmonologist) passes a thin, flexible tube with a camera (bronchoscope) through your nose or mouth into your airways. Your doctor may recommend it to look for the cause of a cough, infection, or spot on a lung scan, or to treat a problem in the airways. It is done in a hospital or outpatient procedure room with sedation or general anesthesia and typically takes about 30 to 60 minutes. Your care team monitors your breathing and oxygen throughout. Most patients undergo a diagnostic bronchoscopy with biopsy, but other types such as a diagnostic exam only, an exam with endobronchial ultrasound (EBUS), airway clearing, device placement, or tumor removal may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Pulmonology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5154"
+        }
+      ],
+      "concept": [
+        {
+          "code": "PP011",
+          "display": "Bronchoscopy: Diagnostic"
+        },
+        {
+          "code": "PP012",
+          "display": "Bronchoscopy: Diagnostic, with biopsy"
+        },
+        {
+          "code": "PP013",
+          "display": "Bronchoscopy: Airway clearing (mucus or foreign body removal)"
+        },
+        {
+          "code": "PP014",
+          "display": "Bronchoscopy: Diagnostic with EBUS-guidance"
+        },
+        {
+          "code": "PP017",
+          "display": "Bronchoscopy: Tumor removal or airway widening"
+        }
+      ]
+    },
+    {
+      "code": "QE01Z",
+      "display": "Audiological testing",
+      "definition": "An audiological testing visit is a set of tests that measure how well you hear and how your ears are working. Your doctor may recommend it if you notice hearing changes, ringing in your ears, or frequent ear infections, or to follow up on a hearing screening. An audiologist (a hearing specialist) performs the tests in a quiet room or sound booth. You may listen to tones and words through headphones, while other tests place a soft tip in your ear to measure how your eardrum moves. The tests are painless and typically take about 20 to 60 minutes, and your audiologist explains the results. Most patients have a hearing sensitivity test (audiometry and otoacoustic emissions), but other types such as a middle ear function test (tympanometry) may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5721"
+        }
+      ],
+      "concept": [
+        {
+          "code": "QE011",
+          "display": "Audiological testing: Single test (tympanometry or reflex)"
+        },
+        {
+          "code": "QE012",
+          "display": "Audiological testing: Tympanometry with reflex testing"
+        },
+        {
+          "code": "QE013",
+          "display": "Audiological testing: Hearing sensitivity test (audiometry and OAE)"
+        }
+      ]
+    },
+    {
+      "code": "QP01Z",
+      "display": "Laryngoscopy",
+      "definition": "A laryngoscopy is a procedure that uses a thin scope to look at your voice box (larynx) and throat. Your ear, nose, and throat (ENT) surgeon may recommend it to find the cause of hoarseness, throat pain, trouble swallowing, or breathing problems, or to treat a problem such as a growth on the vocal cords. Simple exams may be done in the office with numbing spray, while procedures in an operating room use general anesthesia. Your care team monitors you throughout. Most patients undergo a simple diagnostic laryngoscopy without biopsy, but other types such as laryngoscopy with a minor procedure or with voice box widening (arytenoidectomy) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.88
+        },
+        {
+          "code": "apc",
+          "valueString": "5151"
+        }
+      ],
+      "concept": [
+        {
+          "code": "QP011",
+          "display": "Laryngoscopy: Simple diagnostic without biopsy"
+        },
+        {
+          "code": "QP012",
+          "display": "Laryngoscopy: with minor procedure (including operative)"
+        }
+      ]
+    },
+    {
+      "code": "QP020",
+      "display": "Parotid gland excision",
+      "definition": "A parotid gland excision is surgery to remove part or all of your parotid gland, the largest salivary gland, located in front of and below your ear. It is most often done to remove a lump or tumor, which is usually non-cancerous, or to treat repeated infections or swelling. An ear, nose, and throat (ENT) or head and neck surgeon performs the operation in the hospital under general anesthesia, typically in about two to four hours. Your surgeon carefully protects the facial nerve, which runs through the gland and controls facial movement, often using nerve monitoring. The removed tissue is sent to the lab to confirm what it is.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5165"
+        }
+      ]
+    },
+    {
+      "code": "QP03Z",
+      "display": "Tonsil and adenoid removal",
+      "definition": "A tonsil and adenoid removal is surgery to take out your tonsils (tissue at the back of the throat), your adenoids (similar tissue behind the nose), or both. These procedures are called tonsillectomy and adenoidectomy. An ear, nose, and throat (ENT) surgeon may recommend surgery for repeated throat infections, enlarged tissue that blocks breathing during sleep (obstructive sleep apnea), or ongoing ear or sinus problems. The surgery is done under general anesthesia, typically in about 30 to 60 minutes, and most people go home the same day. Most patients undergo tonsil removal (age 12 and older), but other types such as tonsil removal for children under 12 or adenoid removal only may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5165"
+        }
+      ],
+      "concept": [
+        {
+          "code": "QP031",
+          "display": "Tonsil and adenoid removal: Tonsil removal (12 and older)"
+        },
+        {
+          "code": "QP032",
+          "display": "Tonsil and adenoid removal: Tonsil removal (under 12)"
+        },
+        {
+          "code": "QP033",
+          "display": "Tonsil and adenoid removal: Adenoids only (any age)"
+        }
+      ]
+    },
+    {
+      "code": "QP06Z",
+      "display": "Surgical nasal repair",
+      "definition": "A surgical nasal repair is surgery to correct problems with the structures inside or outside your nose. An ear, nose, and throat (ENT) surgeon or facial plastic surgeon may recommend it for a crooked wall between your nostrils (deviated septum), enlarged tissue inside the nose (turbinates), a collapsing nasal valve, or changes to the shape of the nose. Most procedures are done through the nostrils under general anesthesia or sedation and typically take one to three hours. Most patients undergo septoplasty with turbinate reduction, but other types such as minor nasal procedures, rhinoplasty, or nasal valve and airway repair may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.39
+        },
+        {
+          "code": "apc",
+          "valueString": "5164"
+        }
+      ],
+      "concept": [
+        {
+          "code": "QP061",
+          "display": "Surgical nasal repair: Minor nasal procedures"
+        },
+        {
+          "code": "QP062",
+          "display": "Surgical nasal repair: Septoplasty and turbinate removal"
+        },
+        {
+          "code": "QP063",
+          "display": "Surgical nasal repair: Rhinoplasty"
+        },
+        {
+          "code": "QP064",
+          "display": "Surgical nasal repair: Nasal valve and airway repair"
+        }
+      ]
+    },
+    {
+      "code": "QP07Z",
+      "display": "Cleft palate repair (palatoplasty)",
+      "definition": "A cleft palate repair (palatoplasty) is surgery to close an opening in the roof of the mouth that is present from birth. Repairing it helps with feeding, speech development, and ear health. A pediatric plastic surgeon or craniofacial surgeon performs the surgery in the hospital under general anesthesia, typically when a child is about 9 to 18 months old. The surgeon closes the opening and rebuilds the muscles of the soft palate. Your child's care team, including speech therapists and other specialists, supports development over time. Most patients undergo a primary repair, but other types such as a secondary or revision repair may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5165"
+        }
+      ],
+      "concept": [
+        {
+          "code": "QP071",
+          "display": "Cleft palate repair (palatoplasty): Primary repair"
+        },
+        {
+          "code": "QP072",
+          "display": "Cleft palate repair (palatoplasty): Secondary and revision repair"
+        }
+      ]
+    },
+    {
+      "code": "QP08Z",
+      "display": "Nasal endoscopy",
+      "definition": "A nasal endoscopy is an office exam in which an ear, nose, and throat (ENT) specialist uses a thin camera (endoscope) to look inside your nasal passages and at the openings of your sinuses. It helps find the cause of symptoms such as congestion, sinus pressure, nosebleeds, loss of smell, or nasal drainage. Your doctor usually sprays numbing and decongesting medicine into your nose first. You may generally feel pressure or a tickle, and the exam typically takes 5 to 15 minutes. Most patients have a diagnostic exam only, but other types such as an endoscopy with polyp removal, biopsy, or cleaning may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.92
+        },
+        {
+          "code": "apc",
+          "valueString": "5151"
+        }
+      ],
+      "concept": [
+        {
+          "code": "QP081",
+          "display": "Nasal endoscopy: Diagnostic"
+        },
+        {
+          "code": "QP082",
+          "display": "Nasal endoscopy: with polyp removal, biopsy, or cleaning"
+        }
+      ]
+    },
+    {
+      "code": "QP090",
+      "display": "Cerumen (earwax) removal",
+      "definition": "A cerumen (earwax) removal is an office procedure to clear a buildup of earwax that is blocking your ear canal or affecting your hearing. Earwax normally protects the ear, but sometimes it hardens or builds up enough to cause muffled hearing, fullness, ringing, or discomfort. A doctor, nurse practitioner, or ear, nose, and throat (ENT) specialist looks in your ear and removes the wax using small instruments, gentle suction, or warm-water rinsing. You may generally feel pressure or a cool sensation, and the visit typically takes a few minutes. Your hearing may improve once the canal is clear.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5733"
+        }
+      ]
+    },
+    {
+      "code": "QP150",
+      "display": "Sleep apnea and snoring surgery (palatopharyngoplasty)",
+      "definition": "A sleep apnea and snoring surgery (palatopharyngoplasty) is a procedure that removes or reshapes extra soft tissue at the back of your mouth and throat, such as the soft palate, uvula (the small tissue hanging at the back of the throat), and sometimes the tonsils, to widen your airway. Your ear, nose, and throat (ENT) surgeon may recommend it for obstructive sleep apnea or loud snoring when a breathing machine (continuous positive airway pressure, CPAP) hasn't worked for you. The surgery is done under general anesthesia, typically in about one to two hours. Your care team monitors your breathing closely afterward.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ear, Nose & Throat"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5165"
+        }
+      ]
+    },
+    {
+      "code": "R0020",
+      "display": "CT angiogram (non-cardiac)",
+      "definition": "A CT angiogram or heart CT scan is an imaging test that uses X-rays and a computer to create detailed pictures of your blood vessels or heart. Your doctor may order it to check for narrowed or blocked arteries, aneurysms (bulging vessels), or blood clots, to look at your heart's structure, or to measure calcium buildup in your heart arteries. A radiologic technologist positions you on the scanner table and, for most scans, places a small IV line in your arm to give contrast dye. The scan typically takes a few minutes, and a radiologist reviews the images for your doctor. Most patients undergo a non-cardiac CT angiogram, but other types such as a coronary or cardiac CT angiogram or a calcium score may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 1.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5571"
+        }
+      ]
+    },
+    {
+      "code": "R003Z",
+      "display": "CT scan",
+      "definition": "A computed tomography (CT) scan is an imaging test that uses X-rays and a computer to create detailed cross-section pictures of your organs, bones, and blood vessels. Your doctor may order it to look for injury, infection, tumors, or other problems, or to check how a condition is responding to treatment. A radiologic technologist positions you on a table that slides through a ring-shaped scanner, and the scan itself is painless and typically takes only a few minutes. A radiologist reviews the images and sends results to your doctor. Most patients undergo a CT scan without contrast, but other types such as a CT scan with contrast, a low-dose lung cancer screening CT, a CT colonography, or a bone density study may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.32
+        },
+        {
+          "code": "apc",
+          "valueString": "5522"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0031",
+          "display": "CT scan: Bone density study"
+        },
+        {
+          "code": "R0032",
+          "display": "CT scan: without contrast"
+        },
+        {
+          "code": "R0033",
+          "display": "CT scan: with contrast"
+        },
+        {
+          "code": "R0034",
+          "display": "CT scan: Low-dose lung cancer screening CT"
+        },
+        {
+          "code": "R0035",
+          "display": "CT scan: CT colonography"
+        }
+      ]
+    },
+    {
+      "code": "R004Z",
+      "display": "Heart CT and coronary CTA",
+      "definition": "A CT angiogram or heart CT scan is an imaging test that uses X-rays and a computer to create detailed pictures of your blood vessels or heart. Your doctor may order it to check for narrowed or blocked arteries, aneurysms (bulging vessels), or blood clots, to look at your heart's structure, or to measure calcium buildup in your heart arteries. A radiologic technologist positions you on the scanner table and, for most scans, places a small IV line in your arm to give contrast dye. The scan typically takes a few minutes, and a radiologist reviews the images for your doctor. Most patients undergo a non-cardiac CT angiogram, but other types such as a coronary or cardiac CT angiogram or a calcium score may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.65
+        },
+        {
+          "code": "apc",
+          "valueString": "5572"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0041",
+          "display": "Heart CT and coronary CTA: Calcium score"
+        },
+        {
+          "code": "R0042",
+          "display": "Heart CT and coronary CTA: Coronary / cardiac CTA"
+        }
+      ]
+    },
+    {
+      "code": "R0050",
+      "display": "Dual-Energy X-ray Absorptiometry (DEXA) scan",
+      "definition": "A dual-energy X-ray absorptiometry (DEXA) scan is a low-dose X-ray test that measures the strength and density of your bones. Your doctor may order it to check for thinning bones (osteoporosis or osteopenia), estimate your risk of breaking a bone, or track how well a treatment is working. A radiologic technologist asks you to lie still on a padded table while a scanner arm passes over your hips and lower spine. The test is painless, uses very little radiation, and typically takes about 10 to 20 minutes. Your results help your care team decide whether you may benefit from lifestyle changes or medication to protect your bones.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5522"
+        }
+      ]
+    },
+    {
+      "code": "R006Z",
+      "display": "Echocardiogram",
+      "definition": "An echocardiogram is an ultrasound of your heart that uses sound waves to create moving pictures of its chambers, valves, and pumping strength. Your doctor may order it to check for heart murmurs, shortness of breath, chest pain, or to follow a known heart condition. For most echocardiograms, a trained technician (sonographer) moves a small probe with gel across your chest while you lie on your side; the test is painless and uses no radiation. A cardiologist reviews the images and shares results with your doctor. Most patients undergo a transthoracic echocardiogram with Doppler, but other types such as a transthoracic echocardiogram without Doppler or a transesophageal echocardiogram may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.46
+        },
+        {
+          "code": "apc",
+          "valueString": "5524"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0061",
+          "display": "Echocardiogram: Transthoracic"
+        },
+        {
+          "code": "R0062",
+          "display": "Echocardiogram: Doppler transthoracic"
+        },
+        {
+          "code": "R0063",
+          "display": "Echocardiogram: Transesophageal"
+        }
+      ]
+    },
+    {
+      "code": "R0080",
+      "display": "Mammogram",
+      "definition": "A mammogram is a low-dose X-ray of the breast used to find breast cancer early or to check a lump or other change. Your doctor may recommend a screening mammogram on a regular schedule, or a diagnostic mammogram if you have symptoms or an earlier result needs a closer look. A mammography technologist positions each breast on a plate and briefly presses it flat to get clear pictures; you may generally feel pressure or brief discomfort. The visit typically takes about 20 to 30 minutes. A radiologist reads the images, and early detection can give you more treatment options if anything is found.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        }
+      ]
+    },
+    {
+      "code": "R0090",
+      "display": "Myocardial perfusion imaging (MPI)",
+      "definition": "A myocardial perfusion imaging (MPI) test is a nuclear medicine scan that shows how well blood flows to your heart muscle. Your doctor may order it to look for blocked heart arteries, explain chest pain or shortness of breath, or check your heart after a procedure. A nuclear medicine technologist injects a small amount of radioactive tracer through an IV, and a special camera takes pictures of your heart at rest and after exercise or a medicine that mimics exercise. The full test typically takes three to four hours, including waiting time. A cardiologist or radiologist reviews the images to help guide your care.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5593"
+        }
+      ]
+    },
+    {
+      "code": "R010Z",
+      "display": "MRA (magnetic resonance angiography)",
+      "definition": "A magnetic resonance angiography (MRA) is a type of MRI scan that uses a strong magnet and radio waves to create detailed pictures of your blood vessels. Your doctor may order it to look for narrowed or blocked arteries, aneurysms (bulging vessels), or other blood vessel problems in your brain, neck, chest, belly, or legs. An MRI technologist positions you on a table that slides into the scanner, and you lie still while images are taken, typically for 30 to 60 minutes. The scan uses no X-ray radiation. Most patients undergo an MRA with contrast, but other types such as an MRA without contrast may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.05
+        },
+        {
+          "code": "apc",
+          "valueString": "5523"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0101",
+          "display": "MRA (magnetic resonance angiography): without contrast"
+        },
+        {
+          "code": "R0102",
+          "display": "MRA (magnetic resonance angiography): with contrast"
+        }
+      ]
+    },
+    {
+      "code": "R013Z",
+      "display": "MRI scan",
+      "definition": "A magnetic resonance imaging (MRI) scan is an imaging test that uses a strong magnet and radio waves to create detailed pictures of your brain, spine, joints, organs, and soft tissues. Your doctor may order it to look for injuries, inflammation, tumors, or nerve problems, or to follow a known condition. An MRI technologist helps you lie on a table that slides into the scanner, and you lie still while images are taken, typically for 30 to 60 minutes. The scan uses no X-ray radiation. Most patients undergo an MRI without contrast, but other types such as an MRI with contrast dye or a bone marrow MRI may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5523"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0131",
+          "display": "MRI scan: MR elastography (MRE)"
+        },
+        {
+          "code": "R0132",
+          "display": "MRI scan: without contrast"
+        },
+        {
+          "code": "R0133",
+          "display": "MRI scan: with contrast"
+        },
+        {
+          "code": "R0134",
+          "display": "MRI scan: Bone marrow MRI"
+        }
+      ]
+    },
+    {
+      "code": "R0150",
+      "display": "PET scan",
+      "definition": "A positron emission tomography (PET) scan is a nuclear imaging test that shows how your organs and tissues are working by tracking a small amount of radioactive tracer. Your doctor may order it to find cancer, see whether it has spread, check how well treatment is working, or evaluate some heart and brain conditions. A nuclear medicine technologist injects the tracer through an IV, and after about an hour of resting, you lie on a table while the scanner takes pictures, often combined with a CT scan. The visit typically takes two to three hours. A radiologist reviews the images to help your care team plan the right treatment.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5594"
+        }
+      ]
+    },
+    {
+      "code": "R017Z",
+      "display": "Ultrasound",
+      "definition": "An ultrasound is an imaging test that uses sound waves to create real-time pictures of your organs, tissues, blood flow, or a developing baby. Your doctor may order it to check your belly, pelvis, thyroid, breasts, or other areas for problems, or to follow a pregnancy. A sonographer spreads gel on your skin and moves a small handheld probe over the area while images appear on a screen; some exams use a thin probe placed inside the body for a closer view. The test uses no radiation, is painless when done on the skin, and typically takes 15 to 45 minutes. Most patients undergo a non-obstetric ultrasound (one not related to pregnancy), but other types such as a pregnancy (prenatal) ultrasound or a fetal heart ultrasound may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.99
+        },
+        {
+          "code": "apc",
+          "valueString": "5522"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0171",
+          "display": "Ultrasound: Prenatal"
+        },
+        {
+          "code": "R0172",
+          "display": "Ultrasound: Non-obstetric ultrasound (NOUS)"
+        },
+        {
+          "code": "R0173",
+          "display": "Ultrasound: Fetal heart ultrasound"
+        }
+      ]
+    },
+    {
+      "code": "R019Z",
+      "display": "X-ray",
+      "definition": "An X-ray is an imaging test that uses a small amount of radiation to take pictures of your bones, chest, belly, and other areas. Your doctor may order it to check for broken bones, joint problems, pneumonia, or other conditions. A radiologic technologist positions you against a plate or on a table and takes one or more images, which typically takes 10 to 15 minutes. The test is painless, and a radiologist reviews the images for your doctor. Most patients undergo an X-ray of the chest, abdomen, or pelvis, but other types such as X-rays of the head, neck, and arm, the legs, the spine, bone age or skeletal surveys, or contrast X-rays of the digestive tract may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.76
+        },
+        {
+          "code": "apc",
+          "valueString": "5521"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0191",
+          "display": "X-ray: Head, neck and arm"
+        },
+        {
+          "code": "R0192",
+          "display": "X-ray: Chest, abdomen and pelvis"
+        },
+        {
+          "code": "R0193",
+          "display": "X-ray: Lower extremity"
+        },
+        {
+          "code": "R0194",
+          "display": "X-ray: Bone age, bone length and skeletal survey"
+        },
+        {
+          "code": "R0195",
+          "display": "X-ray: Spine"
+        }
+      ]
+    },
+    {
+      "code": "R020Z",
+      "display": "Cardiac PET scan",
+      "definition": "A cardiac positron emission tomography (PET) scan is a nuclear imaging test that measures blood flow to your heart muscle and shows whether heart tissue is healthy. Your doctor may order it to look for blocked heart arteries, especially when other tests are unclear, or to check heart damage before a procedure. A nuclear medicine technologist injects a small amount of tracer through an IV, and images are taken at rest and after a medicine that makes your heart work as if you were exercising. It typically includes a cardiovascular stress test, in which your care team records your heart's electrical activity with an electrocardiogram (ECG) and tracks your heart rate and blood pressure while the stress medicine is given. The test typically takes one to two hours. A cardiologist reviews the results to help plan your care.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5594"
+        }
+      ]
+    },
+    {
+      "code": "R0220",
+      "display": "Parathyroid scan",
+      "definition": "A parathyroid scan is a nuclear imaging test that helps find an overactive parathyroid gland, the small glands in your neck that control calcium levels. Your doctor may order it if blood tests show high calcium and parathyroid hormone levels, usually to plan surgery. A nuclear medicine technologist injects a small amount of tracer through an IV, and a camera takes pictures of your neck and chest, often right away and again a couple of hours later. Apart from the IV, the scan is painless, and the visit may take two to three hours in total. The images help your surgeon target the affected gland precisely.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5592"
+        }
+      ]
+    },
+    {
+      "code": "R023Z",
+      "display": "Barium X-ray",
+      "definition": "A barium X-ray is an imaging test that uses a chalky liquid called barium to coat your digestive tract so it shows clearly on X-ray. Your doctor may order it to look into trouble swallowing, heartburn, belly pain, or changes in bowel habits. A radiologist and technologist take moving X-ray images (fluoroscopy) while you swallow the barium, or after it is gently placed into your rectum for a barium enema. The test typically takes 30 to 60 minutes, and you may generally feel fullness or pressure. Most patients undergo a swallow and upper digestive tract X-ray, but other types such as a barium enema may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Radiology / Imaging"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.47
+        },
+        {
+          "code": "apc",
+          "valueString": "5571"
+        }
+      ],
+      "concept": [
+        {
+          "code": "R0231",
+          "display": "Barium X-ray: Swallow and upper GI X-ray"
+        },
+        {
+          "code": "R0232",
+          "display": "Barium X-ray: Barium enema"
+        }
+      ]
+    },
+    {
+      "code": "SP03Z",
+      "display": "Hysterectomy",
+      "definition": "A hysterectomy is surgery to remove your uterus, and sometimes your cervix, ovaries, or fallopian tubes. Your gynecologist may recommend it for fibroids, heavy bleeding, endometriosis, pelvic pain, uterine prolapse (when the uterus drops into the vagina), or cancer when other treatments haven't helped. The surgery is done in an operating room under general anesthesia, and your care team closely monitors you during and after the procedure. Many people go home the same day or after one to two nights, and full recovery typically takes several weeks. Most patients undergo a laparoscopic hysterectomy, but other types such as a vaginal hysterectomy or an open abdominal hysterectomy may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gynecology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 3.44
+        },
+        {
+          "code": "apc",
+          "valueString": "5362"
+        }
+      ],
+      "concept": [
+        {
+          "code": "SP031",
+          "display": "Hysterectomy: Vaginal"
+        },
+        {
+          "code": "SP032",
+          "display": "Hysterectomy: Laparoscopic"
+        },
+        {
+          "code": "SP033",
+          "display": "Hysterectomy: Open abdominal"
+        }
+      ]
+    },
+    {
+      "code": "SP04Z",
+      "display": "Hysteroscopy",
+      "definition": "A hysteroscopy is a procedure in which your gynecologist passes a thin, lighted camera (hysteroscope) through your vagina and cervix to look inside your uterus. It may be used to find the cause of abnormal bleeding, fertility problems, or repeated miscarriage, and to treat growths such as polyps or fibroids. It is done in a clinic or outpatient surgery center with numbing medicine, sedation, or anesthesia, and typically takes 15 to 60 minutes. No cuts on your belly are needed, and most people go home the same day. Most patients undergo a diagnostic hysteroscopy, or one with a biopsy or polyp removal, but other types such as hysteroscopy with ablation or fibroid or scar tissue removal may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gynecology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5414"
+        }
+      ],
+      "concept": [
+        {
+          "code": "SP041",
+          "display": "Hysteroscopy: Diagnostic, or with biopsy or polyp removal"
+        },
+        {
+          "code": "SP042",
+          "display": "Hysteroscopy: with treatment (ablation, fibroid or scar tissue removal)"
+        }
+      ]
+    },
+    {
+      "code": "SP060",
+      "display": "Ovary or fallopian tube surgery (cystectomy)",
+      "definition": "An ovary or fallopian tube surgery is a procedure to remove a cyst from your ovary (cystectomy) or treat another problem with the ovary or fallopian tube, while saving as much healthy tissue as possible. Your gynecologist may recommend it if a cyst is large, painful, not going away, or looks unusual on imaging. The surgery is usually done laparoscopically, through a few small cuts using a camera, in an operating room under general anesthesia, and typically takes one to two hours. Many people go home the same day. The removed tissue is sent to a lab so your care team can confirm the diagnosis and plan follow-up.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gynecology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5361"
+        }
+      ]
+    },
+    {
+      "code": "SP10Z",
+      "display": "Colposcopy & cervical biopsy",
+      "definition": "A colposcopy and cervical biopsy is an exam in which your gynecologist uses a magnifying instrument (colposcope) to closely look at your cervix and, if needed, take a small tissue sample. It is usually done after an abnormal Pap test or a positive human papillomavirus (HPV) test. The exam takes place in the office, typically lasts 10 to 20 minutes, and you may generally feel mild cramping or a pinch with a biopsy. The tissue is sent to a lab for testing. Most patients undergo a colposcopy with biopsy, but other types such as a colposcopy only, a cervical biopsy only, or removal of abnormal cervical tissue with a cone biopsy or loop excision (LEEP) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gynecology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.8
+        },
+        {
+          "code": "apc",
+          "valueString": "5412"
+        }
+      ],
+      "concept": [
+        {
+          "code": "SP101",
+          "display": "Colposcopy & cervical biopsy: Colposcopy only"
+        },
+        {
+          "code": "SP102",
+          "display": "Colposcopy & cervical biopsy: Colposcopy with biopsy"
+        },
+        {
+          "code": "SP103",
+          "display": "Colposcopy & cervical biopsy: Cervical biopsy only"
+        },
+        {
+          "code": "SP104",
+          "display": "Colposcopy & cervical biopsy: Cervical excision (cone biopsy / LEEP)"
+        }
+      ]
+    },
+    {
+      "code": "SP130",
+      "display": "Tubal ligation",
+      "definition": "A tubal ligation is surgery to close, block, or remove your fallopian tubes so that eggs can't reach the uterus, providing permanent birth control. You may choose it if you are sure you don't want future pregnancies; it may also be done right after childbirth. A gynecologist performs it in an operating room, usually through one or two small cuts using a camera (laparoscopy), under general anesthesia, and it typically takes about 30 minutes. Most people go home the same day. Tubal ligation is a highly effective, long-term form of birth control, and your doctor can talk with you about whether it is right for you.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Gynecology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5361"
+        }
+      ]
+    },
+    {
+      "code": "UP01Z",
+      "display": "Bladder neck or urinary sphincter surgery",
+      "definition": "A bladder neck or urinary sphincter surgery is a procedure to open a narrowing where your bladder empties into the urethra (the bladder neck) or at the muscle ring that controls urine flow (the sphincter). Your urologist may recommend it if you have a weak stream, trouble emptying your bladder, or scar tissue narrowing the outlet. The urologist passes a thin scope through the urethra, so there are usually no cuts on the skin, and the procedure is done under anesthesia. Most patients undergo a resection, but other types such as an incision or contracture release, or a sphincterotomy, may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5374"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UP012",
+          "display": "Bladder neck or urinary sphincter surgery: Resection"
+        }
+      ]
+    },
+    {
+      "code": "UP020",
+      "display": "Circumcision",
+      "definition": "A circumcision is a procedure to remove the foreskin, the skin that covers the tip of the penis. It may be done for newborns, or for older children and adults with problems such as a tight foreskin, repeated infections, or personal or religious reasons. A pediatrician, obstetrician, or urologist performs it with numbing medicine, and older children and adults may receive general anesthesia. The procedure typically takes 15 to 45 minutes, and you or your child usually go home the same day. Your care team explains how to care for the area while it heals.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5373"
+        }
+      ]
+    },
+    {
+      "code": "UP03Z",
+      "display": "Cystourethroscopy / ureteroscopy",
+      "definition": "A cystourethroscopy or ureteroscopy is a procedure in which your urologist passes a thin camera through your urethra to look inside your bladder and urethra (cystourethroscopy) and, when needed, up into the tubes that drain your kidneys (ureteroscopy). It helps find and treat problems such as stones, blockages, bleeding, or growths without external cuts. Simple exams may use numbing gel in the office, while treatment is usually done under anesthesia. Most patients undergo treatment of a stent, stone, stricture or small lesion, but other types such as a diagnostic exam, bladder tumor removal, a ureteroscopy, or a permanent urethral stent or prostate lift implant may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.73
+        },
+        {
+          "code": "apc",
+          "valueString": "5374"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UP031",
+          "display": "Cystourethroscopy / ureteroscopy: Diagnostic without biopsy"
+        },
+        {
+          "code": "UP032",
+          "display": "Cystourethroscopy / ureteroscopy: Diagnostic with biopsy or catheter study"
+        },
+        {
+          "code": "UP033",
+          "display": "Cystourethroscopy / ureteroscopy: Treatment of stent, bladder stone, stricture or small lesion"
+        },
+        {
+          "code": "UP034",
+          "display": "Cystourethroscopy / ureteroscopy: Bladder tumor removal (TURBT)"
+        },
+        {
+          "code": "UP035",
+          "display": "Cystourethroscopy / ureteroscopy: with ureteroscopy"
+        }
+      ]
+    },
+    {
+      "code": "UP040",
+      "display": "Hydrocelectomy",
+      "definition": "A hydrocelectomy is an outpatient surgery to remove a hydrocele, a fluid-filled sac around a testicle that causes swelling of the scrotum. Your urologist may recommend it if the swelling is large, uncomfortable, or not going away on its own. Under general or regional anesthesia, the urologist makes a small incision in the scrotum or lower belly, drains the fluid, and removes or folds the sac lining to help keep fluid from coming back. The procedure typically takes 30 to 60 minutes, and you usually go home the same day. Your care team explains how to manage swelling while you heal.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5341"
+        }
+      ]
+    },
+    {
+      "code": "UP06Z",
+      "display": "Urethra repair and reconstruction (urethroplasty)",
+      "definition": "A urethra repair and reconstruction (urethroplasty) is surgery to fix narrowing, injury, or abnormal openings in the urethra, the tube that carries urine out of the body. Your urologist may recommend it if scar tissue, trauma, or a birth difference causes a weak stream, spraying, infections, or trouble urinating. Depending on the problem, the urologist may widen the opening, close a hole, or rebuild a section, sometimes using a tissue graft from inside your cheek. The surgery is done under anesthesia. Most patients undergo a meatotomy, meatoplasty, or urethrotomy, but other types such as urethral or fistula repair, anterior urethroplasty, or posterior urethroplasty may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.24
+        },
+        {
+          "code": "apc",
+          "valueString": "5374"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UP061",
+          "display": "Urethra repair and reconstruction (urethroplasty): Meatotomy, meatoplasty & urethrotomy"
+        },
+        {
+          "code": "UP063",
+          "display": "Urethra repair and reconstruction (urethroplasty): Anterior urethroplasty"
+        }
+      ]
+    },
+    {
+      "code": "UP08Z",
+      "display": "Kidney and ureter stone treatment (lithotripsy)",
+      "definition": "A kidney and ureter stone treatment (lithotripsy) is a procedure to break up or remove stones in your kidney or ureter (the tube that carries urine from the kidney to the bladder) that are too large to pass or are causing pain, infection, or blockage. Your urologist chooses the approach based on the size, type, and location of the stone. The procedure is done in a hospital or surgery center under anesthesia or sedation, and many people go home the same day. Your care team may place a temporary tube (stent) to help urine drain while you heal. Most patients undergo stone removal with a scope (ureteroscopy), but other types such as shock wave lithotripsy with no incision or stone removal through a small incision in the back (percutaneous nephrolithotomy, or PCNL) may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.48
+        },
+        {
+          "code": "apc",
+          "valueString": "5375"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UP081",
+          "display": "Kidney and ureter stone treatment (lithotripsy): Shock wave lithotripsy, no incision (ESWL)"
+        },
+        {
+          "code": "UP082",
+          "display": "Kidney and ureter stone treatment (lithotripsy): Stone removal with a scope (ureteroscopy)"
+        },
+        {
+          "code": "UP083",
+          "display": "Kidney and ureter stone treatment (lithotripsy): Stone removal through a small incision (PCNL)"
+        }
+      ]
+    },
+    {
+      "code": "UP11Z",
+      "display": "Prostate biopsy",
+      "definition": "A prostate biopsy is a procedure to take small samples of tissue from your prostate so they can be checked for cancer under a microscope. Your urologist may recommend it if a blood test shows a raised prostate-specific antigen (PSA) level, an exam finds a lump, or an MRI shows an area of concern. Using numbing medicine, and sometimes sedation, your urologist guides a thin needle through the rectum or the skin between the scrotum and anus to collect several samples. The procedure typically takes about 15 to 30 minutes, and you go home the same day. Most patients undergo an ultrasound-guided biopsy, but other types such as a non-imaging guided biopsy or an MRI-guided or extended-sample biopsy may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5375"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UP112",
+          "display": "Prostate biopsy: Ultrasound-guided"
+        }
+      ]
+    },
+    {
+      "code": "UP12Z",
+      "display": "Prostatectomy",
+      "definition": "A prostatectomy is a surgery to remove the prostate gland, the small gland below the bladder that helps make semen. Your urologist may recommend it to treat prostate cancer or, in some cases, a severely enlarged prostate. You receive general anesthesia, so you are asleep, and the surgery is done in the hospital through several small incisions using a camera and robotic tools, or through one larger incision. A catheter drains your bladder while the area heals. Most patients undergo a laparoscopic or robotic prostatectomy, but other types such as an open prostatectomy, with or without removal of nearby lymph nodes, may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5362"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UP123",
+          "display": "Prostatectomy: Laparoscopic or robotic"
+        }
+      ]
+    },
+    {
+      "code": "UT01Z",
+      "display": "AV access for dialysis",
+      "definition": "An AV access for dialysis is a procedure to create a strong, reliable connection between an artery and a vein (arteriovenous, or AV, access), usually in your arm, so needles can be placed for hemodialysis. Your vascular surgeon performs it in an outpatient surgery center or hospital, typically with numbing medicine or a nerve block and sedation. The new access usually needs several weeks to mature before it can be used. Your care team checks the access at follow-up visits to make sure blood is flowing well. Most patients undergo a direct AV fistula, but other types such as a fistula with vein transposition or graft, revision or clot removal, or percutaneous (through-the-skin) fistula creation may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5184"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UT011",
+          "display": "AV access for dialysis: Direct AV fistula"
+        },
+        {
+          "code": "UT012",
+          "display": "AV access for dialysis: Fistula with vein transposition, or graft"
+        },
+        {
+          "code": "UT013",
+          "display": "AV access for dialysis: Revision or clot removal"
+        }
+      ]
+    },
+    {
+      "code": "UT02Z",
+      "display": "Dialysis",
+      "definition": "Dialysis is a treatment that removes waste and extra fluid from your blood when your kidneys are no longer able to do this on their own. Your nephrologist (kidney doctor) recommends it for kidney failure and sets your schedule and settings. In hemodialysis, your blood flows through a filter machine, typically for about three to four hours, three times a week at a dialysis center, while nurses and technicians monitor you. Many people feel better once their treatments are regular. Most patients undergo hemodialysis, but other types such as peritoneal dialysis or hemofiltration may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Urology / Nephrology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 2.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5401"
+        }
+      ],
+      "concept": [
+        {
+          "code": "UT021",
+          "display": "Dialysis: Other dialysis (peritoneal dialysis, hemofiltration)"
+        },
+        {
+          "code": "UT022",
+          "display": "Dialysis: Hemodialysis"
+        }
+      ]
+    },
+    {
+      "code": "VE010",
+      "display": "Eye exam",
+      "definition": "An eye exam is a check of how well you see and of the overall health of your eyes. Your optometrist or ophthalmologist tests your vision, measures whether you need glasses or contacts, checks eye pressure, and looks at the inside of your eyes for signs of conditions like glaucoma, cataracts, or diabetic eye disease. Your eye doctor may use drops to widen (dilate) your pupils for a better view. Most exams take about 30 to 60 minutes in the office. Regular exams can help find eye problems early, when they may be easier to treat.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "item_service"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ophthalmology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5012"
+        }
+      ]
+    },
+    {
+      "code": "VP01Z",
+      "display": "Cataract surgery",
+      "definition": "Cataract surgery is an outpatient procedure to remove the cloudy natural lens of your eye (a cataract) and replace it with a clear artificial lens (intraocular lens). Your ophthalmologist performs it in a surgery center, usually with numbing eye drops and light sedation, so you stay awake but relaxed. Through a tiny opening, your surgeon breaks up and removes the cloudy lens, then places the new lens. The surgery typically takes about 15 to 30 minutes, and you go home the same day. Most patients undergo a standard cataract extraction, but other types such as cataract surgery with a glaucoma drainage stent (minimally invasive glaucoma surgery, or MIGS) may be performed, which could affect your total cost.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ophthalmology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5491"
+        }
+      ],
+      "concept": [
+        {
+          "code": "VP011",
+          "display": "Cataract surgery: Cataract removal (with or without lens implant)"
+        },
+        {
+          "code": "VP012",
+          "display": "Cataract surgery: with glaucoma treatment (stent or laser)"
+        }
+      ]
+    },
+    {
+      "code": "VP020",
+      "display": "Retinal repair surgery",
+      "definition": "Retinal repair surgery is an outpatient procedure to fix a problem with your retina, the light-sensing layer at the back of your eye, such as a detachment, tear, or hole. Your retina specialist (ophthalmologist) performs it in a surgery center or hospital, usually with numbing medicine and sedation. Depending on the problem, your surgeon may remove the gel inside the eye (vitrectomy), seal tears with a laser or freezing treatment, or place a gas bubble or band to hold the retina in place. Surgery typically takes one to two hours. Prompt repair can help protect your vision, and your eye doctor follows your healing closely.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ophthalmology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5492"
+        }
+      ]
+    },
+    {
+      "code": "VP03Z",
+      "display": "Glaucoma surgery",
+      "definition": "A glaucoma surgery is a procedure to lower the pressure inside your eye when eye drops, pills, or laser treatment haven't controlled it well enough. High eye pressure can damage the optic nerve, which carries vision signals to your brain. Your ophthalmologist performs the surgery in a surgery center or hospital, usually with numbing medicine and light sedation, and it typically takes about 30 to 90 minutes. Your surgeon creates a new drainage path for fluid, widens the eye's natural drainage canal, or places a small drainage tube, and you usually go home the same day. Most patients undergo glaucoma filtration surgery (trabeculectomy), but other types such as canaloplasty, a drainage tube implant, or a tube revision may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ophthalmology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5492"
+        }
+      ],
+      "concept": [
+        {
+          "code": "VP031",
+          "display": "Glaucoma surgery: Glaucoma filtration surgery (trabeculectomy)"
+        },
+        {
+          "code": "VP032",
+          "display": "Glaucoma surgery: Canaloplasty or drainage tube implant"
+        },
+        {
+          "code": "VP033",
+          "display": "Glaucoma surgery: Tube revisions"
+        }
+      ]
+    },
+    {
+      "code": "VP040",
+      "display": "YAG laser capsulotomy",
+      "definition": "A YAG laser capsulotomy is an in-office laser treatment that clears cloudy vision caused by a thin membrane behind your lens implant becoming hazy after cataract surgery (posterior capsule opacification). Your ophthalmologist uses a YAG (yttrium-aluminum-garnet) laser to make a small opening in the cloudy membrane, letting light pass through clearly again. You receive numbing and dilating drops, and the treatment itself typically takes about 5 to 10 minutes. No incision is needed, and you generally feel little discomfort. Many people notice clearer vision within a day or so, and your eye doctor checks your eye pressure afterward.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Ophthalmology"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 4.5
+        },
+        {
+          "code": "apc",
+          "valueString": "5481"
+        }
+      ]
+    },
+    {
+      "code": "WT010",
+      "display": "Cardiac rehabilitation",
+      "definition": "Cardiac rehabilitation is a supervised outpatient program that helps you recover and build strength after a heart attack, heart surgery, a stent procedure, or a diagnosis of heart failure. Your program is led by a team that may include nurses, exercise physiologists, and dietitians, working with your cardiologist. Sessions combine monitored exercise with education on heart-healthy eating, medicines, and managing stress, typically two to three times a week for about 12 weeks. Your heart rate and blood pressure are checked during exercise. Cardiac rehab can help you build confidence, improve fitness, and lower your risk of future heart problems.",
+      "property": [
+        {
+          "code": "type",
+          "valueString": "encounter"
+        },
+        {
+          "code": "disease-area",
+          "valueString": "Rehabilitation"
+        },
+        {
+          "code": "place-of-service",
+          "valueString": "outpatient"
+        },
+        {
+          "code": "shoppability",
+          "valueDecimal": 5.0
+        },
+        {
+          "code": "apc",
+          "valueString": "5771"
+        }
+      ]
+    }
+  ]
+}

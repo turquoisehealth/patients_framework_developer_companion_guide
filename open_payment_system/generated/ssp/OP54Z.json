@@ -1,0 +1,481 @@
+{
+  "id": "OP54Z",
+  "version": "2.0",
+  "title": "Inpatient delivery",
+  "patient_description": "An inpatient delivery is the hospital stay for the birth of your baby, including care during labor, the delivery itself, and recovery afterward. Your obstetrician or certified nurse-midwife leads your care, with nurses monitoring you and your baby's heart rate throughout labor. Pain relief options, such as an epidural, are available. After birth, your team checks your bleeding and recovery and helps you start feeding your baby. Most patients undergo a vaginal delivery (including vaginal birth after cesarean, or VBAC), but other types such as a cesarean delivery (C-section) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers an inpatient admission for childbirth, by vaginal or cesarean delivery. Contents include all services provided during the hospital stay: the professional and facility components, anesthesia, pathology, labs, and imaging. Variants are based on delivery type (vaginal or cesarean).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Obstetrics / Newborns",
+  "place_of_service": "inpatient",
+  "shoppability": 4.0,
+  "apc": null,
+  "ms_drg": "788",
+  "average_gross_charges": {
+    "facility": 30031.15,
+    "facility_carveouts": null,
+    "professional": 2218.76,
+    "anesthesia": 404.49,
+    "lab_pathology": 117.16,
+    "radiology": 46.64
+  },
+  "anchor_codes": [
+    {
+      "code": "768",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "783",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "784",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "785",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "786",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "787",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "788",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "796",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "797",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "798",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "805",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "806",
+      "code_type": "MS-DRG"
+    },
+    {
+      "code": "807",
+      "code_type": "MS-DRG"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "OP541",
+      "name": "Vaginal (incl. VBAC)",
+      "anchor_codes": [
+        {
+          "code": "768",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "796",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "797",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "798",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "805",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "806",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "807",
+          "code_type": "MS-DRG"
+        }
+      ]
+    },
+    {
+      "id": "OP542",
+      "name": "C-section",
+      "anchor_codes": [
+        {
+          "code": "783",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "784",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "785",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "786",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "787",
+          "code_type": "MS-DRG"
+        },
+        {
+          "code": "788",
+          "code_type": "MS-DRG"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "768",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery with O.R. Procedures"
+    },
+    {
+      "code": "783",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Cesarean Section with Sterilization with MCC"
+    },
+    {
+      "code": "784",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Cesarean Section with Sterilization with CC"
+    },
+    {
+      "code": "785",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Cesarean Section with Sterilization without CC/MCC"
+    },
+    {
+      "code": "786",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Cesarean Section without Sterilization with MCC"
+    },
+    {
+      "code": "787",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Cesarean Section without Sterilization with CC"
+    },
+    {
+      "code": "788",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Cesarean Section without Sterilization without CC/MCC"
+    },
+    {
+      "code": "796",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery with Sterilization or D&C with MCC"
+    },
+    {
+      "code": "797",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery with Sterilization or D&C with CC"
+    },
+    {
+      "code": "798",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery with Sterilization or D&C without CC/MCC"
+    },
+    {
+      "code": "805",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery without Sterilization or D&C with MCC"
+    },
+    {
+      "code": "806",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery without Sterilization or D&C with CC"
+    },
+    {
+      "code": "807",
+      "code_type": "MS-DRG",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": null,
+      "description": "Vaginal Delivery without Sterilization or D&C without CC/MCC"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9697347378143256,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.4926970574382697,
+      "description": "Sterile"
+    },
+    {
+      "code": "0300",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9658723713539404,
+      "description": "General"
+    },
+    {
+      "code": "0301",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9658723713539404,
+      "description": "Chemistry"
+    },
+    {
+      "code": "0302",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9658723713539404,
+      "description": "Immunology"
+    },
+    {
+      "code": "0305",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9658723713539404,
+      "description": "Hematology"
+    },
+    {
+      "code": "0360",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.3043922610980718,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5717627425950537,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.36305588755055906,
+      "description": "General"
+    },
+    {
+      "code": "0720",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8232704955347947,
+      "description": "General"
+    },
+    {
+      "code": "00851",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.880851,
+      "description": "Anesthesia for intraperitoneal procedures in lower abdomen including laparoscopy; Tubal ligation/transection"
+    },
+    {
+      "code": "01961",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for cesarean delivery only"
+    },
+    {
+      "code": "01967",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Neuraxial labor analgesia/anesthesia for planned vaginal delivery (this includes any repeat subarachnoid needle placement and drug injection and/or any necessary replacement of an epidural catheter during labor)"
+    },
+    {
+      "code": "01968",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.696926,
+      "description": "Anesthesia for cesarean delivery following neuraxial labor analgesia/anesthesia (list separately in addition to code for primary procedure performed)"
+    },
+    {
+      "code": "58605",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.627778,
+      "description": "Ligation or transection of fallopian tube(s), abdominal or vaginal approach, postpartum, unilateral or bilateral, during same hospitalization (separate procedure)"
+    },
+    {
+      "code": "58611",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.817818,
+      "description": "Ligation or transection of fallopian tube(s) when done at the time of cesarean delivery or intra-abdominal surgery (not a separate procedure) (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "59025",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.631167,
+      "description": "Fetal non-stress test"
+    },
+    {
+      "code": "59160",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.691176,
+      "description": "Curettage, postpartum"
+    },
+    {
+      "code": "59409",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.464153,
+      "description": "Vaginal delivery only (without antepartum/postpartum)"
+    },
+    {
+      "code": "59514",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.653882,
+      "description": "Cesarean delivery only"
+    },
+    {
+      "code": "71045",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.970588,
+      "description": "X-ray of chest for viewing single structure"
+    },
+    {
+      "code": "74018",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.573529,
+      "description": "X-ray of abdomen with 1 image"
+    },
+    {
+      "code": "88302",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.661774,
+      "description": "Level II - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.544118,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.699891,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "99231",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.561121,
+      "description": "Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and straightforward or low level of medical decision making. when using total time on the date of the encounter for code selection, 25 minutes must be met or exceeded"
+    },
+    {
+      "code": "99232",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.766607,
+      "description": "Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and moderate level of medical decision making. when using total time on the date of the encounter for code selection, 35 minutes must be met or exceeded"
+    },
+    {
+      "code": "99472",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.75,
+      "description": "Subsequent inpatient pediatric critical care, per day, for the evaluation and management of a critically ill infant or young child, 29 days through 24 months of age"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

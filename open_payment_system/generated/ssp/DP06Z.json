@@ -1,0 +1,153 @@
+{
+  "id": "DP06Z",
+  "version": "2.0",
+  "title": "Skin lesion localization",
+  "patient_description": "Skin lesion localization is a procedure in which a radiologist uses imaging to mark the exact spot of a small abnormal area, often in the breast, so a surgeon can find and remove it. It is used when the area is too small to feel. After numbing the skin, the radiologist uses ultrasound, magnetic resonance imaging (MRI), stereotactic (3D X-ray), or mammogram guidance to place a thin wire, tiny marker, or seed at the site. You generally feel pressure, and the procedure typically takes 30 to 60 minutes. Most patients undergo localization using ultrasound, MRI, or stereotactic guidance, but other types such as localization using mammogram guidance may be performed, which could affect your total cost.",
+  "physician_description": "This package covers image-guided placement of a clip, wire, or marker in the breast or soft tissue to mark an area before surgery. Contents include all services provided during the procedure: the professional and facility components, pathology, and imaging. Variants are based on the imaging guidance used (ultrasound, MRI, or stereotactic, or mammography).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5071",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 7369.76,
+    "facility_carveouts": null,
+    "professional": 300.88,
+    "anesthesia": null,
+    "lab_pathology": 49.5,
+    "radiology": 155.75
+  },
+  "anchor_codes": [
+    {
+      "code": "10035",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19281",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19283",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19285",
+      "code_type": "CPT"
+    },
+    {
+      "code": "19287",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "DP061",
+      "name": "Ultrasound, MRI or stereotactic guidance",
+      "anchor_codes": [
+        {
+          "code": "10035",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19283",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19285",
+          "code_type": "CPT"
+        },
+        {
+          "code": "19287",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP062",
+      "name": "Mammographic guidance",
+      "anchor_codes": [
+        {
+          "code": "19281",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "10035",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Placement of soft tissue localization device (non-breast)"
+    },
+    {
+      "code": "19281",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous placement of breast marker, 1st lesion with mammography"
+    },
+    {
+      "code": "19283",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous placement of breast localization device(s), initial lesion, with stereotactic guidance"
+    },
+    {
+      "code": "19285",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous breast lesion localization with ultrasound guidance"
+    },
+    {
+      "code": "19287",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous placement of breast localization device(s), each additional lesion, with MRI guidance"
+    },
+    {
+      "code": "77065",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7089193921934136,
+      "description": "Diagnostic mammography with CAD, unilateral workup"
+    },
+    {
+      "code": "A4648",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Tissue marker, implantable, any type, each"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.283495,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

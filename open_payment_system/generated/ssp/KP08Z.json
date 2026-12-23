@@ -1,0 +1,209 @@
+{
+  "id": "KP08Z",
+  "version": "2.0",
+  "title": "Non-surgical ankle fracture treatment",
+  "patient_description": "A non-surgical ankle fracture treatment is care for a broken ankle, including the lower ends of the shin bone (tibia) and the outer leg bone (fibula), without an operation. It is used when the bones are stable or can be lined up without surgery. Your orthopedic doctor examines your ankle, reviews X-rays, and, if needed, gently moves the bones back into place using numbing medicine or sedation. Your ankle is then held still with a cast, splint, boot, or brace while it heals, and your care team checks healing at follow-up visits. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+  "physician_description": "This package covers nonsurgical treatment of an ankle or ankle bone fracture with a cast or splint, including cases where the bone is realigned. Contents include all services provided during the procedure: the professional and facility components and imaging. Variants are based on whether the fracture is realigned.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 2.18,
+  "apc": "5112",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3304.94,
+    "facility_carveouts": null,
+    "professional": 914.94,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 72.07
+  },
+  "anchor_codes": [
+    {
+      "code": "27760",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27762",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27786",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27788",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27808",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27810",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27818",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28430",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP081",
+      "name": "without manipulation (cast, splint or sling)",
+      "anchor_codes": [
+        {
+          "code": "27760",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27786",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27808",
+          "code_type": "CPT"
+        },
+        {
+          "code": "28430",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP082",
+      "name": "with manipulation (fracture realignment)",
+      "anchor_codes": [
+        {
+          "code": "27762",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27788",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27810",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27818",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27760",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.6034912718204489,
+      "description": "Closed repair of medial malleolus fracture without manipulation"
+    },
+    {
+      "code": "27762",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation of medial malleolus fracture with manipulation and optional traction"
+    },
+    {
+      "code": "27786",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.6034912718204489,
+      "description": "Closed reduction of distal fibular fracture, non-manipulative"
+    },
+    {
+      "code": "27788",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction and fixation of distal fibular fracture with manipulation"
+    },
+    {
+      "code": "27808",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.6034912718204489,
+      "description": "Repair bimalleolar ankle fracture with immobilization"
+    },
+    {
+      "code": "27810",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed treatment of bimalleolar ankle fracture with manipulation"
+    },
+    {
+      "code": "27818",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction and fixation of trimalleolar ankle fracture"
+    },
+    {
+      "code": "28430",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.6034912718204489,
+      "description": "Closed fixation of uncomplicated talus fracture"
+    },
+    {
+      "code": "73610",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Ankle x-ray with 3 views"
+    },
+    {
+      "code": "96374",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Therapeutic, prophylactic, or diagnostic injection; Intravenous push, single or initial substance/drug"
+    },
+    {
+      "code": "73590",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.537545,
+      "description": "2-view x-ray of tibia and fibula"
+    },
+    {
+      "code": "99285",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.742857,
+      "description": "ED visit for complex medical decision-making involving history/exam/counseling"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "id": "PP01Z",
+  "version": "2.0",
+  "title": "Bronchoscopy",
+  "patient_description": "A bronchoscopy is a procedure in which a lung specialist (pulmonologist) passes a thin, flexible tube with a camera (bronchoscope) through your nose or mouth into your airways. Your doctor may recommend it to look for the cause of a cough, infection, or spot on a lung scan, or to treat a problem in the airways. It is done in a hospital or outpatient procedure room with sedation or general anesthesia and typically takes about 30 to 60 minutes. Your care team monitors your breathing and oxygen throughout. Most patients undergo a diagnostic bronchoscopy with biopsy, but other types such as a diagnostic exam only, an exam with endobronchial ultrasound (EBUS), airway clearing, device placement, or tumor removal may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers outpatient bronchoscopy, using a scope to look inside the airways, most often to wash out or sample lung tissue or lymph nodes. Contents include all services provided during the procedure: the professional and facility components, anesthesia, pathology, labs, and imaging. The cost of the implant is carved out by default. Variants are based on the most advanced procedure performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Pulmonology",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5154",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 13327.58,
+    "facility_carveouts": 3252.66,
+    "professional": 523.07,
+    "anesthesia": 78.21,
+    "lab_pathology": 285.13,
+    "radiology": 57.78
+  },
+  "anchor_codes": [
+    {
+      "code": "31622",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31623",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31624",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31625",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31626",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31628",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31629",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31630",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31631",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31634",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31635",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31636",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31640",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31641",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31645",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31648",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31652",
+      "code_type": "CPT"
+    },
+    {
+      "code": "31653",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "PP011",
+      "name": "Diagnostic",
+      "anchor_codes": [
+        {
+          "code": "31622",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31623",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31624",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PP012",
+      "name": "Diagnostic, with biopsy",
+      "anchor_codes": [
+        {
+          "code": "31625",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31628",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31629",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PP013",
+      "name": "Airway clearing (mucus or foreign body removal)",
+      "anchor_codes": [
+        {
+          "code": "31630",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31635",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31645",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31648",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PP014",
+      "name": "Diagnostic with EBUS-guidance",
+      "anchor_codes": [
+        {
+          "code": "31652",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31653",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "PP017",
+      "name": "Tumor removal or airway widening",
+      "anchor_codes": [
+        {
+          "code": "31640",
+          "code_type": "CPT"
+        },
+        {
+          "code": "31641",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "31622",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy with fluoroscopy, cell washing"
+    },
+    {
+      "code": "31623",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rigid or flexible bronchoscopy with fluoroscopic guidance, including brushing or protected brushings"
+    },
+    {
+      "code": "31624",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rigid/flexible bronchoscopy, including fluoroscopy & bronchial alveolar lavage"
+    },
+    {
+      "code": "31625",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Flexible or rigid bronchoscopy with fluoroscopic guidance and endobronchial biopsy(s)"
+    },
+    {
+      "code": "31626",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With placement of fiducial markers, single or multiple"
+    },
+    {
+      "code": "31628",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rigid/flexible bronchoscopy with x-ray guidance, single lobe transbronchial biopsy"
+    },
+    {
+      "code": "31629",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rigid or flexible bronchoscopy with fluoroscopy and transbronchial needle aspiration biopsies"
+    },
+    {
+      "code": "31630",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With tracheal/bronchial dilation or closed reduction of fracture"
+    },
+    {
+      "code": "31631",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With placement of tracheal stent(s) (includes tracheal/bronchial dilation as required)"
+    },
+    {
+      "code": "31634",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With balloon occlusion, with assessment of air leak, with administration of occlusive substance (e.g., fibrin glue), if performed"
+    },
+    {
+      "code": "31635",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy with foreign body removal"
+    },
+    {
+      "code": "31636",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With placement of bronchial stent(s) (includes tracheal/bronchial dilation as required), initial bronchus"
+    },
+    {
+      "code": "31640",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible; With excision of tumor"
+    },
+    {
+      "code": "31641",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible; With destruction of tumor or relief of stenosis by any method"
+    },
+    {
+      "code": "31645",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible; With therapeutic aspiration of tracheobronchial tree, initial"
+    },
+    {
+      "code": "31648",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With removal of bronchial valve(s), initial lobe"
+    },
+    {
+      "code": "31652",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rigid or flexible bronchoscopy with ebus-guided biopsy of one to two lymph nodes"
+    },
+    {
+      "code": "31653",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Rigid or flexible bronchoscopy with ebus-guided transtracheal aspirates/biopsies from 3+ lymph nodes"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "31627",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With computer-assisted, image-guided navigation (list separately in addition to code for primary procedure[s])"
+    },
+    {
+      "code": "31654",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With transendoscopic endobronchial ultrasound (ebus) during bronchoscopic diagnostic or therapeutic intervention(s) for peripheral lesion(s) (list separately in addition to code for primary procedure[s])"
+    },
+    {
+      "code": "71045",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6170459165444936,
+      "description": "X-ray of chest for viewing single structure"
+    },
+    {
+      "code": "87015",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Concentration (any type), for infectious agents"
+    },
+    {
+      "code": "87070",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Culture, bacterial; Any other source except urine, blood or stool, aerobic, with isolation and presumptive identification of isolates"
+    },
+    {
+      "code": "87102",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Culture, fungi (mold or yeast) isolation, with presumptive identification of isolates; Other source (except blood)"
+    },
+    {
+      "code": "87116",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Culture, tubercle or other acid-fast bacilli (e.g., TB, afb, mycobacteria) any source, with isolation and presumptive identification of isolates"
+    },
+    {
+      "code": "87205",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Smear, primary source with interpretation; Gram or giemsa stain for bacteria, fungi, or cell types"
+    },
+    {
+      "code": "87206",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Smear, primary source with interpretation; Fluorescent and/or acid fast stain for bacteria, fungi, parasites, viruses or cell types"
+    },
+    {
+      "code": "88112",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Cytopathology, selective cellular enhancement technique with interpretation (e.g., liquid based slide preparation method), except cervical or vaginal"
+    },
+    {
+      "code": "88173",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Cytopathology, evaluation of fine needle aspirate; Interpretation and report"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "89051",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Cell count, miscellaneous body fluids (e.g., cerebrospinal fluid, joint fluid), except blood; With differential count"
+    },
+    {
+      "code": "C1874",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Stent, coated/covered, with delivery system"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00520",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.936616,
+      "description": "Anesthesia for closed chest procedures; (Including bronchoscopy) not otherwise specified"
+    },
+    {
+      "code": "31638",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.597403,
+      "description": "Bronchoscopy, rigid or flexible, including fluoroscopic guidance, when performed; With revision of tracheal or bronchial stent inserted at previous session (includes tracheal/bronchial dilation as required)"
+    },
+    {
+      "code": "88342",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.525568,
+      "description": "Immunohistochemistry, initial single antibody stain"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "KP34Z",
+  "version": "2.0",
+  "title": "Shoulder replacement",
+  "patient_description": "A shoulder replacement is surgery that removes damaged bone and cartilage in your shoulder and replaces it with metal and plastic parts. Your doctor may recommend it for severe arthritis, a large rotator cuff tear with arthritis, or a complex fracture that causes pain and limits motion. Your orthopedic surgeon performs the procedure in an operating room under anesthesia, and surgery typically takes about two hours. You may go home the same day or after a short hospital stay, with your arm in a sling. Most patients undergo a total shoulder replacement, but other types such as a partial shoulder replacement may be performed, which could affect your total cost.",
+  "physician_description": "This package covers surgery to replace a damaged shoulder joint with an artificial joint, or to revise a prior shoulder replacement. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on whether the replacement is partial or total.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.47,
+  "apc": "5116",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 28509.81,
+    "facility_carveouts": 11690.69,
+    "professional": 2686.75,
+    "anesthesia": 171.68,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "23470",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23472",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23473",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23474",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP341",
+      "name": "Partial",
+      "anchor_codes": [
+        {
+          "code": "23470",
+          "code_type": "CPT"
+        },
+        {
+          "code": "23473",
+          "code_type": "CPT"
+        },
+        {
+          "code": "23474",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP342",
+      "name": "Total",
+      "anchor_codes": [
+        {
+          "code": "23472",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "23470",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Shoulder arthroplasty; Hemiarthroplasty"
+    },
+    {
+      "code": "23472",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Total shoulder arthroplasty, glenohumeral joint (glenoid and proximal humeral replacement)"
+    },
+    {
+      "code": "23473",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision shoulder arthroplasty; Humeral component"
+    },
+    {
+      "code": "23474",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision shoulder arthroplasty; Glenoid component"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9859613428280773,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "C1776",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Joint device (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9493794506612411,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9493794506612411,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9493794506612411,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9493794506612411,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9493794506612411,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9493794506612411,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01630",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.831683,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on humeral head and neck, sternoclavicular joint, acromioclavicular joint, and shoulder joint; Not otherwise specified"
+    },
+    {
+      "code": "01638",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.884556,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on humeral head and neck, sternoclavicular joint, acromioclavicular joint, and shoulder joint; Total shoulder replacement"
+    },
+    {
+      "code": "64415",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.601752,
+      "description": "Injection(s), anesthetic agent(s) and/or steroid; Brachial plexus, including imaging guidance, when performed"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

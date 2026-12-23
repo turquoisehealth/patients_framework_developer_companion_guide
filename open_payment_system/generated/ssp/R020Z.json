@@ -1,0 +1,120 @@
+{
+  "id": "R020Z",
+  "version": "2.0",
+  "title": "Cardiac PET scan",
+  "patient_description": "A cardiac positron emission tomography (PET) scan is a nuclear imaging test that measures blood flow to your heart muscle and shows whether heart tissue is healthy. Your doctor may order it to look for blocked heart arteries, especially when other tests are unclear, or to check heart damage before a procedure. A nuclear medicine technologist injects a small amount of tracer through an IV, and images are taken at rest and after a medicine that makes your heart work as if you were exercising. It typically includes a cardiovascular stress test, in which your care team records your heart's electrical activity with an electrocardiogram (ECG) and tracks your heart rate and blood pressure while the stress medicine is given. The test typically takes one to two hours. A cardiologist reviews the results to help plan your care.",
+  "physician_description": "This package covers a cardiac positron emission tomography (PET) scan that measures blood flow to the heart muscle at rest and under stress. Contents include the full service, both technical and professional components, plus the radiotracer where applicable. Newer specialty tracers with separate Medicare payment may be billed separately.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 3.5,
+  "apc": "5594",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 10806.62,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 207.34
+  },
+  "anchor_codes": [
+    {
+      "code": "78430",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78431",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78433",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78459",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78492",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "78430",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial perfusion imaging, positron emission tomography (PET), rest and/or stress, without CT"
+    },
+    {
+      "code": "78431",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial perfusion imaging, PET, rest and/or stress, with CT transmission scan"
+    },
+    {
+      "code": "78433",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial perfusion imaging, PET, rest and stress, with or without pharmacologic stress"
+    },
+    {
+      "code": "78459",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial imaging, positron emission tomography (PET), metabolic evaluation study with or without ECG gating, when performed; Single study"
+    },
+    {
+      "code": "78492",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Myocardial imaging, positron emission tomography (PET), perfusion study (including ventricular wall motion and/or ejection fraction when performed); Multiple studies at rest and/or stress"
+    },
+    {
+      "code": "78434",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Absolute quantitation of myocardial blood flow (aqmbf), positron emission tomography (PET), rest and pharmacologic stress (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "A9552",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Fluorodeoxyglucose f-18 fdg, diagnostic, per study dose, up to 45 millicuries"
+    },
+    {
+      "code": "A9555",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Rubidium rb-82, diagnostic, per study dose, up to 60 millicuries"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

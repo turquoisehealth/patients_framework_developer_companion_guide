@@ -1,0 +1,155 @@
+{
+  "id": "UP11Z",
+  "version": "2.0",
+  "title": "Prostate biopsy",
+  "patient_description": "A prostate biopsy is a procedure to take small samples of tissue from your prostate so they can be checked for cancer under a microscope. Your urologist may recommend it if a blood test shows a raised prostate-specific antigen (PSA) level, an exam finds a lump, or an MRI shows an area of concern. Using numbing medicine, and sometimes sedation, your urologist guides a thin needle through the rectum or the skin between the scrotum and anus to collect several samples. The procedure typically takes about 15 to 30 minutes, and you go home the same day. Most patients undergo an ultrasound-guided biopsy, but other types such as a non-imaging guided biopsy or an MRI-guided or extended-sample biopsy may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a needle biopsy of the prostate to check for cancer. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. Variants are based on imaging guidance (none, ultrasound, or MRI) and the number of samples.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5375",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 11148.26,
+    "facility_carveouts": null,
+    "professional": 747.58,
+    "anesthesia": 63.13,
+    "lab_pathology": null,
+    "radiology": 216.67
+  },
+  "anchor_codes": [
+    {
+      "code": "55700",
+      "code_type": "CPT"
+    },
+    {
+      "code": "55706",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "UP112",
+      "name": "Ultrasound-guided",
+      "anchor_codes": [
+        {
+          "code": "55700",
+          "code_type": "CPT"
+        },
+        {
+          "code": "55706",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "55700",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy of prostate; Needle or punch, single or multiple, any approach"
+    },
+    {
+      "code": "55706",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy of prostate; Saturation sampling for prostate mapping"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9068422306148141,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7407709843149264,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8081215338028648,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8516042325882073,
+      "description": "General"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for procedures on the integumentary system on the extremities, anterior trunk and perineum; Not otherwise specified"
+    },
+    {
+      "code": "76872",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.563009,
+      "description": "Ultrasound, transrectal"
+    },
+    {
+      "code": "G0416",
+      "code_type": "HCPCS",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.653846,
+      "description": "Surgical pathology, gross and microscopic examinations, for prostate needle biopsy, any method"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

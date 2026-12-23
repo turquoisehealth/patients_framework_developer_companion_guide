@@ -1,0 +1,313 @@
+{
+  "id": "KP09Z",
+  "version": "2.0",
+  "title": "Non-surgical upper arm fracture treatment",
+  "patient_description": "A non-surgical upper arm fracture treatment is care for a broken upper arm bone (humerus), including breaks near the shoulder or elbow, without an operation. It is used when the break is stable or can be lined up without surgery. Your orthopedic doctor examines your arm, reviews X-rays, and, if needed, gently moves the bone back into line using numbing medicine or sedation. Your arm is then supported with a sling, splint, cast, or functional brace while it heals, and your care team checks progress at follow-up visits. Most patients undergo treatment without manipulation, but other types such as treatment with fracture realignment may be performed, which could affect your total cost.",
+  "physician_description": "This package covers nonsurgical treatment of an upper arm bone (humerus) fracture with a cast, splint, or sling, including cases where the bone is realigned. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. Variants are based on whether the fracture is realigned.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 2.6,
+  "apc": "5111",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3534.89,
+    "facility_carveouts": null,
+    "professional": 861.62,
+    "anesthesia": 40.04,
+    "lab_pathology": null,
+    "radiology": 43.24
+  },
+  "anchor_codes": [
+    {
+      "code": "23600",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23605",
+      "code_type": "CPT"
+    },
+    {
+      "code": "23620",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24505",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24530",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24535",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24560",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24565",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24576",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24620",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP091",
+      "name": "without manipulation (cast, splint or sling)",
+      "anchor_codes": [
+        {
+          "code": "23600",
+          "code_type": "CPT"
+        },
+        {
+          "code": "23620",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24500",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24530",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24560",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24576",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP092",
+      "name": "with manipulation (fracture realignment)",
+      "anchor_codes": [
+        {
+          "code": "23605",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24505",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24535",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24565",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24620",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "23600",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of proximal humerus fracture, non-manipulative"
+    },
+    {
+      "code": "23605",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.8906828119744366,
+      "description": "Manipulation and/or traction to treat neck of humerus fracture"
+    },
+    {
+      "code": "23620",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of humeral greater tuberosity fracture without manipulation"
+    },
+    {
+      "code": "24500",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation of humeral shaft fracture, no manipulation"
+    },
+    {
+      "code": "24505",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.8906828119744366,
+      "description": "Manipulation and/or skeletal traction to fix humeral shaft fracture"
+    },
+    {
+      "code": "24530",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fracture reduction of humeral supracondylar/transcondylar without manipulation"
+    },
+    {
+      "code": "24535",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.8906828119744366,
+      "description": "Manipulation and possible traction to fix humeral fracture involving supracondylar or transcondylar region"
+    },
+    {
+      "code": "24560",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed fixation of medial/lateral humeral epicondyle fracture"
+    },
+    {
+      "code": "24565",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.8906828119744366,
+      "description": "Closed reduction of humeral epicondyle fracture with manipulation"
+    },
+    {
+      "code": "24576",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed immobilization of humeral condyle fracture, medial or lateral"
+    },
+    {
+      "code": "24620",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.8906828119744366,
+      "description": "Closed manipulation of monteggia type elbow fracture-dislocation"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.40935082408341744,
+      "description": "General"
+    },
+    {
+      "code": "73030",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Two-view x-ray imaging of shoulder for diagnosis"
+    },
+    {
+      "code": "73060",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Radiologic examination; Humerus, minimum of 2 views"
+    },
+    {
+      "code": "73070",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "X-ray of elbow, two-view series"
+    },
+    {
+      "code": "73080",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Three-view x-ray of elbow"
+    },
+    {
+      "code": "96374",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8906828119744366,
+      "description": "Therapeutic, prophylactic, or diagnostic injection; Intravenous push, single or initial substance/drug"
+    },
+    {
+      "code": "G0463",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Outpatient clinic visit to evaluate and treat patient"
+    },
+    {
+      "code": "01730",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.625144,
+      "description": "Anesthesia for all closed procedures on humerus and elbow"
+    },
+    {
+      "code": "73090",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.918258,
+      "description": "X-ray of forearm, two-angle views"
+    },
+    {
+      "code": "99203",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.546432,
+      "description": "Office or other outpatient visit, new patient; Low complexity medical decision making, 30-44 min"
+    },
+    {
+      "code": "99285",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.589515,
+      "description": "ED visit for complex medical decision-making involving history/exam/counseling"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

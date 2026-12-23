@@ -1,0 +1,80 @@
+{
+  "id": "R0220",
+  "version": "2.0",
+  "title": "Parathyroid scan",
+  "patient_description": "A parathyroid scan is a nuclear imaging test that helps find an overactive parathyroid gland, the small glands in your neck that control calcium levels. Your doctor may order it if blood tests show high calcium and parathyroid hormone levels, usually to plan surgery. A nuclear medicine technologist injects a small amount of tracer through an IV, and a camera takes pictures of your neck and chest, often right away and again a couple of hours later. Apart from the IV, the scan is painless, and the visit may take two to three hours in total. The images help your surgeon target the affected gland precisely.",
+  "physician_description": "This package covers a nuclear medicine scan to locate overactive parathyroid glands, often combined with CT imaging. Contents include the full service, both technical and professional components, plus the radiotracer where applicable. Newer specialty tracers with separate Medicare payment may be billed separately.",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5592",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 1457.82,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 492.68
+  },
+  "anchor_codes": [
+    {
+      "code": "78070",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78071",
+      "code_type": "CPT"
+    },
+    {
+      "code": "78072",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "78070",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Parathyroid planar imaging, single phase; Tc-99m sestamibi or tetrofosmin"
+    },
+    {
+      "code": "78071",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Parathyroid planar imaging, dual phase (early and delayed)"
+    },
+    {
+      "code": "78072",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Parathyroid scintigraphy, tomographic (SPECT), with or without concurrent CT transmission scan"
+    },
+    {
+      "code": "A9500",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Technetium tc-99m sestamibi, diagnostic, per study dose"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

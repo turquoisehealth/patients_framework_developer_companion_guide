@@ -1,0 +1,381 @@
+{
+  "id": "SP10Z",
+  "version": "2.0",
+  "title": "Colposcopy & cervical biopsy",
+  "patient_description": "A colposcopy and cervical biopsy is an exam in which your gynecologist uses a magnifying instrument (colposcope) to closely look at your cervix and, if needed, take a small tissue sample. It is usually done after an abnormal Pap test or a positive human papillomavirus (HPV) test. The exam takes place in the office, typically lasts 10 to 20 minutes, and you may generally feel mild cramping or a pinch with a biopsy. The tissue is sent to a lab for testing. Most patients undergo a colposcopy with biopsy, but other types such as a colposcopy only, a cervical biopsy only, or removal of abnormal cervical tissue with a cone biopsy or loop excision (LEEP) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a magnified exam of the cervix (colposcopy) with biopsy, or removal of abnormal cervical tissue (cone biopsy). Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. Variants are based on the most extensive procedure performed and whether colposcopy is used.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Gynecology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.8,
+  "apc": "5412",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 14233.48,
+    "facility_carveouts": null,
+    "professional": 360.14,
+    "anesthesia": 31.88,
+    "lab_pathology": 241.76,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "56820",
+      "code_type": "CPT"
+    },
+    {
+      "code": "56821",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57420",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57421",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57452",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57454",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57455",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57456",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57460",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57461",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57505",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57520",
+      "code_type": "CPT"
+    },
+    {
+      "code": "57522",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "SP101",
+      "name": "Colposcopy only",
+      "anchor_codes": [
+        {
+          "code": "56820",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57420",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57452",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57456",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "SP102",
+      "name": "Colposcopy with biopsy",
+      "anchor_codes": [
+        {
+          "code": "56821",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57421",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57454",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57455",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "SP103",
+      "name": "Cervical biopsy only",
+      "anchor_codes": [
+        {
+          "code": "57500",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57505",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "SP104",
+      "name": "Cervical excision (cone biopsy / LEEP)",
+      "anchor_codes": [
+        {
+          "code": "57460",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57461",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57520",
+          "code_type": "CPT"
+        },
+        {
+          "code": "57522",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "56820",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colposcopy of the vulva"
+    },
+    {
+      "code": "56821",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colposcopy of the vulva; With biopsy(s)"
+    },
+    {
+      "code": "57420",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Colposcopy of the entire vagina, with cervix if present"
+    },
+    {
+      "code": "57421",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Colposcopy of the entire vagina, with cervix if present; With biopsy(s) of vagina/cervix"
+    },
+    {
+      "code": "57452",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Colposcopy of the cervix including upper/adjacent vagina"
+    },
+    {
+      "code": "57454",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Colposcopy of the cervix including upper/adjacent vagina; With biopsy(s) of the cervix and endocervical curettage"
+    },
+    {
+      "code": "57455",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Colposcopy of the cervix including upper/adjacent vagina; With biopsy(s) of the cervix"
+    },
+    {
+      "code": "57456",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Colposcopy of the cervix including upper/adjacent vagina; With endocervical curettage"
+    },
+    {
+      "code": "57460",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colposcopy of the cervix including upper/adjacent vagina; With loop electrode biopsy(s) of the cervix"
+    },
+    {
+      "code": "57461",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Colposcopy of the cervix including upper/adjacent vagina; With loop electrode conization of the cervix"
+    },
+    {
+      "code": "57500",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.44401507561662135,
+      "description": "Biopsy of cervix, single or multiple, or local excision of lesion, with or without fulguration (separate procedure)"
+    },
+    {
+      "code": "57505",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Endocervical curettage (not done as part of a dilation and curettage)"
+    },
+    {
+      "code": "57520",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Conization of cervix, with or without fulguration/d&c/repair; Cold knife or laser"
+    },
+    {
+      "code": "57522",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Conization of cervix, with or without fulguration/d&c/repair; Loop electrode excision (leep)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7463384380516197,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5342779447545442,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.673679690854444,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.712275177710987,
+      "description": "General"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6940270025285054,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6940270025285054,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6940270025285054,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6940270025285054,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6940270025285054,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00940",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.90759,
+      "description": "Anesthesia for vaginal procedures (including biopsy of labia, vagina, cervix or endometrium); Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

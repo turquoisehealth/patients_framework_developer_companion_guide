@@ -1,0 +1,353 @@
+{
+  "id": "KP24Z",
+  "version": "2.0",
+  "title": "Non-surgical forearm or wrist fracture treatment",
+  "patient_description": "A non-surgical forearm or wrist fracture treatment is care for a broken forearm bone (radius or ulna), including breaks near the wrist, without an operation. It is used when the break is stable or can be lined up from the outside. Your orthopedic doctor examines your arm and reviews X-rays, and if the bone has shifted, may gently move it back into place with numbing medicine or sedation. Your arm is then held still in a cast, splint, or sling, and follow-up X-rays check that the bone stays in position. Most patients undergo treatment without manipulation using a cast, splint, or sling, but other types such as treatment with manipulation (realigning the bone) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers non-surgical treatment of a broken forearm or wrist bone, most often the radius near the wrist, with a cast or splint. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. Variants are based on whether the fracture is realigned without surgery.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 1.65,
+  "apc": "5112",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 3860.67,
+    "facility_carveouts": null,
+    "professional": 1121.77,
+    "anesthesia": 65.95,
+    "lab_pathology": null,
+    "radiology": 76.49
+  },
+  "anchor_codes": [
+    {
+      "code": "24650",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24655",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24670",
+      "code_type": "CPT"
+    },
+    {
+      "code": "24675",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25505",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25530",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25560",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25565",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25600",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25605",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25622",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25630",
+      "code_type": "CPT"
+    },
+    {
+      "code": "25650",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP241",
+      "name": "without manipulation (cast, splint or sling)",
+      "anchor_codes": [
+        {
+          "code": "24650",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24670",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25500",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25530",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25560",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25600",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25622",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25630",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25650",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP242",
+      "name": "with manipulation (fracture realignment)",
+      "anchor_codes": [
+        {
+          "code": "24655",
+          "code_type": "CPT"
+        },
+        {
+          "code": "24675",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25505",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25565",
+          "code_type": "CPT"
+        },
+        {
+          "code": "25605",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "24650",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed reduction of radial head/neck fracture, non-manipulative"
+    },
+    {
+      "code": "24655",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed reduction of radial head/neck fracture with manipulation"
+    },
+    {
+      "code": "24670",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed fixation of proximal ulnar fracture without manipulation"
+    },
+    {
+      "code": "24675",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Manual realignment of fractured proximal ulna"
+    },
+    {
+      "code": "25500",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Treatment of radial shaft fracture without dislocation or resetting"
+    },
+    {
+      "code": "25505",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Manipulative closed reduction of radial bone fracture"
+    },
+    {
+      "code": "25530",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed reduction and fixation of ulnar shaft fracture"
+    },
+    {
+      "code": "25560",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed reduction of radial/ulnar shaft fractures without manipulation"
+    },
+    {
+      "code": "25565",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Closed manipulation of radial and ulnar shaft fractures"
+    },
+    {
+      "code": "25600",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed reduction and immobilization of distal radial fracture"
+    },
+    {
+      "code": "25605",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Manipulation and closed reduction of distal radius fractures/ulnar styloid fractures"
+    },
+    {
+      "code": "25622",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed reduction of scaphoid fracture without manipulation"
+    },
+    {
+      "code": "25630",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed cast treatment of carpal bone fracture without manipulation"
+    },
+    {
+      "code": "25650",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.3505755553926241,
+      "description": "Closed reduction and fixation of ulnar styloid fracture"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9393283965100081,
+      "description": "General"
+    },
+    {
+      "code": "73080",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Three-view x-ray of elbow"
+    },
+    {
+      "code": "73090",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "X-ray of forearm, two-angle views"
+    },
+    {
+      "code": "73110",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Radiological imaging of wrist, 3+ views"
+    },
+    {
+      "code": "01730",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.592593,
+      "description": "Anesthesia for all closed procedures on humerus and elbow"
+    },
+    {
+      "code": "73060",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.517241,
+      "description": "Radiologic examination; Humerus, minimum of 2 views"
+    },
+    {
+      "code": "73070",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.805996,
+      "description": "X-ray of elbow, two-view series"
+    },
+    {
+      "code": "99204",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.54386,
+      "description": "Office or other outpatient visit, new patient; Moderate complexity medical decision making, 45-59 min"
+    },
+    {
+      "code": "99284",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.579351,
+      "description": "Emergency department visit for moderate complexity evaluation and management with counseling/coordination of care"
+    },
+    {
+      "code": "99285",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.545342,
+      "description": "ED visit for complex medical decision-making involving history/exam/counseling"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

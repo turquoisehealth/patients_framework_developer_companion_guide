@@ -1,0 +1,217 @@
+{
+  "id": "KP04Z",
+  "version": "2.0",
+  "title": "Hip reconstruction / replacement",
+  "patient_description": "A hip reconstruction or replacement is surgery to repair or replace the parts of your hip joint damaged by arthritis, injury, or other conditions. Depending on the problem, your orthopedic surgeon may reshape the hip socket, replace the ball of the joint, or replace both the ball and socket with artificial parts. The surgery is done in a hospital or surgery center under general or spinal anesthesia and typically takes about one to two hours. Physical therapy usually begins the same day or the next day to help you walk. Most patients undergo a total hip replacement, but other types such as a partial replacement (hemiarthroplasty) or reshaping of the hip socket (acetabuloplasty) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers hip reconstruction or replacement, most often a total hip replacement, from hip socket reshaping to revision of a prior replacement. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and imaging. The cost of the implant is carved out by default. Variants are based on procedure type (hip socket reshaping, partial, total, or revision).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.47,
+  "apc": "5115",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 33151.59,
+    "facility_carveouts": 8602.66,
+    "professional": 2422.31,
+    "anesthesia": 200.59,
+    "lab_pathology": null,
+    "radiology": 0.7
+  },
+  "anchor_codes": [
+    {
+      "code": "27130",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27132",
+      "code_type": "CPT"
+    },
+    {
+      "code": "27134",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP043",
+      "name": "Total",
+      "anchor_codes": [
+        {
+          "code": "27130",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP044",
+      "name": "Revision",
+      "anchor_codes": [
+        {
+          "code": "27132",
+          "code_type": "CPT"
+        },
+        {
+          "code": "27134",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27130",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Total hip replacement with optional grafting surgeries"
+    },
+    {
+      "code": "27132",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Conversion of previous hip surgery to total hip arthroplasty, with or without autograft or allograft"
+    },
+    {
+      "code": "27134",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision of total hip arthroplasty; Both components (acetabular and femoral), with or without autograft/allograft"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9717223135195799,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "72170",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8837227945007816,
+      "description": "X-ray imaging of the pelvic region from one or two angles"
+    },
+    {
+      "code": "97161",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8310152711531524,
+      "description": "Physical therapy evaluation: low complexity, requiring these components: a history with no personal factors and/or comorbidities that impact the plan of care; An examination of body system(s) using standardized tests and measures addressing 1-2 elements from any of the following: body structures and functions, activity limitations, and/or participation restrictions; A clinical presentation with stable and/or uncomplicated characteristics; And clinical decision making of low complexity using standardized patient assessment instrument and/or measurable assessment of functional outcome. typically, 20 minutes are spent face-to-face with the patient and/or family"
+    },
+    {
+      "code": "C1776",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Joint device (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9370916670006814,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "01214",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.813901,
+      "description": "Anesthesia for open procedures involving hip joint; Total hip arthroplasty"
+    },
+    {
+      "code": "01215",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.96,
+      "description": "Anesthesia for open procedures involving hip joint; Revision of total hip arthroplasty"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

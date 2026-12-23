@@ -1,0 +1,307 @@
+{
+  "id": "NP04Z",
+  "version": "2.0",
+  "title": "Spinal cord stimulator implantation",
+  "patient_description": "A spinal cord stimulator implantation is a procedure that places thin wires (leads) near your spinal cord and connects them to a small battery-powered device that sends mild electrical pulses to change how pain signals reach your brain. Your doctor may recommend it for long-term back or leg pain, nerve pain, or pain that continues after spine surgery. A pain specialist or neurosurgeon performs it in an operating room or procedure suite, using X-ray guidance, numbing medicine, and sedation or anesthesia. A trial period with temporary leads usually comes first to see how well it helps. Most patients undergo lead placement with a needle (percutaneous), but other types such as lead placement through a spinal opening (laminectomy), battery insertion, lead revision, or device revision or removal may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers outpatient placement of a spinal cord stimulator for chronic pain, most often placing leads through a needle or inserting the battery. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on the step performed (needle or open lead placement, battery insertion, lead revision, or removal).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Neurology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5462",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 25671.02,
+    "facility_carveouts": 18670.14,
+    "professional": 948.64,
+    "anesthesia": 20.4,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "63650",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63655",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63661",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63662",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63663",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63664",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63685",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63688",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "NP041",
+      "name": "Revision / removal",
+      "anchor_codes": [
+        {
+          "code": "63661",
+          "code_type": "CPT"
+        },
+        {
+          "code": "63662",
+          "code_type": "CPT"
+        },
+        {
+          "code": "63688",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NP042",
+      "name": "Needle insertion (percutaneous)",
+      "anchor_codes": [
+        {
+          "code": "63650",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NP043",
+      "name": "Spinal insertion (laminectomy)",
+      "anchor_codes": [
+        {
+          "code": "63655",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NP044",
+      "name": "Battery (pulse generator) insertion",
+      "anchor_codes": [
+        {
+          "code": "63685",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "NP045",
+      "name": "Lead revisions",
+      "anchor_codes": [
+        {
+          "code": "63663",
+          "code_type": "CPT"
+        },
+        {
+          "code": "63664",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "63650",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Percutaneous implantation trial electrode"
+    },
+    {
+      "code": "63655",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laminectomy for implantation of neurostimulator electrodes, plate/paddle, epidural"
+    },
+    {
+      "code": "63661",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal of spinal neurostimulator electrode percutaneous array(s), including fluoroscopy, when performed"
+    },
+    {
+      "code": "63662",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Removal of spinal neurostimulator electrode plate/paddle(s)"
+    },
+    {
+      "code": "63663",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision including replacement, when performed, of spinal neurostimulator electrode percutaneous array(s), including fluoroscopy, when performed"
+    },
+    {
+      "code": "63664",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision/replacement of electrode plate/paddle(s)"
+    },
+    {
+      "code": "63685",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Insertion or replacement of spinal neurostimulator device, direct or inductive"
+    },
+    {
+      "code": "63688",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Revision or removal of implanted spinal neurostimulator pulse generator or receiver"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9792380136986302,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8277504280821918,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8516695205479452,
+      "description": "General"
+    },
+    {
+      "code": "C1778",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Lead, neurostimulator (implantable)"
+    },
+    {
+      "code": "C1883",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Adapter/extension, pacing lead or neurostimulator lead (implantable)"
+    },
+    {
+      "code": "C1897",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Lead, neurostimulator test kit (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434931506849316,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434931506849316,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434931506849316,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434931506849316,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434931506849316,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9434931506849316,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00300",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.671186,
+      "description": "Anesthesia for all procedures on the integumentary system, muscles and nerves of head, neck, and posterior trunk, not otherwise specified"
+    },
+    {
+      "code": "00620",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.56338,
+      "description": "Anesthesia for procedures on thoracic spine and cord, not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

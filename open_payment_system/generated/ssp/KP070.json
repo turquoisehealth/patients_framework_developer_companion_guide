@@ -1,0 +1,172 @@
+{
+  "id": "KP070",
+  "version": "2.0",
+  "title": "Lumbar laminectomy",
+  "patient_description": "A lumbar laminectomy is surgery to remove part of a bone at the back of your spine (the lamina) in your lower back to relieve pressure on your spinal nerves. It is often used for spinal stenosis, a narrowing of the spinal canal that can cause back pain and pain, numbness, or weakness in the legs. A spine surgeon performs it under general anesthesia through an incision in your lower back, and the surgery typically takes one to three hours. Many people go home the same day or after a short hospital stay. Walking is usually encouraged soon after surgery to support recovery.",
+  "physician_description": "This package covers lower back surgery (lumbar laminectomy) to remove bone or disc material pressing on spinal nerves, without spinal fusion. Contents include all services provided during the procedure: the professional and facility components and anesthesia.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5114",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 28596.37,
+    "facility_carveouts": null,
+    "professional": 1965.59,
+    "anesthesia": 196.22,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "63030",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63042",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63047",
+      "code_type": "CPT"
+    },
+    {
+      "code": "63056",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [],
+  "contents": [
+    {
+      "code": "63030",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laminotomy with decompression of nerve root(s), partial facetectomy, foraminotomy and/or disc excision; 1 interspace, lumbar"
+    },
+    {
+      "code": "63042",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hemilaminectomy re-exploration (63042"
+    },
+    {
+      "code": "63047",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Laminectomy, facetectomy and foraminotomy with decompression of spinal cord and/or nerve root(s); Lumbar, single vertebral segment"
+    },
+    {
+      "code": "63056",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Transpedicular approach with decompression of spinal cord, equina and/or nerve root(s) (e.g., herniated intervertebral disc), single segment; Lumbar (including transfacet, or lateral extraforaminal approach) (e.g., far lateral herniated intervertebral disc)"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9805961504188202,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9750935662092318,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9240331491712708,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9240331491712708,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9240331491712708,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9240331491712708,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9240331491712708,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9240331491712708,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00630",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.678696,
+      "description": "Anesthesia for procedures in lumbar region; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

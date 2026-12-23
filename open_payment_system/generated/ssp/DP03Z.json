@@ -1,0 +1,137 @@
+{
+  "id": "DP03Z",
+  "version": "2.0",
+  "title": "Fine needle biopsy",
+  "patient_description": "A fine needle biopsy, also called fine needle aspiration (FNA), is a procedure in which your doctor uses a very thin needle to collect cells from a lump or abnormal area. It helps find out whether the area is non-cancerous (benign) or cancerous. Your doctor numbs the skin, inserts the needle into the lump, and draws out a small sample, which a pathologist examines under a microscope. You generally feel a brief pinch or pressure, and the procedure typically takes 10 to 30 minutes. Most patients undergo a fine needle aspiration guided by touch, but other types such as an image-guided fine needle aspiration using ultrasound or computed tomography (CT) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a fine needle aspiration (FNA) biopsy, removing cells with a thin needle, most often from a thyroid nodule or lymph node. Contents include all services provided during the procedure: the professional and facility components and pathology. Variants are based on whether imaging guidance is used.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.51,
+  "apc": "5071",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 5484.32,
+    "facility_carveouts": null,
+    "professional": 201.27,
+    "anesthesia": null,
+    "lab_pathology": 158.68,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "10005",
+      "code_type": "CPT"
+    },
+    {
+      "code": "10007",
+      "code_type": "CPT"
+    },
+    {
+      "code": "10009",
+      "code_type": "CPT"
+    },
+    {
+      "code": "10021",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "DP031",
+      "name": "Non-guided FNA",
+      "anchor_codes": [
+        {
+          "code": "10021",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP032",
+      "name": "Image-guided FNA",
+      "anchor_codes": [
+        {
+          "code": "10005",
+          "code_type": "CPT"
+        },
+        {
+          "code": "10007",
+          "code_type": "CPT"
+        },
+        {
+          "code": "10009",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "10005",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound-guided fine needle aspiration biopsy of first lesion"
+    },
+    {
+      "code": "10007",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fine needle aspiration biopsy with fluoroscopic guidance, 1st lesion"
+    },
+    {
+      "code": "10009",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Fine needle aspiration biopsy with CT guidance"
+    },
+    {
+      "code": "10021",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 0.30224195411243354,
+      "description": "Fine needle aspiration biopsy without imaging guidance for initial lesion"
+    },
+    {
+      "code": "88173",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Cytopathology, evaluation of fine needle aspirate; Interpretation and report"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "99152",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.654762,
+      "description": "Moderate sedation services provided by the same physician or other qualified health care professional performing the diagnostic or therapeutic service that the sedation supports, requiring the presence of an independent trained observer to assist in the monitoring of the Patient's level of consciousness and physiological status; Initial 15 minutes of intraservice time, patient age 5 years or older"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

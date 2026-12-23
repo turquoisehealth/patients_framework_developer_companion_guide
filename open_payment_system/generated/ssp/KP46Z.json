@@ -1,0 +1,265 @@
+{
+  "id": "KP46Z",
+  "version": "2.0",
+  "title": "Toe surgery",
+  "patient_description": "A toe surgery is an operation to correct problems in your toes and the long bones just behind them, such as a hammertoe (a toe bent at the middle joint), a stiff or arthritic big toe, or a bone causing pain in the ball of your foot. Your foot and ankle surgeon performs the procedure as an outpatient with anesthesia and typically finishes in about one hour. You usually go home the same day in a special shoe. Most patients undergo a toe or forefoot correction without an implant or joint fusion, but other types such as a big toe joint implant or fusion may be performed, which could affect your total cost.",
+  "physician_description": "This package covers outpatient surgery to correct toe and forefoot deformities, such as hammertoe, or to treat big toe arthritis. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on whether a big toe joint implant or fusion is performed.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5113",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 14021.75,
+    "facility_carveouts": 5591.29,
+    "professional": 955.31,
+    "anesthesia": 122.3,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "28285",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28289",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28291",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28308",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28309",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28312",
+      "code_type": "CPT"
+    },
+    {
+      "code": "28750",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP461",
+      "name": "Toe or forefoot correction (without implant or joint fusion)",
+      "anchor_codes": [
+        {
+          "code": "28285",
+          "code_type": "CPT"
+        },
+        {
+          "code": "28289",
+          "code_type": "CPT"
+        },
+        {
+          "code": "28308",
+          "code_type": "CPT"
+        },
+        {
+          "code": "28309",
+          "code_type": "CPT"
+        },
+        {
+          "code": "28312",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP462",
+      "name": "Big toe joint implant or fusion",
+      "anchor_codes": [
+        {
+          "code": "28291",
+          "code_type": "CPT"
+        },
+        {
+          "code": "28750",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "28285",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Correction, hammertoe (e.g., interphalangeal fusion, partial or total phalangectomy)"
+    },
+    {
+      "code": "28289",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hallux rigidus correction with cheilectomy, debridement and capsular release of the first metatarsophalangeal joint; Without implant"
+    },
+    {
+      "code": "28291",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hallux rigidus correction with cheilectomy, debridement and capsular release of the first metatarsophalangeal joint; With implant"
+    },
+    {
+      "code": "28308",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Osteotomy, with or without lengthening, shortening or angular correction, metatarsal; Other than first metatarsal, each"
+    },
+    {
+      "code": "28309",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Osteotomy, with or without lengthening, shortening or angular correction, metatarsal; Multiple (e.g., swanson type cavus foot procedure)"
+    },
+    {
+      "code": "28312",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Osteotomy, shortening, angular or rotational correction; Other phalanges, any toe"
+    },
+    {
+      "code": "28750",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthrodesis, great toe; Metatarsophalangeal joint"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9751546530392684,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9983862291554599,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "C1776",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Joint device (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9355836471221086,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "01480",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for open procedures on bones of lower leg, ankle, and foot; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

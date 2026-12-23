@@ -1,0 +1,745 @@
+{
+  "id": "DP11Z",
+  "version": "2.0",
+  "title": "Skin lesion removal",
+  "patient_description": "A skin lesion removal is an outpatient procedure to cut out a growth on your skin, such as a mole, cyst, or skin cancer, along with a small border of healthy skin. Your dermatologist or surgeon may recommend it when a growth looks unusual, is changing, or is bothersome. After numbing the area, your doctor removes the growth and closes the wound, often with stitches, typically in 15 to 60 minutes. The tissue is sent to a lab so your care team can confirm what it is. Most patients undergo removal of a small non-cancerous (benign) lesion, but other types such as medium or large benign lesions, or cancerous (malignant) lesions of any size may be performed, which could affect your total cost.",
+  "physician_description": "This package covers outpatient surgical removal of a benign or cancerous skin lesion, such as an unusual mole or skin cyst, with a margin of healthy skin. Contents include all services provided during the procedure: the professional and facility components, anesthesia, and pathology. Variants are based on whether the lesion is benign or malignant and its size.",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Dermatology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.95,
+  "apc": "5071",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 11337.71,
+    "facility_carveouts": null,
+    "professional": 405.56,
+    "anesthesia": 125.28,
+    "lab_pathology": 74.76,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "11400",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11401",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11402",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11403",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11404",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11406",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11420",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11421",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11422",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11423",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11424",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11426",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11440",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11441",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11442",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11443",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11444",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11446",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11600",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11601",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11604",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11606",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11620",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11621",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11622",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11623",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11624",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11626",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11640",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11641",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11642",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11643",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11644",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11646",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11602",
+      "code_type": "CPT"
+    },
+    {
+      "code": "11603",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "DP111",
+      "name": "Benign, small (<2cm)",
+      "anchor_codes": [
+        {
+          "code": "11400",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11401",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11402",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11403",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11420",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11421",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11422",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11440",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11441",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11442",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP112",
+      "name": "Benign, medium (2-4cm)",
+      "anchor_codes": [
+        {
+          "code": "11404",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11423",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11424",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11443",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11444",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP113",
+      "name": "Benign, large (>4cm)",
+      "anchor_codes": [
+        {
+          "code": "11406",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11426",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11446",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP114",
+      "name": "Malignant, small (<2cm)",
+      "anchor_codes": [
+        {
+          "code": "11600",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11601",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11602",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11620",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11621",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11622",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11640",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11641",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11642",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP115",
+      "name": "Malignant, medium (2-4cm)",
+      "anchor_codes": [
+        {
+          "code": "11603",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11604",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11623",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11624",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11643",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11644",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "DP116",
+      "name": "Malignant, large (>4cm)",
+      "anchor_codes": [
+        {
+          "code": "11606",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11626",
+          "code_type": "CPT"
+        },
+        {
+          "code": "11646",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "11400",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion <0.5"
+    },
+    {
+      "code": "11401",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion 0.6-1.0cm. from trunk/arms/legs"
+    },
+    {
+      "code": "11402",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion of trunk, arms, or legs, 1.1-2.0 CM diameter"
+    },
+    {
+      "code": "11403",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion from trunk, arms, or legs; 2.1-3.0 CM"
+    },
+    {
+      "code": "11404",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion from trunk, arms, or legs; 3.1-4cm"
+    },
+    {
+      "code": "11406",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion from trunk, arms, or legs; Over CM"
+    },
+    {
+      "code": "11420",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11421",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11422",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excise benign lesion of scalp, neck, hands, feet, genitalia; 1.1-2.0 CM"
+    },
+    {
+      "code": "11423",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11424",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11426",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: scalp, neck, hands, feet, genitalia, over 4cm"
+    },
+    {
+      "code": "11440",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: face, ears eyelids, nose, ear"
+    },
+    {
+      "code": "11441",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: face, ears eyelids, nose, ear"
+    },
+    {
+      "code": "11442",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: face, ears eyelids, nose, ear"
+    },
+    {
+      "code": "11443",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: face, ears eyelids, nose, ear"
+    },
+    {
+      "code": "11444",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: face, ears eyelids, nose, ear"
+    },
+    {
+      "code": "11446",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of benign lesion: face, ears eyelids, nose, ear, over 4cm"
+    },
+    {
+      "code": "11600",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excise malignant lesion of trunk, arms, or legs"
+    },
+    {
+      "code": "11601",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion from trunk, arms, or legs; 0.6-1.0 CM diameter"
+    },
+    {
+      "code": "11604",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excise malignant lesion of trunk, arms, or legs"
+    },
+    {
+      "code": "11606",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excise malignant lesion of trunk, arms, or legs"
+    },
+    {
+      "code": "11620",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion: scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11621",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion 0.6-1.0cm. on scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11622",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion 1.1 - 2.0 CM on scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11623",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesionon scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11624",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesionon scalp, neck, hands, feet, genitalia"
+    },
+    {
+      "code": "11626",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesionon scalp, neck, hands, feet, genitalia, >4cm"
+    },
+    {
+      "code": "11640",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Incision and removal of malignant lesion from face, ears, eyelids, nose, lips of diameter 0.5 CM or less"
+    },
+    {
+      "code": "11641",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion from face/ear/eye/nose/lip, 0.6-1.0 CM"
+    },
+    {
+      "code": "11642",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion from face/ear/eye/nose/lip"
+    },
+    {
+      "code": "11643",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion from face/ear/eye/nose/lip"
+    },
+    {
+      "code": "11644",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion from face/ear/eye/nose/lip"
+    },
+    {
+      "code": "11646",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excision of malignant lesion from face/ear/eye/nose/lip"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.8454507443529332,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6749350939800274,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7886446067229996,
+      "description": "General"
+    },
+    {
+      "code": "88304",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level III - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7521805505586293,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7521805505586293,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7521805505586293,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7521805505586293,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "11602",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excise malignant lesion of trunk, arms, or legs with 1.1-2.0cm. diameter"
+    },
+    {
+      "code": "11603",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Excise malignant lesion of trunk, arms, or legs"
+    },
+    {
+      "code": "00300",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.735644,
+      "description": "Anesthesia for all procedures on the integumentary system, muscles and nerves of head, neck, and posterior trunk, not otherwise specified"
+    },
+    {
+      "code": "00400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.625191,
+      "description": "Anesthesia for procedures on the integumentary system on the extremities, anterior trunk and perineum; Not otherwise specified"
+    },
+    {
+      "code": "12032",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.61524,
+      "description": "Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 2.6 CM to 7.5 CM"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

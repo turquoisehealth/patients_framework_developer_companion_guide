@@ -1,0 +1,631 @@
+{
+  "id": "R017Z",
+  "version": "2.0",
+  "title": "Ultrasound",
+  "patient_description": "An ultrasound is an imaging test that uses sound waves to create real-time pictures of your organs, tissues, blood flow, or a developing baby. Your doctor may order it to check your belly, pelvis, thyroid, breasts, or other areas for problems, or to follow a pregnancy. A sonographer spreads gel on your skin and moves a small handheld probe over the area while images appear on a screen; some exams use a thin probe placed inside the body for a closer view. The test uses no radiation, is painless when done on the skin, and typically takes 15 to 45 minutes. Most patients undergo a non-obstetric ultrasound (one not related to pregnancy), but other types such as a pregnancy (prenatal) ultrasound or a fetal heart ultrasound may be performed, which could affect your total cost. Confirm the specific approach with your care team.",
+  "physician_description": "This package covers a diagnostic ultrasound, such as of the abdomen, breast, head and neck, or a pregnancy. Contents include the full service, both technical and professional components. Variants are based on the target (pregnancy, fetal heart, or other anatomy).",
+  "type": {
+    "code": "item_service",
+    "label": "I&S"
+  },
+  "disease_area": "Radiology / Imaging",
+  "place_of_service": "outpatient",
+  "shoppability": 4.99,
+  "apc": "5522",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 886.23,
+    "facility_carveouts": null,
+    "professional": null,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 156.62
+  },
+  "anchor_codes": [
+    {
+      "code": "76506",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76536",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76604",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76641",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76642",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76700",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76705",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76706",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76770",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76775",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76776",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76800",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76801",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76805",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76811",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76813",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76815",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76816",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76817",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76820",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76821",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76825",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76826",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76827",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76828",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76830",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76831",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76856",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76857",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76870",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76872",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76873",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76881",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76882",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76885",
+      "code_type": "CPT"
+    },
+    {
+      "code": "76886",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "R0171",
+      "name": "Prenatal",
+      "anchor_codes": [
+        {
+          "code": "76801",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76805",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76811",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76813",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76815",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76816",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76817",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76820",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76821",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0172",
+      "name": "Non-obstetric ultrasound (NOUS)",
+      "anchor_codes": [
+        {
+          "code": "76506",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76536",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76604",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76641",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76642",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76700",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76705",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76706",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76770",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76775",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76776",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76800",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76830",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76831",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76856",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76857",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76870",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76872",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76873",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76881",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76882",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76885",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76886",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "R0173",
+      "name": "Fetal heart ultrasound",
+      "anchor_codes": [
+        {
+          "code": "76825",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76826",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76827",
+          "code_type": "CPT"
+        },
+        {
+          "code": "76828",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "76506",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Echoencephalography, real time with image documentation (gray scale) (for determination of ventricular size, delineation of cerebral contents, and detection of fluid masses or other intracranial abnormalities)"
+    },
+    {
+      "code": "76536",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, soft tissues of head and neck (e.g., thyroid, parathyroid, parotid), real time with image documentation"
+    },
+    {
+      "code": "76604",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, chest, real-time with image documentation"
+    },
+    {
+      "code": "76641",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, breast, unilateral, real time with image documentation, including axilla when performed; Complete"
+    },
+    {
+      "code": "76642",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, breast, unilateral, real time with image documentation, including axilla when performed; Limited"
+    },
+    {
+      "code": "76700",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, abdominal, real time with image documentation; Complete"
+    },
+    {
+      "code": "76705",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, abdominal, real time with image documentation; Limited (e.g., single organ, quadrant, follow-up)"
+    },
+    {
+      "code": "76706",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, abdominal aorta, real time with image documentation, screening study for abdominal aortic aneurysm (AAA)"
+    },
+    {
+      "code": "76770",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, retroperitoneal (e.g., renal, aorta, nodes), real time with image documentation; Complete"
+    },
+    {
+      "code": "76775",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, retroperitoneal (e.g., renal, aorta, nodes), real time with image documentation; Limited"
+    },
+    {
+      "code": "76776",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, transplanted kidney, real time and duplex doppler with image documentation"
+    },
+    {
+      "code": "76800",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, spinal canal and contents"
+    },
+    {
+      "code": "76801",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation, fetal and maternal evaluation, first trimester (< 14 weeks 0 days), transabdominal approach; Single or first gestation"
+    },
+    {
+      "code": "76805",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation, fetal and maternal evaluation, after first trimester (>= 14 weeks 0 days), transabdominal approach; Single or first gestation"
+    },
+    {
+      "code": "76811",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation, fetal and maternal evaluation plus detailed fetal anatomic examination, transabdominal approach; Single or first gestation"
+    },
+    {
+      "code": "76813",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation, first trimester fetal nuchal translucency measurement, transabdominal or transvaginal approach; Single or first gestation"
+    },
+    {
+      "code": "76815",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation, limited (e.g., fetal heartbeat, placental location, fetal position and/or qualitative amniotic fluid volume), 1 or more fetuses"
+    },
+    {
+      "code": "76816",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation, follow-up (e.g., re-evaluation of fetal size by measuring standard growth parameters and amniotic fluid volume, re-evaluation of organ system(s) previously found to be abnormal on a prior scan), transabdominal approach, per fetus"
+    },
+    {
+      "code": "76817",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pregnant uterus, real time with image documentation; Transvaginal"
+    },
+    {
+      "code": "76820",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Doppler velocimetry, fetal; Umbilical artery"
+    },
+    {
+      "code": "76821",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Doppler velocimetry, fetal; Middle cerebral artery"
+    },
+    {
+      "code": "76825",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Echocardiography, fetal, cardiovascular system, real time with image documentation (2d), with or without m-mode recording; Complete"
+    },
+    {
+      "code": "76826",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Echocardiography, fetal, cardiovascular system, real time with image documentation (2d), with or without m-mode recording; Follow-up or repeat study"
+    },
+    {
+      "code": "76827",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Echocardiography, fetal, cardiovascular system, real time with image documentation (2d), with or without m-mode recording; Doppler complete"
+    },
+    {
+      "code": "76828",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Echocardiography, fetal, cardiovascular system, real time with image documentation (2d), with or without m-mode recording; Doppler follow-up or repeat study"
+    },
+    {
+      "code": "76830",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, transvaginal"
+    },
+    {
+      "code": "76831",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Saline infusion sonohysterography (sis), including color flow doppler, when performed"
+    },
+    {
+      "code": "76856",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pelvic (nonobstetric), real time with image documentation; Complete"
+    },
+    {
+      "code": "76857",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, pelvic (nonobstetric), real time with image documentation; Limited or follow-up (e.g., for follicles)"
+    },
+    {
+      "code": "76870",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, scrotum and contents"
+    },
+    {
+      "code": "76872",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, transrectal"
+    },
+    {
+      "code": "76873",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, transrectal; Prostate volume study for brachytherapy treatment planning (separate procedure)"
+    },
+    {
+      "code": "76881",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, complete joint (i.e., joint space and peri-articular soft-tissue structures), real-time with image documentation"
+    },
+    {
+      "code": "76882",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, limited, joint or other nonvascular extremity structure(s) (e.g., joint space, peri-articular tendon[s], muscle[s], nerve[s], other soft-tissue structure[s], or soft-tissue mass[es]), real-time with image documentation"
+    },
+    {
+      "code": "76885",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, infant hips, real time with imaging documentation; Dynamic (requiring physician or other qualified health care professional manipulation)"
+    },
+    {
+      "code": "76886",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Ultrasound, infant hips, real time with imaging documentation; Static (not requiring physician or other qualified health care professional manipulation)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

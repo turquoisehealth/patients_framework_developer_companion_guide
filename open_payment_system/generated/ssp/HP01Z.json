@@ -1,0 +1,281 @@
+{
+  "id": "HP01Z",
+  "version": "2.0",
+  "title": "Lymph node biopsy",
+  "patient_description": "A lymph node biopsy is a procedure to remove some or all of a lymph node so it can be examined under a microscope. Your doctor may recommend it if a lymph node stays swollen, feels hard, or shows changes on imaging, to check for infection, inflammation, or cancer such as lymphoma. A radiologist or surgeon performs the biopsy, often in an outpatient setting with numbing medicine and sometimes sedation. The tissue is sent to a lab (pathology), and your care team reviews the results with you. Most patients undergo a needle biopsy, but other types such as an open surgical biopsy may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a diagnostic lymph node biopsy, taking a sample of a lymph node with a needle or removing the node through an incision. Contents include all services provided during the procedure: the professional and facility components, anesthesia, pathology, and imaging. Variants are based on technique (needle biopsy or open removal).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Hematology",
+  "place_of_service": "outpatient",
+  "shoppability": 4.25,
+  "apc": "5072",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 19259.42,
+    "facility_carveouts": null,
+    "professional": 578.68,
+    "anesthesia": 96.6,
+    "lab_pathology": 610.97,
+    "radiology": 61.57
+  },
+  "anchor_codes": [
+    {
+      "code": "38500",
+      "code_type": "CPT"
+    },
+    {
+      "code": "38505",
+      "code_type": "CPT"
+    },
+    {
+      "code": "38510",
+      "code_type": "CPT"
+    },
+    {
+      "code": "38525",
+      "code_type": "CPT"
+    },
+    {
+      "code": "38531",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "HP011",
+      "name": "Needle biopsy",
+      "anchor_codes": [
+        {
+          "code": "38505",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "HP012",
+      "name": "Open",
+      "anchor_codes": [
+        {
+          "code": "38500",
+          "code_type": "CPT"
+        },
+        {
+          "code": "38510",
+          "code_type": "CPT"
+        },
+        {
+          "code": "38525",
+          "code_type": "CPT"
+        },
+        {
+          "code": "38531",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "38500",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lymph node excision and biopsy - open"
+    },
+    {
+      "code": "38505",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lymph node excision and biopsy - superficial"
+    },
+    {
+      "code": "38510",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Biopsy or excision of lymph node(s); Open, deep cervical node(s)"
+    },
+    {
+      "code": "38525",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lymph node excision and biopsy - open"
+    },
+    {
+      "code": "38531",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Lymph node excision and biopsy - open"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7474096498345921,
+      "description": "General"
+    },
+    {
+      "code": "0272",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9151738343424256,
+      "description": "Sterile"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5943605268085638,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.6362430559890144,
+      "description": "General"
+    },
+    {
+      "code": "76942",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.5039167342862493,
+      "description": "Ultrasonic guidance for needle placement (e.g., biopsy, aspiration, injection, localization device), imaging supervision and interpretation"
+    },
+    {
+      "code": "88305",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9836620685350478,
+      "description": "Level IV - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88307",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9836620685350478,
+      "description": "Level v - surgical pathology, gross and microscopic examination"
+    },
+    {
+      "code": "88341",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9836620685350478,
+      "description": "Immunohistochemistry or immunocytochemistry, per specimen; Each additional single antibody stain procedure (list separately in addition to code for primary procedure)"
+    },
+    {
+      "code": "88342",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9836620685350478,
+      "description": "Immunohistochemistry, initial single antibody stain"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7028275388552525,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7028275388552525,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7028275388552525,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7028275388552525,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7028275388552525,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.7028275388552525,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "00320",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Anesthesia for all procedures on esophagus, thyroid, larynx, trachea and lymphatic system of neck; Not otherwise specified, age 1 year or older"
+    },
+    {
+      "code": "01250",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.738281,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of upper leg"
+    },
+    {
+      "code": "01610",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.918873,
+      "description": "Anesthesia for all procedures on nerves, muscles, tendons, fascia, and bursae of shoulder and axilla"
+    },
+    {
+      "code": "38900",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.667099,
+      "description": "Intraoperative identification (e.g., mapping) of sentinel lymph node(s) includes injection of non-radioactive dye, when performed (list separately in addition to code for primary procedure)"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

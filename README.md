@@ -15,3 +15,8 @@ PATIENTS replaces each step of the healthcare transaction process with a modern,
   - Simple billing requires open standards for transaction information. Replace legacy ASC X12 transaction communications with modern, open replacements from the FHIR project’s Financial Module.
 
 
+## Machine-readable data
+
+- [`llms.txt`](./llms.txt): entry point for AI agents and LLM tools
+- [Recipes](./docs/recipes.md): tested code for common questions, such as mapping a billed code or a claim to SSPs
+- SSP data as [JSON](./open_payment_system/generated/) and [FHIR R4](./open_payment_system/generated/fhir/), generated from the [CSV exports](./open_payment_system/ssps/)

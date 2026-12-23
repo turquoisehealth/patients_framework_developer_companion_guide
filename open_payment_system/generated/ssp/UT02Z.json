@@ -1,0 +1,113 @@
+{
+  "id": "UT02Z",
+  "version": "2.0",
+  "title": "Dialysis",
+  "patient_description": "Dialysis is a treatment that removes waste and extra fluid from your blood when your kidneys are no longer able to do this on their own. Your nephrologist (kidney doctor) recommends it for kidney failure and sets your schedule and settings. In hemodialysis, your blood flows through a filter machine, typically for about three to four hours, three times a week at a dialysis center, while nurses and technicians monitor you. Many people feel better once their treatments are regular. Most patients undergo hemodialysis, but other types such as peritoneal dialysis or hemofiltration may be performed, which could affect your total cost.",
+  "physician_description": "This package covers a dialysis session with a physician evaluation, most often hemodialysis. Contents include all services provided during the visit: the professional and facility components and imaging. Variants are based on dialysis type (hemodialysis or other methods, such as peritoneal dialysis).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Urology / Nephrology",
+  "place_of_service": "outpatient",
+  "shoppability": 2.0,
+  "apc": "5401",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 2996.41,
+    "facility_carveouts": null,
+    "professional": 128.03,
+    "anesthesia": null,
+    "lab_pathology": null,
+    "radiology": 9.43
+  },
+  "anchor_codes": [
+    {
+      "code": "90935",
+      "code_type": "CPT"
+    },
+    {
+      "code": "90945",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "UT021",
+      "name": "Other dialysis (peritoneal dialysis, hemofiltration)",
+      "anchor_codes": [
+        {
+          "code": "90945",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "UT022",
+      "name": "Hemodialysis",
+      "anchor_codes": [
+        {
+          "code": "90935",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "90935",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Hemodialysis procedure with single evaluation by a physician or other qualified health care professional"
+    },
+    {
+      "code": "90945",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Dialysis procedure other than hemodialysis (e.g., peritoneal dialysis, hemofiltration, or other continuous renal replacement therapies), with single evaluation by a physician or other qualified health care professional"
+    },
+    {
+      "code": "90966",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.551724,
+      "description": "End-stage renal disease (ESRD) related services for home dialysis per full month, for patients 20 years of age and older"
+    },
+    {
+      "code": "93010",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Electrocardiogram, routine ECG; Interpretation & report only"
+    },
+    {
+      "code": "99214",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.517241,
+      "description": "Office or other outpatient visit, established patient; Moderate complexity medical decision making, 30-39 min"
+    },
+    {
+      "code": "99284",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.827778,
+      "description": "Emergency department visit for moderate complexity evaluation and management with counseling/coordination of care"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}

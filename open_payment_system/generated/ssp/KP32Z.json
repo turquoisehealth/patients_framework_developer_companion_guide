@@ -1,0 +1,393 @@
+{
+  "id": "KP32Z",
+  "version": "2.0",
+  "title": "Surgical knee repair",
+  "patient_description": "A surgical knee repair is a procedure to fix damaged structures inside your knee, such as a torn meniscus (the cushion between your thigh and shin bones), injured cartilage, loose fragments, or inflamed joint lining. Your doctor may recommend it when knee pain, locking, or swelling hasn't improved with rest, therapy, or injections. Your orthopedic surgeon performs the procedure under anesthesia, usually as an outpatient, and most people go home the same day. Physical therapy helps you rebuild strength and motion. Most patients undergo an arthroscopic repair using a small camera and instruments, but other types such as an open repair through a larger incision (arthrotomy) may be performed, which could affect your total cost.",
+  "physician_description": "This package covers outpatient knee surgery, most often a scope procedure to trim or repair a torn meniscus or treat cartilage damage. Contents include all services provided during the procedure: the professional and facility components and anesthesia. The cost of the implant is carved out by default. Variants are based on approach (open or arthroscopic).",
+  "type": {
+    "code": "encounter",
+    "label": "Encounter"
+  },
+  "disease_area": "Musculoskeletal",
+  "place_of_service": "outpatient",
+  "shoppability": 4.5,
+  "apc": "5113",
+  "ms_drg": null,
+  "average_gross_charges": {
+    "facility": 16938.65,
+    "facility_carveouts": 3671.54,
+    "professional": 1038.24,
+    "anesthesia": 130.52,
+    "lab_pathology": null,
+    "radiology": null
+  },
+  "anchor_codes": [
+    {
+      "code": "27334",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29870",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29871",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29873",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29874",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29875",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29876",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29877",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29879",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29880",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29881",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29882",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29883",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29884",
+      "code_type": "CPT"
+    },
+    {
+      "code": "29886",
+      "code_type": "CPT"
+    }
+  ],
+  "sub_variants": [
+    {
+      "id": "KP321",
+      "name": "Arthrotomy (open)",
+      "anchor_codes": [
+        {
+          "code": "27334",
+          "code_type": "CPT"
+        }
+      ]
+    },
+    {
+      "id": "KP322",
+      "name": "Arthroscopic",
+      "anchor_codes": [
+        {
+          "code": "29870",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29871",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29873",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29874",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29875",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29876",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29877",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29879",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29880",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29881",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29882",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29883",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29884",
+          "code_type": "CPT"
+        },
+        {
+          "code": "29886",
+          "code_type": "CPT"
+        }
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "code": "27334",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthrotomy, with synovectomy, knee; Anterior or posterior"
+    },
+    {
+      "code": "29870",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, diagnostic, with or without synovial biopsy (separate procedure)"
+    },
+    {
+      "code": "29871",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, surgical; For infection, lavage and drainage"
+    },
+    {
+      "code": "29873",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, surgical; With lateral release"
+    },
+    {
+      "code": "29874",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, surgical; For removal of loose body or foreign body (e.g., osteochondritis dissecans fragmentation, chondral fragmentation)"
+    },
+    {
+      "code": "29875",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic knee synovectomy for limited resection of shelf or plica"
+    },
+    {
+      "code": "29876",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic knee synovectomy of at least two compartments"
+    },
+    {
+      "code": "29877",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic knee surgery to remove and shape cartilage"
+    },
+    {
+      "code": "29879",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic knee surgery with abrasion, chondroplasty, drilling, microfracture"
+    },
+    {
+      "code": "29880",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, meniscectomy, debridement/chondroplasty, maybe multiple compartments"
+    },
+    {
+      "code": "29881",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopic knee meniscectomy with debridement/cartilage shaving"
+    },
+    {
+      "code": "29882",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Surgical knee arthroscopy with medial/lateral meniscus repair"
+    },
+    {
+      "code": "29883",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, surgical; With meniscus repair (medial and lateral)"
+    },
+    {
+      "code": "29884",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, surgical; With lysis of adhesions, with or without manipulation (separate procedure)"
+    },
+    {
+      "code": "29886",
+      "code_type": "CPT",
+      "fee_type": "facility",
+      "is_anchor": true,
+      "association_rate": 1.0,
+      "description": "Arthroscopy, knee, surgical; Drilling for intact osteochondritis dissecans lesion"
+    },
+    {
+      "code": "0250",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "0370",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9986475750926836,
+      "description": "General"
+    },
+    {
+      "code": "0710",
+      "code_type": "Rev Code",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "General"
+    },
+    {
+      "code": "C1713",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9570155859877431,
+      "description": "Anchor/screw for opposing bone-to-bone or soft tissue-to-bone (implantable)"
+    },
+    {
+      "code": "J0690",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, cefazolin sodium, 500 MG"
+    },
+    {
+      "code": "J1100",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, dexamethasone sodium phosphate, 1 MG"
+    },
+    {
+      "code": "J1885",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, ketorolac tromethamine, per 15 MG"
+    },
+    {
+      "code": "J2250",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, midazolam hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2405",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, ondansetron hydrochloride, per 1 MG"
+    },
+    {
+      "code": "J2704",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, propofol, 10 MG"
+    },
+    {
+      "code": "J3010",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 0.9089714004690929,
+      "description": "Injection, fentanyl citrate, 0.1 MG"
+    },
+    {
+      "code": "J7120",
+      "code_type": "HCPCS",
+      "fee_type": "facility",
+      "is_anchor": false,
+      "association_rate": 1.0,
+      "description": "Ringers lactate infusion, up to 1000 CC"
+    },
+    {
+      "code": "01400",
+      "code_type": "CPT",
+      "fee_type": "professional",
+      "is_anchor": false,
+      "association_rate": 0.962674,
+      "description": "Anesthesia for open or surgical arthroscopic procedures on knee joint; Not otherwise specified"
+    }
+  ],
+  "source": {
+    "files": [
+      "ssp_list.csv",
+      "ssp_contents.csv",
+      "ssp_clinical_sub_variants.csv"
+    ]
+  }
+}
